@@ -4,10 +4,10 @@ export default function AccessibilityPage() {
   return (
     <div className="mx-auto max-w-3xl px-4 py-16 sm:px-6 lg:px-8">
       <h1 className="font-[var(--font-display)] text-4xl font-semibold tracking-[-0.03em] text-[var(--navy)]">Accessibility Statement</h1>
-      <p className="mt-2 text-sm text-[var(--text-muted)]">Last updated: August 2026</p>
+      <p className="mt-2 text-sm text-[var(--text-muted)]">Last updated: September 23, 2026</p>
       <div className="prose-legal mt-8">
         <h2>1. Our Commitment to Accessibility</h2>
-        <p>Nocturne is committed to ensuring that our website is accessible to all users, including those with disabilities. We strive to comply with the Web Content Accessibility Guidelines (WCAG) 2.1 Level AA and the Americans with Disabilities Act (ADA) standards for digital accessibility. We believe that everyone should be able to shop for sleep and bedding products with ease and dignity.</p>
+        <p>JANI ZORVEX is committed to ensuring that our website is accessible to all users, including those with disabilities. We strive to comply with the Web Content Accessibility Guidelines (WCAG) 2.1 Level AA and the Americans with Disabilities Act (ADA) standards for digital accessibility. We believe that everyone should be able to shop for sleep and bedding products with ease and dignity.</p>
 
         <h2>2. WCAG 2.1 AA Compliance</h2>
         <p>We design and develop the Site to meet WCAG 2.1 Level AA success criteria, which include: (a) providing text alternatives for non-text content; (b) ensuring sufficient color contrast between text and background; (c) making all functionality available from a keyboard; (d) providing clear navigation and headings; (e) ensuring that content is readable and predictable; and (f) providing error identification and suggestions for forms.</p>
@@ -28,17 +28,17 @@ export default function AccessibilityPage() {
         <p>Accessibility is an ongoing effort, not a one-time achievement. We conduct regular accessibility audits using both automated tools and manual testing with assistive technologies. We prioritize and address identified issues based on severity and user impact. As we add new features and content to the Site, we ensure they meet our accessibility standards before deployment. Our development team receives ongoing training in accessible web design.</p>
 
         <h2>8. Feedback Mechanism</h2>
-        <p>If you encounter any accessibility barriers on the Site, have difficulty completing a purchase, or have suggestions for improvement, please contact us. We take all feedback seriously and will work to resolve issues promptly. You can reach us at {siteConfig.email} or {siteConfig.phone}. Please include the page URL and a description of the issue so we can investigate and address it.</p>
+        <p>If you encounter any accessibility barriers on the Site, have difficulty completing a purchase, or have suggestions for improvement, please contact us. We take all feedback seriously and will work to resolve issues promptly. You can reach us at {siteConfig.email}. Please include the page URL and a description of the issue so we can investigate and address it.</p>
 
         <h2>9. Contact Us</h2>
         <p>For accessibility questions or concerns, please contact us:</p>
-        <p>Email: {siteConfig.email}<br />Phone: {siteConfig.phone}</p>
+        <p>Email: {siteConfig.email}</p>
       </div>
       <div className="mt-12 border-t border-[var(--border)] pt-6 text-sm text-[var(--text-muted)]">
         <p>{siteConfig.legal.companyName}<br />
         {siteConfig.address.street}<br />
         {siteConfig.address.city}, {siteConfig.address.state} {siteConfig.address.zip}<br />
-        {siteConfig.email} | {siteConfig.phone}</p>
+        {siteConfig.email}</p>
       </div>
     </div>
   );

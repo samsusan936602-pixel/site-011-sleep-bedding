@@ -75,6 +75,6 @@ export const useCartStore = create<CartState>()(
       getTotalItems: () => get().items.reduce((sum, i) => sum + i.quantity, 0),
       getSubtotal: () => get().items.reduce((sum, i) => sum + i.price * i.quantity, 0),
     }),
-    { name: "nocturne-cart" }
+    { name: "janizorvex-cart", partialize: (state) => ({ items: state.items }) }
   )
 );

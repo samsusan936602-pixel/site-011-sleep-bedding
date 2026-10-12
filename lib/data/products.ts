@@ -2784,7 +2784,7 @@ export const products: Product[] = [
         "title": "Full - (59” x 80\" x 45\") / Full / Cal King",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2099,
         "compareAtPrice": 0,
         "sku": ""
@@ -2820,7 +2820,7 @@ export const products: Product[] = [
         "title": "Full - (59” x 80\" x 45\") / Queen / Cal King",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2099,
         "compareAtPrice": 0,
         "sku": ""
@@ -2856,7 +2856,7 @@ export const products: Product[] = [
         "title": "Full - (59” x 80\" x 45\") / King / Cal King",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2099,
         "compareAtPrice": 0,
         "sku": ""
@@ -2865,7 +2865,7 @@ export const products: Product[] = [
         "title": "Full - (59” x 80\" x 45\") / Cal King / Full",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2099,
         "compareAtPrice": 0,
         "sku": ""
@@ -2874,7 +2874,7 @@ export const products: Product[] = [
         "title": "Full - (59” x 80\" x 45\") / Cal King / Queen",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2099,
         "compareAtPrice": 0,
         "sku": ""
@@ -2883,7 +2883,7 @@ export const products: Product[] = [
         "title": "Full - (59” x 80\" x 45\") / Cal King / King",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2099,
         "compareAtPrice": 0,
         "sku": ""
@@ -2892,7 +2892,7 @@ export const products: Product[] = [
         "title": "Full - (59” x 80\" x 45\") / Cal King / Cal King",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2099,
         "compareAtPrice": 0,
         "sku": ""
@@ -2928,7 +2928,7 @@ export const products: Product[] = [
         "title": "Queen - (65” x 85\" x 45\") / Full / Cal King",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2249,
         "compareAtPrice": 0,
         "sku": ""
@@ -2964,7 +2964,7 @@ export const products: Product[] = [
         "title": "Queen - (65” x 85\" x 45\") / Queen / Cal King",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2249,
         "compareAtPrice": 0,
         "sku": ""
@@ -3000,7 +3000,7 @@ export const products: Product[] = [
         "title": "Queen - (65” x 85\" x 45\") / King / Cal King",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2249,
         "compareAtPrice": 0,
         "sku": ""
@@ -3009,7 +3009,7 @@ export const products: Product[] = [
         "title": "Queen - (65” x 85\" x 45\") / Cal King / Full",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2249,
         "compareAtPrice": 0,
         "sku": ""
@@ -3018,7 +3018,7 @@ export const products: Product[] = [
         "title": "Queen - (65” x 85\" x 45\") / Cal King / Queen",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2249,
         "compareAtPrice": 0,
         "sku": ""
@@ -3027,7 +3027,7 @@ export const products: Product[] = [
         "title": "Queen - (65” x 85\" x 45\") / Cal King / King",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2249,
         "compareAtPrice": 0,
         "sku": ""
@@ -3036,7 +3036,7 @@ export const products: Product[] = [
         "title": "Queen - (65” x 85\" x 45\") / Cal King / Cal King",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2249,
         "compareAtPrice": 0,
         "sku": ""
@@ -3072,7 +3072,7 @@ export const products: Product[] = [
         "title": "King - (79” x 85\" x 45\") / Full / Cal King",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2399,
         "compareAtPrice": 0,
         "sku": ""
@@ -3108,7 +3108,7 @@ export const products: Product[] = [
         "title": "King - (79” x 85\" x 45\") / Queen / Cal King",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2399,
         "compareAtPrice": 0,
         "sku": ""
@@ -3144,7 +3144,7 @@ export const products: Product[] = [
         "title": "King - (79” x 85\" x 45\") / King / Cal King",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2399,
         "compareAtPrice": 0,
         "sku": ""
@@ -3153,7 +3153,7 @@ export const products: Product[] = [
         "title": "King - (79” x 85\" x 45\") / Cal King / Full",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2399,
         "compareAtPrice": 0,
         "sku": ""
@@ -3162,7 +3162,7 @@ export const products: Product[] = [
         "title": "King - (79” x 85\" x 45\") / Cal King / Queen",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2399,
         "compareAtPrice": 0,
         "sku": ""
@@ -3171,7 +3171,7 @@ export const products: Product[] = [
         "title": "King - (79” x 85\" x 45\") / Cal King / King",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2399,
         "compareAtPrice": 0,
         "sku": ""
@@ -3180,7 +3180,7 @@ export const products: Product[] = [
         "title": "King - (79” x 85\" x 45\") / Cal King / Cal King",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2399,
         "compareAtPrice": 0,
         "sku": ""
@@ -3189,7 +3189,7 @@ export const products: Product[] = [
         "title": "Cal King - (77” x 89\" x 45\") / Full / Full",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2399,
         "compareAtPrice": 0,
         "sku": ""
@@ -3198,7 +3198,7 @@ export const products: Product[] = [
         "title": "Cal King - (77” x 89\" x 45\") / Full / Queen",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2399,
         "compareAtPrice": 0,
         "sku": ""
@@ -3207,7 +3207,7 @@ export const products: Product[] = [
         "title": "Cal King - (77” x 89\" x 45\") / Full / King",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2399,
         "compareAtPrice": 0,
         "sku": ""
@@ -3216,7 +3216,7 @@ export const products: Product[] = [
         "title": "Cal King - (77” x 89\" x 45\") / Full / Cal King",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2399,
         "compareAtPrice": 0,
         "sku": ""
@@ -3225,7 +3225,7 @@ export const products: Product[] = [
         "title": "Cal King - (77” x 89\" x 45\") / Queen / Full",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2399,
         "compareAtPrice": 0,
         "sku": ""
@@ -3234,7 +3234,7 @@ export const products: Product[] = [
         "title": "Cal King - (77” x 89\" x 45\") / Queen / Queen",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2399,
         "compareAtPrice": 0,
         "sku": ""
@@ -3243,7 +3243,7 @@ export const products: Product[] = [
         "title": "Cal King - (77” x 89\" x 45\") / Queen / King",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2399,
         "compareAtPrice": 0,
         "sku": ""
@@ -3252,7 +3252,7 @@ export const products: Product[] = [
         "title": "Cal King - (77” x 89\" x 45\") / Queen / Cal King",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2399,
         "compareAtPrice": 0,
         "sku": ""
@@ -3261,7 +3261,7 @@ export const products: Product[] = [
         "title": "Cal King - (77” x 89\" x 45\") / King / Full",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2399,
         "compareAtPrice": 0,
         "sku": ""
@@ -3270,7 +3270,7 @@ export const products: Product[] = [
         "title": "Cal King - (77” x 89\" x 45\") / King / Queen",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2399,
         "compareAtPrice": 0,
         "sku": ""
@@ -3279,7 +3279,7 @@ export const products: Product[] = [
         "title": "Cal King - (77” x 89\" x 45\") / King / King",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2399,
         "compareAtPrice": 0,
         "sku": ""
@@ -3288,7 +3288,7 @@ export const products: Product[] = [
         "title": "Cal King - (77” x 89\" x 45\") / King / Cal King",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2399,
         "compareAtPrice": 0,
         "sku": ""
@@ -3297,7 +3297,7 @@ export const products: Product[] = [
         "title": "Cal King - (77” x 89\" x 45\") / Cal King / Full",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2399,
         "compareAtPrice": 0,
         "sku": ""
@@ -3306,7 +3306,7 @@ export const products: Product[] = [
         "title": "Cal King - (77” x 89\" x 45\") / Cal King / Queen",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2399,
         "compareAtPrice": 0,
         "sku": ""
@@ -3315,7 +3315,7 @@ export const products: Product[] = [
         "title": "Cal King - (77” x 89\" x 45\") / Cal King / King",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2399,
         "compareAtPrice": 0,
         "sku": ""
@@ -3324,7 +3324,7 @@ export const products: Product[] = [
         "title": "Cal King - (77” x 89\" x 45\") / Cal King / Cal King",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2399,
         "compareAtPrice": 0,
         "sku": ""
@@ -3406,7 +3406,7 @@ export const products: Product[] = [
         "title": "Full - (59” x 80\" x 45\") / Full / Cal King",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2099,
         "compareAtPrice": 0,
         "sku": ""
@@ -3442,7 +3442,7 @@ export const products: Product[] = [
         "title": "Full - (59” x 80\" x 45\") / Queen / Cal King",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2099,
         "compareAtPrice": 0,
         "sku": ""
@@ -3478,7 +3478,7 @@ export const products: Product[] = [
         "title": "Full - (59” x 80\" x 45\") / King / Cal King",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2099,
         "compareAtPrice": 0,
         "sku": ""
@@ -3487,7 +3487,7 @@ export const products: Product[] = [
         "title": "Full - (59” x 80\" x 45\") / Cal King / Full",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2099,
         "compareAtPrice": 0,
         "sku": ""
@@ -3496,7 +3496,7 @@ export const products: Product[] = [
         "title": "Full - (59” x 80\" x 45\") / Cal King / Queen",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2099,
         "compareAtPrice": 0,
         "sku": ""
@@ -3505,7 +3505,7 @@ export const products: Product[] = [
         "title": "Full - (59” x 80\" x 45\") / Cal King / King",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2099,
         "compareAtPrice": 0,
         "sku": ""
@@ -3514,7 +3514,7 @@ export const products: Product[] = [
         "title": "Full - (59” x 80\" x 45\") / Cal King / Cal King",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2099,
         "compareAtPrice": 0,
         "sku": ""
@@ -3550,7 +3550,7 @@ export const products: Product[] = [
         "title": "Queen - (65” x 85\" x 45\") / Full / Cal King",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2249,
         "compareAtPrice": 0,
         "sku": ""
@@ -3586,7 +3586,7 @@ export const products: Product[] = [
         "title": "Queen - (65” x 85\" x 45\") / Queen / Cal King",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2249,
         "compareAtPrice": 0,
         "sku": ""
@@ -3622,7 +3622,7 @@ export const products: Product[] = [
         "title": "Queen - (65” x 85\" x 45\") / King / Cal King",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2249,
         "compareAtPrice": 0,
         "sku": ""
@@ -3631,7 +3631,7 @@ export const products: Product[] = [
         "title": "Queen - (65” x 85\" x 45\") / Cal King / Full",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2249,
         "compareAtPrice": 0,
         "sku": ""
@@ -3640,7 +3640,7 @@ export const products: Product[] = [
         "title": "Queen - (65” x 85\" x 45\") / Cal King / Queen",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2249,
         "compareAtPrice": 0,
         "sku": ""
@@ -3649,7 +3649,7 @@ export const products: Product[] = [
         "title": "Queen - (65” x 85\" x 45\") / Cal King / King",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2249,
         "compareAtPrice": 0,
         "sku": ""
@@ -3658,7 +3658,7 @@ export const products: Product[] = [
         "title": "Queen - (65” x 85\" x 45\") / Cal King / Cal King",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2249,
         "compareAtPrice": 0,
         "sku": ""
@@ -3694,7 +3694,7 @@ export const products: Product[] = [
         "title": "King - (79” x 85\" x 45\") / Full / Cal King",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2399,
         "compareAtPrice": 0,
         "sku": ""
@@ -3730,7 +3730,7 @@ export const products: Product[] = [
         "title": "King - (79” x 85\" x 45\") / Queen / Cal King",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2399,
         "compareAtPrice": 0,
         "sku": ""
@@ -3766,7 +3766,7 @@ export const products: Product[] = [
         "title": "King - (79” x 85\" x 45\") / King / Cal King",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2399,
         "compareAtPrice": 0,
         "sku": ""
@@ -3775,7 +3775,7 @@ export const products: Product[] = [
         "title": "King - (79” x 85\" x 45\") / Cal King / Full",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2399,
         "compareAtPrice": 0,
         "sku": ""
@@ -3784,7 +3784,7 @@ export const products: Product[] = [
         "title": "King - (79” x 85\" x 45\") / Cal King / Queen",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2399,
         "compareAtPrice": 0,
         "sku": ""
@@ -3793,7 +3793,7 @@ export const products: Product[] = [
         "title": "King - (79” x 85\" x 45\") / Cal King / King",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2399,
         "compareAtPrice": 0,
         "sku": ""
@@ -3802,7 +3802,7 @@ export const products: Product[] = [
         "title": "King - (79” x 85\" x 45\") / Cal King / Cal King",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2399,
         "compareAtPrice": 0,
         "sku": ""
@@ -3811,7 +3811,7 @@ export const products: Product[] = [
         "title": "Cal King - (77” x 89\" x 45\") / Full / Full",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2399,
         "compareAtPrice": 0,
         "sku": ""
@@ -3820,7 +3820,7 @@ export const products: Product[] = [
         "title": "Cal King - (77” x 89\" x 45\") / Full / Queen",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2399,
         "compareAtPrice": 0,
         "sku": ""
@@ -3829,7 +3829,7 @@ export const products: Product[] = [
         "title": "Cal King - (77” x 89\" x 45\") / Full / King",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2399,
         "compareAtPrice": 0,
         "sku": ""
@@ -3838,7 +3838,7 @@ export const products: Product[] = [
         "title": "Cal King - (77” x 89\" x 45\") / Full / Cal King",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2399,
         "compareAtPrice": 0,
         "sku": ""
@@ -3847,7 +3847,7 @@ export const products: Product[] = [
         "title": "Cal King - (77” x 89\" x 45\") / Queen / Full",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2399,
         "compareAtPrice": 0,
         "sku": ""
@@ -3856,7 +3856,7 @@ export const products: Product[] = [
         "title": "Cal King - (77” x 89\" x 45\") / Queen / Queen",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2399,
         "compareAtPrice": 0,
         "sku": ""
@@ -3865,7 +3865,7 @@ export const products: Product[] = [
         "title": "Cal King - (77” x 89\" x 45\") / Queen / King",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2399,
         "compareAtPrice": 0,
         "sku": ""
@@ -3874,7 +3874,7 @@ export const products: Product[] = [
         "title": "Cal King - (77” x 89\" x 45\") / Queen / Cal King",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2399,
         "compareAtPrice": 0,
         "sku": ""
@@ -3883,7 +3883,7 @@ export const products: Product[] = [
         "title": "Cal King - (77” x 89\" x 45\") / King / Full",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2399,
         "compareAtPrice": 0,
         "sku": ""
@@ -3892,7 +3892,7 @@ export const products: Product[] = [
         "title": "Cal King - (77” x 89\" x 45\") / King / Queen",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2399,
         "compareAtPrice": 0,
         "sku": ""
@@ -3901,7 +3901,7 @@ export const products: Product[] = [
         "title": "Cal King - (77” x 89\" x 45\") / King / King",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2399,
         "compareAtPrice": 0,
         "sku": ""
@@ -3910,7 +3910,7 @@ export const products: Product[] = [
         "title": "Cal King - (77” x 89\" x 45\") / King / Cal King",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2399,
         "compareAtPrice": 0,
         "sku": ""
@@ -3919,7 +3919,7 @@ export const products: Product[] = [
         "title": "Cal King - (77” x 89\" x 45\") / Cal King / Full",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2399,
         "compareAtPrice": 0,
         "sku": ""
@@ -3928,7 +3928,7 @@ export const products: Product[] = [
         "title": "Cal King - (77” x 89\" x 45\") / Cal King / Queen",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2399,
         "compareAtPrice": 0,
         "sku": ""
@@ -3937,7 +3937,7 @@ export const products: Product[] = [
         "title": "Cal King - (77” x 89\" x 45\") / Cal King / King",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2399,
         "compareAtPrice": 0,
         "sku": ""
@@ -3946,7 +3946,7 @@ export const products: Product[] = [
         "title": "Cal King - (77” x 89\" x 45\") / Cal King / Cal King",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 2399,
         "compareAtPrice": 0,
         "sku": ""
@@ -4003,7 +4003,7 @@ export const products: Product[] = [
         "title": "Twin  -  (38\"W x 75\"L x 14.5\"H)",
         "material": "Standard",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 316,
         "compareAtPrice": 0,
         "sku": "T-DMF-GRY-02"
@@ -4012,7 +4012,7 @@ export const products: Product[] = [
         "title": "Twin XL  -  (38\"W x 80\"L x 14.5\"H)",
         "material": "Standard",
         "size": "Twin XL",
-        "available": false,
+        "available": true,
         "price": 316,
         "compareAtPrice": 0,
         "sku": "TXL-DMF-GRY-02"
@@ -4048,7 +4048,7 @@ export const products: Product[] = [
         "title": "Cal King  -  (72\"W x 84\"L x 14.5\"H)",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 505,
         "compareAtPrice": 0,
         "sku": "CK-DMF-GRY-02"
@@ -4103,7 +4103,7 @@ export const products: Product[] = [
         "title": "Full - (59\"W x 80\"L x 13.4\"H)",
         "material": "Standard",
         "size": "Full",
-        "available": false,
+        "available": true,
         "price": 995,
         "compareAtPrice": 0,
         "sku": "F-WDBF-PN-WLNT-B1-01"
@@ -4121,7 +4121,7 @@ export const products: Product[] = [
         "title": "King - (81\"W x 85\"L x 13.4\"H)",
         "material": "Standard",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 1195,
         "compareAtPrice": 0,
         "sku": "K-WDBF-PN-WLNT-B1-01"
@@ -4130,7 +4130,7 @@ export const products: Product[] = [
         "title": "Cal King - (77\"W x 89\"L x 13.4\"H)",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 1195,
         "compareAtPrice": 0,
         "sku": "CK-WDBF-PN-WLNT-B1-01"
@@ -4420,7 +4420,7 @@ export const products: Product[] = [
         "title": "Twin XL  -  (38\"W x 80\"L x 2\"H)",
         "material": "Standard",
         "size": "Twin XL",
-        "available": false,
+        "available": true,
         "price": 189,
         "compareAtPrice": 0,
         "sku": "txlpad20"
@@ -4438,7 +4438,7 @@ export const products: Product[] = [
         "title": "Queen  -  (60\"W x 80\"L x 2\"H)",
         "material": "Standard",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 229,
         "compareAtPrice": 0,
         "sku": "qpad20"
@@ -4447,7 +4447,7 @@ export const products: Product[] = [
         "title": "Cal King  -  (72\"W x 84\"L x 2\"H)",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 249,
         "compareAtPrice": 0,
         "sku": "ckpad20"
@@ -4849,7 +4849,7 @@ export const products: Product[] = [
         "title": "Queen  -  (60\"W x 80\"L | 15 lbs)",
         "material": "Standard",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 179,
         "compareAtPrice": 0,
         "sku": "WBLKT2-Q"
@@ -4858,7 +4858,7 @@ export const products: Product[] = [
         "title": "King  -  (80\"W x 87\"L | 20 lbs)",
         "material": "Standard",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 249,
         "compareAtPrice": 0,
         "sku": "WBLKT2-K"
@@ -5789,7 +5789,7 @@ export const products: Product[] = [
         "title": "Full/Queen (90'' x 90'') / Velvet Cream 3.0",
         "material": "Velvet",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 159.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -5798,7 +5798,7 @@ export const products: Product[] = [
         "title": "Full/Queen (90'' x 90'') / Velvet Green 3.0",
         "material": "Velvet",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 159.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -5807,7 +5807,7 @@ export const products: Product[] = [
         "title": "Full/Queen (90'' x 90'') / Velvet Brown 3.0",
         "material": "Velvet",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 159.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -5816,7 +5816,7 @@ export const products: Product[] = [
         "title": "Full/Queen (90'' x 90'') / Velvet Beige 3.0",
         "material": "Velvet",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 159.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -5825,7 +5825,7 @@ export const products: Product[] = [
         "title": "Full/Queen (90'' x 90'') / Velvet White 3.0",
         "material": "Velvet",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 159.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -5861,7 +5861,7 @@ export const products: Product[] = [
         "title": "California King (88“ x 104”) / Bamboo Champagne Beige 3.0",
         "material": "Bamboo",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 239,
         "compareAtPrice": 0,
         "sku": ""
@@ -5870,7 +5870,7 @@ export const products: Product[] = [
         "title": "California King (88“ x 104”) / Cotton-Linen Campanula 3.0",
         "material": "Cotton",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 189.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -5879,7 +5879,7 @@ export const products: Product[] = [
         "title": "California King (88“ x 104”) / Cotton-Linen Palmtree 3.0",
         "material": "Cotton",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 189.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -5888,7 +5888,7 @@ export const products: Product[] = [
         "title": "California King (88“ x 104”) / Cotton-Linen Damask 3.0",
         "material": "Cotton",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 189.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -5924,7 +5924,7 @@ export const products: Product[] = [
         "title": "California King (88“ x 104”) / Cotton Fuchsia Purple 3.0",
         "material": "Cotton",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 189,
         "compareAtPrice": 0,
         "sku": ""
@@ -5942,7 +5942,7 @@ export const products: Product[] = [
         "title": "King/CA King (90'' x 104'') / Velvet Cream 3.0",
         "material": "Velvet",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 159.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -5960,7 +5960,7 @@ export const products: Product[] = [
         "title": "King/CA King (90'' x 104'') / Velvet Brown 3.0",
         "material": "Velvet",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 169.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -6056,7 +6056,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Dual-Sided Blue Grey 3.0",
         "material": "Standard",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 99.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -6065,7 +6065,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Bamboo Light Grey 3.0",
         "material": "Bamboo",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 109.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -6209,7 +6209,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Bamboo Cutting Motif 3.0",
         "material": "Bamboo",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 129.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -6227,7 +6227,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Bamboo Caribbean Sunset 3.0",
         "material": "Bamboo",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 139.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -6245,7 +6245,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Cotton lattice scroll 2.0",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 99.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -6254,7 +6254,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Cotton-Polyester Avocado White 3.0",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 99.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -6272,7 +6272,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Cotton Infinite 2.0",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 99,
         "compareAtPrice": 0,
         "sku": ""
@@ -6308,7 +6308,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Bamboo Champagne Beige 3.0",
         "material": "Bamboo",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 109,
         "compareAtPrice": 0,
         "sku": ""
@@ -6317,7 +6317,7 @@ export const products: Product[] = [
         "title": "California King (88'' x 104'') / Dual-Sided Blue Grey 3.0",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 179.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -6335,7 +6335,7 @@ export const products: Product[] = [
         "title": "California King (88'' x 104'') / Bamboo Charcoal 3.0",
         "material": "Bamboo",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 179,
         "compareAtPrice": 0,
         "sku": ""
@@ -6344,7 +6344,7 @@ export const products: Product[] = [
         "title": "California King (88'' x 104'') / Bamboo Blue Grey 3.0",
         "material": "Bamboo",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 179,
         "compareAtPrice": 0,
         "sku": ""
@@ -6353,7 +6353,7 @@ export const products: Product[] = [
         "title": "California King (88'' x 104'') / Dual Side Grey 3.0",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 179,
         "compareAtPrice": 0,
         "sku": ""
@@ -6371,7 +6371,7 @@ export const products: Product[] = [
         "title": "California King (88'' x 104'') / Cotton Navy 3.0",
         "material": "Cotton",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 129.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -6380,7 +6380,7 @@ export const products: Product[] = [
         "title": "California King (88'' x 104'') / Cotton Light Grey 3.0",
         "material": "Cotton",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 129.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -6389,7 +6389,7 @@ export const products: Product[] = [
         "title": "California King (88'' x 104'') / Bamboo White 3.0",
         "material": "Bamboo",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 179,
         "compareAtPrice": 0,
         "sku": ""
@@ -6407,7 +6407,7 @@ export const products: Product[] = [
         "title": "California King (88'' x 104'') / Bamboo Champagne Beige 3.0",
         "material": "Bamboo",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 179,
         "compareAtPrice": 0,
         "sku": ""
@@ -6425,7 +6425,7 @@ export const products: Product[] = [
         "title": "Full/Queen (90'' x 90'') / Bubble Brown 3.0",
         "material": "Standard",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 129.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -6434,7 +6434,7 @@ export const products: Product[] = [
         "title": "Full/Queen (90'' x 90'') / Bubble Cream 3.0",
         "material": "Standard",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 129.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -6443,7 +6443,7 @@ export const products: Product[] = [
         "title": "Full/Queen (90'' x 90'') / Bubble Tie-dye Khaki 3.0",
         "material": "Standard",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 129.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -6452,7 +6452,7 @@ export const products: Product[] = [
         "title": "Full/Queen (90'' x 90'') / Bubble Tie-dye Brown 3.0",
         "material": "Standard",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 129.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -6461,7 +6461,7 @@ export const products: Product[] = [
         "title": "Full/Queen (90'' x 90'') / Bubble Light Grey 3.0",
         "material": "Standard",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 129.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -6470,7 +6470,7 @@ export const products: Product[] = [
         "title": "Full/Queen (90'' x 90'') / Bubble Black 3.0",
         "material": "Standard",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 129.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -6479,7 +6479,7 @@ export const products: Product[] = [
         "title": "King (90'' x 104'') / Bubble Cream 3.0",
         "material": "Standard",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 149.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -6488,7 +6488,7 @@ export const products: Product[] = [
         "title": "King (90'' x 104'') / Bubble Tie-dye Brown 3.0",
         "material": "Standard",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 149.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -6497,7 +6497,7 @@ export const products: Product[] = [
         "title": "King (90'' x 104'') / Bubble Light Grey 3.0",
         "material": "Standard",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 149.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -6506,7 +6506,7 @@ export const products: Product[] = [
         "title": "King (90'' x 104'') / Bubble Black 3.0",
         "material": "Standard",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 149.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -6542,7 +6542,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Cotton-Linen Damask 3.0",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 99,
         "compareAtPrice": 0,
         "sku": ""
@@ -6560,7 +6560,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Cotton-Linen Campanula 3.0",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 99,
         "compareAtPrice": 0,
         "sku": ""
@@ -6605,7 +6605,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Cotton-Linen Palmtree 3.0",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 99,
         "compareAtPrice": 0,
         "sku": ""
@@ -6650,7 +6650,7 @@ export const products: Product[] = [
         "title": "California King (88'' x 104'') / Bamboo Pink Rose 3.0",
         "material": "Bamboo",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 179,
         "compareAtPrice": 0,
         "sku": ""
@@ -6744,7 +6744,7 @@ export const products: Product[] = [
         "title": "Small (50'' x 60'') / Light Grey",
         "material": "Standard",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 65.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -6753,7 +6753,7 @@ export const products: Product[] = [
         "title": "Small (50'' x 60'') / Mocha",
         "material": "Standard",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 65.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -6762,7 +6762,7 @@ export const products: Product[] = [
         "title": "Medium (60'' x 80'') / Cream",
         "material": "Standard",
         "size": "Medium",
-        "available": false,
+        "available": true,
         "price": 95.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -6771,7 +6771,7 @@ export const products: Product[] = [
         "title": "Medium (60'' x 80'') / Light Grey",
         "material": "Standard",
         "size": "Medium",
-        "available": false,
+        "available": true,
         "price": 95.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -6789,7 +6789,7 @@ export const products: Product[] = [
         "title": "Big (80'' x 90'') / Cream",
         "material": "Standard",
         "size": "Throw",
-        "available": false,
+        "available": true,
         "price": 129.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -6798,7 +6798,7 @@ export const products: Product[] = [
         "title": "Big (80'' x 90'') / Light Grey",
         "material": "Standard",
         "size": "Throw",
-        "available": false,
+        "available": true,
         "price": 129.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -6807,7 +6807,7 @@ export const products: Product[] = [
         "title": "Big (80'' x 90'') / Mocha",
         "material": "Standard",
         "size": "Throw",
-        "available": false,
+        "available": true,
         "price": 129.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -6864,7 +6864,7 @@ export const products: Product[] = [
         "title": "Twin 15lb (90'' x 66'') / Neutral Beige",
         "material": "Standard",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 99,
         "compareAtPrice": 0,
         "sku": ""
@@ -6873,7 +6873,7 @@ export const products: Product[] = [
         "title": "Twin 15lb (90'' x 66'') / Neutral Grey",
         "material": "Standard",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 99,
         "compareAtPrice": 0,
         "sku": ""
@@ -6882,7 +6882,7 @@ export const products: Product[] = [
         "title": "Twin 20lb (90'' x 66'') / Neutral Beige",
         "material": "Standard",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 109,
         "compareAtPrice": 0,
         "sku": ""
@@ -6891,7 +6891,7 @@ export const products: Product[] = [
         "title": "Twin 20lb (90'' x 66'') / Neutral Grey",
         "material": "Standard",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 109,
         "compareAtPrice": 0,
         "sku": ""
@@ -6900,7 +6900,7 @@ export const products: Product[] = [
         "title": "Twin 25lb (90'' x 66'') / Neutral Beige",
         "material": "Standard",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 139,
         "compareAtPrice": 0,
         "sku": ""
@@ -6909,7 +6909,7 @@ export const products: Product[] = [
         "title": "Twin 25lb (90'' x 66'') / Neutral Grey",
         "material": "Standard",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 139,
         "compareAtPrice": 0,
         "sku": ""
@@ -6936,7 +6936,7 @@ export const products: Product[] = [
         "title": "Full/Queen 15lb (90'' x 90'') / Light Pink",
         "material": "Standard",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 129,
         "compareAtPrice": 0,
         "sku": ""
@@ -6945,7 +6945,7 @@ export const products: Product[] = [
         "title": "Full/Queen 20lb (90'' x 90'') / Neutral Beige",
         "material": "Standard",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 129,
         "compareAtPrice": 0,
         "sku": ""
@@ -6963,7 +6963,7 @@ export const products: Product[] = [
         "title": "Full/Queen 20lb (90'' x 90'') / Mist Blue",
         "material": "Standard",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 129,
         "compareAtPrice": 0,
         "sku": ""
@@ -6972,7 +6972,7 @@ export const products: Product[] = [
         "title": "Full/Queen 25lb (90'' x 90'') / Neutral Beige",
         "material": "Standard",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 139,
         "compareAtPrice": 0,
         "sku": ""
@@ -6990,7 +6990,7 @@ export const products: Product[] = [
         "title": "Full/Queen 25lb (90'' x 90'') / Light Pink",
         "material": "Standard",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 139,
         "compareAtPrice": 0,
         "sku": ""
@@ -6999,7 +6999,7 @@ export const products: Product[] = [
         "title": "Full/Queen 30lb (90'' x 90'') / Neutral Beige",
         "material": "Standard",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 149,
         "compareAtPrice": 0,
         "sku": ""
@@ -7017,7 +7017,7 @@ export const products: Product[] = [
         "title": "Full/Queen 40lb (90'' x 90'') / Neutral Grey",
         "material": "Standard",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 149,
         "compareAtPrice": 0,
         "sku": ""
@@ -7035,7 +7035,7 @@ export const products: Product[] = [
         "title": "Full/Queen 50lb (90'' x 90'') / Neutral Grey",
         "material": "Standard",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 169,
         "compareAtPrice": 0,
         "sku": ""
@@ -7062,7 +7062,7 @@ export const products: Product[] = [
         "title": "King 15lb (90'' x 104'') / Mist Blue",
         "material": "Standard",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 129,
         "compareAtPrice": 0,
         "sku": ""
@@ -7098,7 +7098,7 @@ export const products: Product[] = [
         "title": "King 20lb (90'' x 104'') / Mist Blue",
         "material": "Standard",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 139,
         "compareAtPrice": 0,
         "sku": ""
@@ -7107,7 +7107,7 @@ export const products: Product[] = [
         "title": "King 20lb (90'' x 104'') / Light Pink",
         "material": "Standard",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 139,
         "compareAtPrice": 0,
         "sku": ""
@@ -7134,7 +7134,7 @@ export const products: Product[] = [
         "title": "King 25lb (90'' x 104'') / Mist Blue",
         "material": "Standard",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 139,
         "compareAtPrice": 0,
         "sku": ""
@@ -7143,7 +7143,7 @@ export const products: Product[] = [
         "title": "King 25lb (90'' x 104'') / Light Pink",
         "material": "Standard",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 139,
         "compareAtPrice": 0,
         "sku": ""
@@ -7161,7 +7161,7 @@ export const products: Product[] = [
         "title": "King 30lb (90'' x 104'') / Beige",
         "material": "Standard",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 149,
         "compareAtPrice": 0,
         "sku": ""
@@ -7179,7 +7179,7 @@ export const products: Product[] = [
         "title": "King 40lb (90'' x 104'') / Beige",
         "material": "Standard",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 149,
         "compareAtPrice": 0,
         "sku": ""
@@ -7188,7 +7188,7 @@ export const products: Product[] = [
         "title": "King 50lb (90'' x 104'') / Neutral Grey",
         "material": "Standard",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 159,
         "compareAtPrice": 0,
         "sku": ""
@@ -7266,7 +7266,7 @@ export const products: Product[] = [
         "title": "Kids (40'' x 50'') / Puppy Set / 5 lbs",
         "material": "Standard",
         "size": "5 lb",
-        "available": false,
+        "available": true,
         "price": 99,
         "compareAtPrice": 0,
         "sku": ""
@@ -7275,7 +7275,7 @@ export const products: Product[] = [
         "title": "Kids (40'' x 50'') / Puppy Set / 7 lbs",
         "material": "Standard",
         "size": "Standard",
-        "available": false,
+        "available": true,
         "price": 129,
         "compareAtPrice": 0,
         "sku": ""
@@ -7311,7 +7311,7 @@ export const products: Product[] = [
         "title": "Kids (40'' x 50'') / Pink Rainbow Set / 5 lbs",
         "material": "Standard",
         "size": "5 lb",
-        "available": false,
+        "available": true,
         "price": 99,
         "compareAtPrice": 0,
         "sku": ""
@@ -7320,7 +7320,7 @@ export const products: Product[] = [
         "title": "Kids (40'' x 50'') / Pink Rainbow Set / 7 lbs",
         "material": "Standard",
         "size": "Standard",
-        "available": false,
+        "available": true,
         "price": 109,
         "compareAtPrice": 0,
         "sku": ""
@@ -7574,7 +7574,7 @@ export const products: Product[] = [
         "title": "Kid's Toddler (36'' x 48'') / Cotton Charcoal",
         "material": "Cotton",
         "size": "Standard",
-        "available": false,
+        "available": true,
         "price": 49,
         "compareAtPrice": 0,
         "sku": ""
@@ -7583,7 +7583,7 @@ export const products: Product[] = [
         "title": "Kid's Toddler (36'' x 48'') / Cotton Midnight Blue",
         "material": "Cotton",
         "size": "Standard",
-        "available": false,
+        "available": true,
         "price": 49,
         "compareAtPrice": 0,
         "sku": ""
@@ -7601,7 +7601,7 @@ export const products: Product[] = [
         "title": "Kid's Toddler (36'' x 48'') / Cotton Super Lightning Print",
         "material": "Cotton",
         "size": "Standard",
-        "available": false,
+        "available": true,
         "price": 49,
         "compareAtPrice": 0,
         "sku": ""
@@ -7610,7 +7610,7 @@ export const products: Product[] = [
         "title": "Kid's Toddler (36'' x 48'') / Cotton Pure White",
         "material": "Cotton",
         "size": "Standard",
-        "available": false,
+        "available": true,
         "price": 45,
         "compareAtPrice": 0,
         "sku": ""
@@ -7619,7 +7619,7 @@ export const products: Product[] = [
         "title": "Kid's Toddler (36'' x 48'') / Cotton Sprout Green",
         "material": "Cotton",
         "size": "Standard",
-        "available": false,
+        "available": true,
         "price": 49,
         "compareAtPrice": 0,
         "sku": ""
@@ -7628,7 +7628,7 @@ export const products: Product[] = [
         "title": "Kid's Toddler (36'' x 48'') / Cotton Terrazzo",
         "material": "Cotton",
         "size": "Standard",
-        "available": false,
+        "available": true,
         "price": 39,
         "compareAtPrice": 0,
         "sku": ""
@@ -7637,7 +7637,7 @@ export const products: Product[] = [
         "title": "Kid's Toddler (36'' x 48'') / Bamboo Light Grey",
         "material": "Bamboo",
         "size": "Standard",
-        "available": false,
+        "available": true,
         "price": 49,
         "compareAtPrice": 0,
         "sku": ""
@@ -7646,7 +7646,7 @@ export const products: Product[] = [
         "title": "Kid's Toddler (36'' x 48'') / Linen Khaki",
         "material": "Linen",
         "size": "Standard",
-        "available": false,
+        "available": true,
         "price": 49,
         "compareAtPrice": 0,
         "sku": ""
@@ -7655,7 +7655,7 @@ export const products: Product[] = [
         "title": "Kid's Toddler (36'' x 48'') / Linen Army Green",
         "material": "Linen",
         "size": "Standard",
-        "available": false,
+        "available": true,
         "price": 49,
         "compareAtPrice": 0,
         "sku": ""
@@ -7664,7 +7664,7 @@ export const products: Product[] = [
         "title": "Kid's Toddler (36'' x 48'') / Minky Dinosaur",
         "material": "Minky",
         "size": "Standard",
-        "available": false,
+        "available": true,
         "price": 49,
         "compareAtPrice": 0,
         "sku": ""
@@ -7673,7 +7673,7 @@ export const products: Product[] = [
         "title": "Kid's Toddler (36'' x 48'') / Minky Mermaid",
         "material": "Minky",
         "size": "Standard",
-        "available": false,
+        "available": true,
         "price": 49,
         "compareAtPrice": 0,
         "sku": ""
@@ -7682,7 +7682,7 @@ export const products: Product[] = [
         "title": "Kid's Toddler (36'' x 48'') / Minky Plaid",
         "material": "Minky",
         "size": "Standard",
-        "available": false,
+        "available": true,
         "price": 49,
         "compareAtPrice": 0,
         "sku": ""
@@ -7691,7 +7691,7 @@ export const products: Product[] = [
         "title": "Kid's Toddler (36'' x 48'') / Minky Navy",
         "material": "Minky",
         "size": "Standard",
-        "available": false,
+        "available": true,
         "price": 49,
         "compareAtPrice": 0,
         "sku": ""
@@ -7700,7 +7700,7 @@ export const products: Product[] = [
         "title": "Kid's Toddler (36'' x 48'') / Minky Red",
         "material": "Minky",
         "size": "Standard",
-        "available": false,
+        "available": true,
         "price": 49,
         "compareAtPrice": 0,
         "sku": ""
@@ -7709,7 +7709,7 @@ export const products: Product[] = [
         "title": "Kid's Toddler (36'' x 48'') / Minky Green",
         "material": "Minky",
         "size": "Standard",
-        "available": false,
+        "available": true,
         "price": 49,
         "compareAtPrice": 0,
         "sku": ""
@@ -7718,7 +7718,7 @@ export const products: Product[] = [
         "title": "Kid's Toddler (36'' x 48'') / Minky Light Grey",
         "material": "Minky",
         "size": "Standard",
-        "available": false,
+        "available": true,
         "price": 49,
         "compareAtPrice": 0,
         "sku": ""
@@ -7727,7 +7727,7 @@ export const products: Product[] = [
         "title": "Kid's Toddler (36'' x 48'') / Minky Dark Blue",
         "material": "Minky",
         "size": "Standard",
-        "available": false,
+        "available": true,
         "price": 49,
         "compareAtPrice": 0,
         "sku": ""
@@ -7736,7 +7736,7 @@ export const products: Product[] = [
         "title": "Kid's Toddler (36'' x 48'') / Minky Grey",
         "material": "Minky",
         "size": "Standard",
-        "available": false,
+        "available": true,
         "price": 49,
         "compareAtPrice": 0,
         "sku": ""
@@ -7745,7 +7745,7 @@ export const products: Product[] = [
         "title": "Kid's Toddler (36'' x 48'') / Cotton Light Grey",
         "material": "Cotton",
         "size": "Standard",
-        "available": false,
+        "available": true,
         "price": 49,
         "compareAtPrice": 0,
         "sku": ""
@@ -7754,7 +7754,7 @@ export const products: Product[] = [
         "title": "Kid's Toddler (36'' x 48'') / Cotton Infinite",
         "material": "Cotton",
         "size": "Standard",
-        "available": false,
+        "available": true,
         "price": 49,
         "compareAtPrice": 0,
         "sku": ""
@@ -7763,7 +7763,7 @@ export const products: Product[] = [
         "title": "Kid's Toddler (36'' x 48'') / Cotton Light Blue",
         "material": "Cotton",
         "size": "Standard",
-        "available": false,
+        "available": true,
         "price": 35,
         "compareAtPrice": 0,
         "sku": ""
@@ -7772,7 +7772,7 @@ export const products: Product[] = [
         "title": "Kid's Twin (41'' x 60'') / Cotton Charcoal",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 39.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -7781,7 +7781,7 @@ export const products: Product[] = [
         "title": "Kid's Twin (41'' x 60'') / Cotton Midnight Blue",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 39.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -7790,7 +7790,7 @@ export const products: Product[] = [
         "title": "Kid's Twin (41'' x 60'') / Cotton Penguin",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 39.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -7799,7 +7799,7 @@ export const products: Product[] = [
         "title": "Kid's Twin (41'' x 60'') / Cotton Pure White",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 39.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -7808,7 +7808,7 @@ export const products: Product[] = [
         "title": "Kid's Twin (41'' x 60'') / Cotton Monaco Blue",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 39.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -7817,7 +7817,7 @@ export const products: Product[] = [
         "title": "Kid's Twin (41'' x 60'') / Cotton Sprout Green",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 39.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -7826,7 +7826,7 @@ export const products: Product[] = [
         "title": "Kid's Twin (41'' x 60'') / Cotton Blue White Stripe",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 39.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -7835,7 +7835,7 @@ export const products: Product[] = [
         "title": "Kid's Twin (41'' x 60'') / Cotton Lattice Scroll",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 39.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -7844,7 +7844,7 @@ export const products: Product[] = [
         "title": "Kid's Twin (41'' x 60'') / Cotton Terrazzo",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 39.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -7853,7 +7853,7 @@ export const products: Product[] = [
         "title": "Kid's Twin (41'' x 60'') / Cotton Army Green",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 39.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -7862,7 +7862,7 @@ export const products: Product[] = [
         "title": "Kid's Twin (41'' x 60'') / Bamboo Light Grey",
         "material": "Bamboo",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 49,
         "compareAtPrice": 0,
         "sku": ""
@@ -7871,7 +7871,7 @@ export const products: Product[] = [
         "title": "Kid's Twin (41'' x 60'') / Bamboo Ocean Blue",
         "material": "Bamboo",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 49,
         "compareAtPrice": 0,
         "sku": ""
@@ -7880,7 +7880,7 @@ export const products: Product[] = [
         "title": "Kid's Twin (41'' x 60'') / Bamboo Fresh Mint",
         "material": "Bamboo",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 49,
         "compareAtPrice": 0,
         "sku": ""
@@ -7889,7 +7889,7 @@ export const products: Product[] = [
         "title": "Kid's Twin (41'' x 60'') / Bamboo White",
         "material": "Bamboo",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 49,
         "compareAtPrice": 0,
         "sku": ""
@@ -7898,7 +7898,7 @@ export const products: Product[] = [
         "title": "Kid's Twin (41'' x 60'') / Bamboo Charcoal",
         "material": "Bamboo",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 49,
         "compareAtPrice": 0,
         "sku": ""
@@ -7907,7 +7907,7 @@ export const products: Product[] = [
         "title": "Kid's Twin (41'' x 60'') / Bamboo Gradient Dark Grey",
         "material": "Bamboo",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 49,
         "compareAtPrice": 0,
         "sku": ""
@@ -7916,7 +7916,7 @@ export const products: Product[] = [
         "title": "Kid's Twin (41'' x 60'') / Cooling PE Feather",
         "material": "Standard",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 49,
         "compareAtPrice": 0,
         "sku": ""
@@ -7925,7 +7925,7 @@ export const products: Product[] = [
         "title": "Kid's Twin (41'' x 60'') / Cooling PE Pale Pink",
         "material": "Standard",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 49,
         "compareAtPrice": 0,
         "sku": ""
@@ -7934,7 +7934,7 @@ export const products: Product[] = [
         "title": "Kid's Twin (41'' x 60'') / Bamboo Rose",
         "material": "Bamboo",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 49,
         "compareAtPrice": 0,
         "sku": ""
@@ -7943,7 +7943,7 @@ export const products: Product[] = [
         "title": "Kid's Twin (41'' x 60'') / Reversible Blue Steal",
         "material": "Standard",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 49,
         "compareAtPrice": 0,
         "sku": ""
@@ -7952,7 +7952,7 @@ export const products: Product[] = [
         "title": "Kid's Twin (41'' x 60'') / Reversible Blue Grey",
         "material": "Standard",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 49,
         "compareAtPrice": 0,
         "sku": ""
@@ -7961,7 +7961,7 @@ export const products: Product[] = [
         "title": "Kid's Twin (41'' x 60'') / Reversible Navy Silver",
         "material": "Standard",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 49,
         "compareAtPrice": 0,
         "sku": ""
@@ -7970,7 +7970,7 @@ export const products: Product[] = [
         "title": "Kid's Twin (41'' x 60'') / Linen Khaki",
         "material": "Linen",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 49,
         "compareAtPrice": 0,
         "sku": ""
@@ -7979,7 +7979,7 @@ export const products: Product[] = [
         "title": "Kid's Twin (41'' x 60'') / Linen Army Green",
         "material": "Linen",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 49,
         "compareAtPrice": 0,
         "sku": ""
@@ -7988,7 +7988,7 @@ export const products: Product[] = [
         "title": "Kid's Twin (41'' x 60'') / Linen Dark Grey",
         "material": "Linen",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 49,
         "compareAtPrice": 0,
         "sku": ""
@@ -7997,7 +7997,7 @@ export const products: Product[] = [
         "title": "Kid's Twin (41'' x 60'') / Minky Dinosaur",
         "material": "Minky",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 49,
         "compareAtPrice": 0,
         "sku": ""
@@ -8006,7 +8006,7 @@ export const products: Product[] = [
         "title": "Kid's Twin (41'' x 60'') / Minky Pineapple",
         "material": "Minky",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 49,
         "compareAtPrice": 0,
         "sku": ""
@@ -8024,7 +8024,7 @@ export const products: Product[] = [
         "title": "Kid's Twin (41'' x 60'') / Minky Mermaid",
         "material": "Minky",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 49,
         "compareAtPrice": 0,
         "sku": ""
@@ -8033,7 +8033,7 @@ export const products: Product[] = [
         "title": "Kid's Twin (41'' x 60'') / Minky Plaid",
         "material": "Minky",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 49,
         "compareAtPrice": 0,
         "sku": ""
@@ -8042,7 +8042,7 @@ export const products: Product[] = [
         "title": "Kid's Twin (41'' x 60'') / Minky Navy",
         "material": "Minky",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 49,
         "compareAtPrice": 0,
         "sku": ""
@@ -8060,7 +8060,7 @@ export const products: Product[] = [
         "title": "Kid's Twin (41'' x 60'') / Minky Green",
         "material": "Minky",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 49,
         "compareAtPrice": 0,
         "sku": ""
@@ -8069,7 +8069,7 @@ export const products: Product[] = [
         "title": "Kid's Twin (41'' x 60'') / Minky Light Grey",
         "material": "Minky",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 49,
         "compareAtPrice": 0,
         "sku": ""
@@ -8078,7 +8078,7 @@ export const products: Product[] = [
         "title": "Kid's Twin (41'' x 60'') / Minky Dark Blue",
         "material": "Minky",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 49,
         "compareAtPrice": 0,
         "sku": ""
@@ -8087,7 +8087,7 @@ export const products: Product[] = [
         "title": "Kid's Twin (41'' x 60'') / Minky Grey",
         "material": "Minky",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 49,
         "compareAtPrice": 0,
         "sku": ""
@@ -8096,7 +8096,7 @@ export const products: Product[] = [
         "title": "Kid's Twin (41'' x 60'') / Cotton Light Grey",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 39.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -8105,7 +8105,7 @@ export const products: Product[] = [
         "title": "Kid's Twin (41'' x 60'') / Cotton Infinite",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 39.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -8114,7 +8114,7 @@ export const products: Product[] = [
         "title": "Kid's Twin (41'' x 60'') / Cotton Light Blue",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 39.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -8339,7 +8339,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Cotton Penguin",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 48,
         "compareAtPrice": 0,
         "sku": ""
@@ -8348,7 +8348,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Cotton Time Trace",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 45,
         "compareAtPrice": 0,
         "sku": ""
@@ -8357,7 +8357,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Cotton Sand",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 55,
         "compareAtPrice": 0,
         "sku": ""
@@ -8366,7 +8366,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Cotton Pure White",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 55,
         "compareAtPrice": 0,
         "sku": ""
@@ -8375,7 +8375,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Cotton Monaco Blue",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 48,
         "compareAtPrice": 0,
         "sku": ""
@@ -8384,7 +8384,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Cotton Lattice Scroll",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 45,
         "compareAtPrice": 0,
         "sku": ""
@@ -8393,7 +8393,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Cotton Small Tree",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 55,
         "compareAtPrice": 0,
         "sku": ""
@@ -8402,7 +8402,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Cotton Sateen Lavender",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 55,
         "compareAtPrice": 0,
         "sku": ""
@@ -8411,7 +8411,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Cotton Khaki",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 55,
         "compareAtPrice": 0,
         "sku": ""
@@ -8420,7 +8420,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Cotton Red Blue",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 45,
         "compareAtPrice": 0,
         "sku": ""
@@ -8438,7 +8438,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Bamboo Light Grey",
         "material": "Bamboo",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 59,
         "compareAtPrice": 0,
         "sku": ""
@@ -8447,7 +8447,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Bamboo Ocean Blue",
         "material": "Bamboo",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 49,
         "compareAtPrice": 0,
         "sku": ""
@@ -8456,7 +8456,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Bamboo Fresh Mint",
         "material": "Bamboo",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 55,
         "compareAtPrice": 0,
         "sku": ""
@@ -8492,7 +8492,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Cooling PE Feather",
         "material": "Standard",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 49,
         "compareAtPrice": 0,
         "sku": ""
@@ -8501,7 +8501,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Cooling PE Pale Pink",
         "material": "Standard",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 59,
         "compareAtPrice": 0,
         "sku": ""
@@ -8510,7 +8510,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Cotton-Polyester Yellow Green",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 49,
         "compareAtPrice": 0,
         "sku": ""
@@ -8519,7 +8519,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Linen Khaki",
         "material": "Linen",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 79.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -8528,7 +8528,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Linen Army Green",
         "material": "Linen",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 79.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -8537,7 +8537,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Linen Dark Grey",
         "material": "Linen",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 75,
         "compareAtPrice": 0,
         "sku": ""
@@ -8546,7 +8546,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Minky Diamond Quilted",
         "material": "Minky",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 69.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -8555,7 +8555,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Minky Lattice Scroll",
         "material": "Minky",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 69.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -8564,7 +8564,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Minky Red",
         "material": "Minky",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 49.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -8573,7 +8573,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Minky Green",
         "material": "Minky",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 49.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -8582,7 +8582,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Minky Light Grey",
         "material": "Minky",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 49,
         "compareAtPrice": 0,
         "sku": ""
@@ -8591,7 +8591,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Minky Dark Blue",
         "material": "Minky",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 49,
         "compareAtPrice": 0,
         "sku": ""
@@ -8600,7 +8600,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Minky Flamingos",
         "material": "Minky",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 55,
         "compareAtPrice": 0,
         "sku": ""
@@ -8618,7 +8618,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Cooling Nylon/PE Light Grey",
         "material": "Standard",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 59.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -8627,7 +8627,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Plaid",
         "material": "Standard",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 55,
         "compareAtPrice": 0,
         "sku": ""
@@ -8636,7 +8636,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Minky Infinite",
         "material": "Minky",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 49.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -8663,7 +8663,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / 3 Side Zipper - Bamboo Green",
         "material": "Bamboo",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 69,
         "compareAtPrice": 0,
         "sku": ""
@@ -8672,7 +8672,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / 3 Side Zipper - Cotton White",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 69.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -8681,7 +8681,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / 3 Side Zipper - Bamboo Blue Gray",
         "material": "Bamboo",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 69,
         "compareAtPrice": 0,
         "sku": ""
@@ -8800,7 +8800,7 @@ export const products: Product[] = [
         "title": "King (80'' x 87'') / Cotton Charcoal",
         "material": "Cotton",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 69,
         "compareAtPrice": 0,
         "sku": ""
@@ -8809,7 +8809,7 @@ export const products: Product[] = [
         "title": "King (80'' x 87'') / Cotton Sand",
         "material": "Cotton",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 69,
         "compareAtPrice": 0,
         "sku": ""
@@ -8818,7 +8818,7 @@ export const products: Product[] = [
         "title": "King (80'' x 87'') / 3 Side Zipper - Cotton White",
         "material": "Cotton",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 99,
         "compareAtPrice": 0,
         "sku": ""
@@ -8827,7 +8827,7 @@ export const products: Product[] = [
         "title": "King (80'' x 87'') / Cotton Lattice Scroll",
         "material": "Cotton",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 69,
         "compareAtPrice": 0,
         "sku": ""
@@ -8836,7 +8836,7 @@ export const products: Product[] = [
         "title": "King (80'' x 87'') / Cotton Army Green",
         "material": "Cotton",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 69,
         "compareAtPrice": 0,
         "sku": ""
@@ -8845,7 +8845,7 @@ export const products: Product[] = [
         "title": "King (80'' x 87'') / Bamboo Light Grey",
         "material": "Bamboo",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 79.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -8854,7 +8854,7 @@ export const products: Product[] = [
         "title": "King (80'' x 87'') / Bamboo Ocean Blue",
         "material": "Bamboo",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 79.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -8872,7 +8872,7 @@ export const products: Product[] = [
         "title": "King (80'' x 87'') / Bamboo White",
         "material": "Bamboo",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 79.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -8881,7 +8881,7 @@ export const products: Product[] = [
         "title": "King (80'' x 87'') / Bamboo Charcoal",
         "material": "Bamboo",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 89.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -8890,7 +8890,7 @@ export const products: Product[] = [
         "title": "King (80'' x 87'') / Bamboo Gradient Dark Grey",
         "material": "Bamboo",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 79.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -8899,7 +8899,7 @@ export const products: Product[] = [
         "title": "King (80'' x 87'') / Cooling PE Feather",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 79.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -8908,7 +8908,7 @@ export const products: Product[] = [
         "title": "King (80'' x 87'') / Cooling PE Pale Pink",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 79.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -8917,7 +8917,7 @@ export const products: Product[] = [
         "title": "King (80'' x 87'') / Linen Army Green",
         "material": "Linen",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 89.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -8926,7 +8926,7 @@ export const products: Product[] = [
         "title": "King (80'' x 87'') / Minky Navy",
         "material": "Minky",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 59.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -8935,7 +8935,7 @@ export const products: Product[] = [
         "title": "King (80'' x 87'') / Minky Light Grey",
         "material": "Minky",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 59.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -8944,7 +8944,7 @@ export const products: Product[] = [
         "title": "King (80'' x 87'') / Cooling PE Light Grey",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 79.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -8953,7 +8953,7 @@ export const products: Product[] = [
         "title": "King (80'' x 87'') / Cotton Light Blue",
         "material": "Cotton",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 45,
         "compareAtPrice": 0,
         "sku": ""
@@ -8980,7 +8980,7 @@ export const products: Product[] = [
         "title": "King (80'' x 87'') / Reversible Light Grey",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 79.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -8998,7 +8998,7 @@ export const products: Product[] = [
         "title": "King (80'' x 87'') / 3 Side Zipper - Waffle Oatmeal",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 99.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -9007,7 +9007,7 @@ export const products: Product[] = [
         "title": "King (80'' x 87'') / 3 Side Zipper - Bamboo Blue Gray",
         "material": "Bamboo",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 99,
         "compareAtPrice": 0,
         "sku": ""
@@ -9016,7 +9016,7 @@ export const products: Product[] = [
         "title": "King (80'' x 87'') / 3 Side Zipper - Bamboo Green",
         "material": "Bamboo",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 99,
         "compareAtPrice": 0,
         "sku": ""
@@ -9034,7 +9034,7 @@ export const products: Product[] = [
         "title": "King (80'' x 87'') / 3 Side Zipper - Bamboo Rose Purple",
         "material": "Bamboo",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 99,
         "compareAtPrice": 0,
         "sku": ""
@@ -9043,7 +9043,7 @@ export const products: Product[] = [
         "title": "Cal King (88'' x 104'') / Cotton Charcoal",
         "material": "Cotton",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 79,
         "compareAtPrice": 0,
         "sku": ""
@@ -9052,7 +9052,7 @@ export const products: Product[] = [
         "title": "Cal King (88'' x 104'') / 3 Side Zipper - Cotton White",
         "material": "Cotton",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 109.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -9079,7 +9079,7 @@ export const products: Product[] = [
         "title": "Cal King (88'' x 104'') / Bamboo Ocean Blue",
         "material": "Bamboo",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 94.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -9088,7 +9088,7 @@ export const products: Product[] = [
         "title": "Cal King (88'' x 104'') / Bamboo Fresh Mint",
         "material": "Bamboo",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 94.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -9106,7 +9106,7 @@ export const products: Product[] = [
         "title": "Cal King (88'' x 104'') / Bamboo Charcoal",
         "material": "Bamboo",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 99.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -9115,7 +9115,7 @@ export const products: Product[] = [
         "title": "Cal King (88'' x 104'') / Linen Army Green",
         "material": "Linen",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 119.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -9133,7 +9133,7 @@ export const products: Product[] = [
         "title": "Cal King (88'' x 104'') / Bamboo Brown",
         "material": "Bamboo",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 94.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -9142,7 +9142,7 @@ export const products: Product[] = [
         "title": "Cal King (88'' x 104'') / Linen Khaki",
         "material": "Linen",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 119.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -9151,7 +9151,7 @@ export const products: Product[] = [
         "title": "Cal King (88'' x 104'') / Bamboo Lavender Purple",
         "material": "Bamboo",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 94.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -9178,7 +9178,7 @@ export const products: Product[] = [
         "title": "Cal King (88'' x 104'') / 3 Side Zipper - Bamboo Blue Gray",
         "material": "Bamboo",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 109.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -9187,7 +9187,7 @@ export const products: Product[] = [
         "title": "Cal King (88'' x 104'') / 3 Side Zipper - Bamboo Green",
         "material": "Bamboo",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 109.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -9196,7 +9196,7 @@ export const products: Product[] = [
         "title": "Cal King (88'' x 104'') / 3 Side Zipper - Cotton Dark Grey",
         "material": "Cotton",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 109.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -9214,7 +9214,7 @@ export const products: Product[] = [
         "title": "Cal King (88'' x 104'') / 3 Side Zipper - Bamboo Rose Purple",
         "material": "Bamboo",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 109.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -9365,7 +9365,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Cotton Time Trace",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 39,
         "compareAtPrice": 0,
         "sku": ""
@@ -9374,7 +9374,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Cotton Pure White",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 49,
         "compareAtPrice": 0,
         "sku": ""
@@ -9383,7 +9383,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Cotton Monaco Blue",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 49,
         "compareAtPrice": 0,
         "sku": ""
@@ -9401,7 +9401,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Cotton Sprout Green",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 49,
         "compareAtPrice": 0,
         "sku": ""
@@ -9410,7 +9410,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Cotton Blue White Stripe",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 49,
         "compareAtPrice": 0,
         "sku": ""
@@ -9437,7 +9437,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Cotton Khaki",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 39,
         "compareAtPrice": 0,
         "sku": ""
@@ -9446,7 +9446,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Cotton Brandied Apricot",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 39,
         "compareAtPrice": 0,
         "sku": ""
@@ -9455,7 +9455,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Cotton Infinite",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 49,
         "compareAtPrice": 0,
         "sku": ""
@@ -9464,7 +9464,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Cotton Lattice Scroll",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 49,
         "compareAtPrice": 0,
         "sku": ""
@@ -9473,7 +9473,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Cotton Light Grey",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 49,
         "compareAtPrice": 0,
         "sku": ""
@@ -9482,7 +9482,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Bamboo Light Grey",
         "material": "Bamboo",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 49,
         "compareAtPrice": 0,
         "sku": ""
@@ -9536,7 +9536,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Bamboo Brown",
         "material": "Bamboo",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 49.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -9545,7 +9545,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Bamboo Dark Blue",
         "material": "Bamboo",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 49.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -9563,7 +9563,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Bamboo Light Blue",
         "material": "Bamboo",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 49.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -9572,7 +9572,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Bamboo Flower",
         "material": "Bamboo",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 49.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -9581,7 +9581,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Bamboo Purple",
         "material": "Bamboo",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 49.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -9590,7 +9590,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Bamboo Lavender",
         "material": "Bamboo",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 49.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -9608,7 +9608,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Cooling PE Feather",
         "material": "Standard",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 49,
         "compareAtPrice": 0,
         "sku": ""
@@ -9617,7 +9617,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Cooling PE Pale Pink",
         "material": "Standard",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 49,
         "compareAtPrice": 0,
         "sku": ""
@@ -9626,7 +9626,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Cotton-Polyester Yellow Green",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 35.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -9644,7 +9644,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Reversible Navy Silver",
         "material": "Standard",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 59.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -9653,7 +9653,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Linen Khaki",
         "material": "Linen",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 65,
         "compareAtPrice": 0,
         "sku": ""
@@ -9662,7 +9662,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Linen Army Green",
         "material": "Linen",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 65,
         "compareAtPrice": 0,
         "sku": ""
@@ -9671,7 +9671,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Linen Dark Grey",
         "material": "Linen",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 65,
         "compareAtPrice": 0,
         "sku": ""
@@ -9680,7 +9680,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Minky Diamond",
         "material": "Minky",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 65,
         "compareAtPrice": 0,
         "sku": ""
@@ -9689,7 +9689,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Minky Pineapple",
         "material": "Minky",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 45,
         "compareAtPrice": 0,
         "sku": ""
@@ -9716,7 +9716,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Minky Infinite",
         "material": "Minky",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 48.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -9734,7 +9734,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / 3 Side Zipper - Waffle Oatmeal",
         "material": "Standard",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 59.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -9743,7 +9743,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / 3 Side Zipper - Bamboo Blue Gray",
         "material": "Bamboo",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 59.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -9761,7 +9761,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / 3 Side Zipper - Cotton Dark Grey",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 59.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -9905,7 +9905,7 @@ export const products: Product[] = [
         "title": "Kids Twin (41'' x 60'') / Cotton Dark Grey 3.0",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 75,
         "compareAtPrice": 0,
         "sku": ""
@@ -9914,7 +9914,7 @@ export const products: Product[] = [
         "title": "Kids Twin (41'' x 60'') / Cotton Light Grey 3.0",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 69.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -9923,7 +9923,7 @@ export const products: Product[] = [
         "title": "Kids Twin (41'' x 60'') / Cotton White Goose 2.0",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 75,
         "compareAtPrice": 0,
         "sku": ""
@@ -9932,7 +9932,7 @@ export const products: Product[] = [
         "title": "Kids Twin (41'' x 60'') / Cotton Mocha Bear 2.0",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 75,
         "compareAtPrice": 0,
         "sku": ""
@@ -9941,7 +9941,7 @@ export const products: Product[] = [
         "title": "Kids Twin (41'' x 60'') / Cotton Terrazzo 2.0",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 75,
         "compareAtPrice": 0,
         "sku": ""
@@ -9959,7 +9959,7 @@ export const products: Product[] = [
         "title": "Kids Twin (41'' x 60'') / Bamboo Light Grey 3.0",
         "material": "Bamboo",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 79,
         "compareAtPrice": 0,
         "sku": ""
@@ -9968,7 +9968,7 @@ export const products: Product[] = [
         "title": "Kids Twin (41'' x 60'') / Cotton Army Green 3.0",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 69.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -9977,7 +9977,7 @@ export const products: Product[] = [
         "title": "Kids Twin (41'' x 60'') / Cotton Blue White 2.0",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 75,
         "compareAtPrice": 0,
         "sku": ""
@@ -9986,7 +9986,7 @@ export const products: Product[] = [
         "title": "Kids Twin (41'' x 60'') / Cotton Infinite 2.0",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 75,
         "compareAtPrice": 0,
         "sku": ""
@@ -9995,7 +9995,7 @@ export const products: Product[] = [
         "title": "Kids Twin (41'' x 60'') / Bamboo Pink 2.0",
         "material": "Bamboo",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 75,
         "compareAtPrice": 0,
         "sku": ""
@@ -10004,7 +10004,7 @@ export const products: Product[] = [
         "title": "Kids Twin (41'' x 60'') / Cotton Astronaut 2.0",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 85,
         "compareAtPrice": 0,
         "sku": ""
@@ -10013,7 +10013,7 @@ export const products: Product[] = [
         "title": "Kids Twin (41'' x 60'') / Bamboo Flower 2.0",
         "material": "Bamboo",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 89,
         "compareAtPrice": 0,
         "sku": ""
@@ -10022,7 +10022,7 @@ export const products: Product[] = [
         "title": "Kids Set (40'' x 50'') / Puppy Set",
         "material": "Standard",
         "size": "Standard",
-        "available": false,
+        "available": true,
         "price": 109,
         "compareAtPrice": 0,
         "sku": ""
@@ -10049,7 +10049,7 @@ export const products: Product[] = [
         "title": "Kids Set (40'' x 50'') / Pink Rainbow Set",
         "material": "Standard",
         "size": "Standard",
-        "available": false,
+        "available": true,
         "price": 109,
         "compareAtPrice": 0,
         "sku": ""
@@ -10058,7 +10058,7 @@ export const products: Product[] = [
         "title": "Portable (29'' x 24'') / Microfiber Grey 3.0",
         "material": "Microfiber",
         "size": "Standard",
-        "available": false,
+        "available": true,
         "price": 39.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -10085,7 +10085,7 @@ export const products: Product[] = [
         "title": "Kids Twin (41'' x 60'') / Bamboo Matcha Green 3.0",
         "material": "Bamboo",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 79,
         "compareAtPrice": 0,
         "sku": ""
@@ -10202,7 +10202,7 @@ export const products: Product[] = [
         "title": "Kids Twin (36'' x 48'') / Cotton Penguin 2.0",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 65,
         "compareAtPrice": 0,
         "sku": ""
@@ -10211,7 +10211,7 @@ export const products: Product[] = [
         "title": "Kids Twin (36'' x 48'') / Cooling PE Feather 3.0",
         "material": "Standard",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 69.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -10220,7 +10220,7 @@ export const products: Product[] = [
         "title": "Kids Twin (36'' x 48'') / Cooling PE Light Grey 3.0",
         "material": "Standard",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 69.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -10229,7 +10229,7 @@ export const products: Product[] = [
         "title": "Kids Twin (36'' x 48'') / Cooling PE Pale Pink 3.0",
         "material": "Standard",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 69.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -10238,7 +10238,7 @@ export const products: Product[] = [
         "title": "Kids Twin (36'' x 48'') / Cotton Super Lightning 2.0",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 39.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -10247,7 +10247,7 @@ export const products: Product[] = [
         "title": "Kids Twin (36'' x 48'') / Cotton Blue White 2.0",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 65,
         "compareAtPrice": 0,
         "sku": ""
@@ -10256,7 +10256,7 @@ export const products: Product[] = [
         "title": "Kids Twin (36'' x 48'') / Cotton Terrazzo 2.0",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 65,
         "compareAtPrice": 0,
         "sku": ""
@@ -10265,7 +10265,7 @@ export const products: Product[] = [
         "title": "Kids Twin (36'' x 48'') / Cotton Brandied Apricot 2.0",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 65,
         "compareAtPrice": 0,
         "sku": ""
@@ -10274,7 +10274,7 @@ export const products: Product[] = [
         "title": "Kids Twin (36'' x 48'') / Cotton Light Blue 2.0",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 65,
         "compareAtPrice": 0,
         "sku": ""
@@ -10283,7 +10283,7 @@ export const products: Product[] = [
         "title": "Kids Twin (36'' x 48'') / Cotton Monaco Blue 2.0",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 65,
         "compareAtPrice": 0,
         "sku": ""
@@ -10310,7 +10310,7 @@ export const products: Product[] = [
         "title": "Kids Set (40'' x 50'') / Pink Rainbow Set",
         "material": "Standard",
         "size": "5 lb",
-        "available": false,
+        "available": true,
         "price": 99,
         "compareAtPrice": 0,
         "sku": ""
@@ -10463,7 +10463,7 @@ export const products: Product[] = [
         "title": "King (80'' x 87'') / Bamboo Blue Grey 2.0",
         "material": "Bamboo",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 169,
         "compareAtPrice": 0,
         "sku": ""
@@ -10472,7 +10472,7 @@ export const products: Product[] = [
         "title": "King (80'' x 87'') / Bamboo Fresh Mint 2.0",
         "material": "Bamboo",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 169,
         "compareAtPrice": 0,
         "sku": ""
@@ -10481,7 +10481,7 @@ export const products: Product[] = [
         "title": "King (80'' x 87'') / Bamboo Charcoal 2.0",
         "material": "Bamboo",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 169,
         "compareAtPrice": 0,
         "sku": ""
@@ -10490,7 +10490,7 @@ export const products: Product[] = [
         "title": "King (80'' x 87'') / Bamboo Light Grey 2.0",
         "material": "Bamboo",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 169,
         "compareAtPrice": 0,
         "sku": ""
@@ -10499,7 +10499,7 @@ export const products: Product[] = [
         "title": "King (80'' x 87'') / Bamboo Gradient Dark Grey 2.0",
         "material": "Bamboo",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 169,
         "compareAtPrice": 0,
         "sku": ""
@@ -10508,7 +10508,7 @@ export const products: Product[] = [
         "title": "King (80'' x 87'') / Bamboo White 2.0",
         "material": "Bamboo",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 169,
         "compareAtPrice": 0,
         "sku": ""
@@ -10526,7 +10526,7 @@ export const products: Product[] = [
         "title": "King (80'' x 87'') / Cotton Light Grey 2.0",
         "material": "Cotton",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 159,
         "compareAtPrice": 0,
         "sku": ""
@@ -10535,7 +10535,7 @@ export const products: Product[] = [
         "title": "King (80'' x 87'') / Cotton White 2.0",
         "material": "Cotton",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 169,
         "compareAtPrice": 0,
         "sku": ""
@@ -10553,7 +10553,7 @@ export const products: Product[] = [
         "title": "King (80'' x 87'') / Cotton Dark Grey 3.0",
         "material": "Cotton",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 179,
         "compareAtPrice": 0,
         "sku": ""
@@ -10562,7 +10562,7 @@ export const products: Product[] = [
         "title": "King (80'' x 87'') / Cotton Navy 3.0",
         "material": "Cotton",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 179,
         "compareAtPrice": 0,
         "sku": ""
@@ -10589,7 +10589,7 @@ export const products: Product[] = [
         "title": "California King (88'' x 104'') / Dual Side Grey 3.0",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 199.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -10625,7 +10625,7 @@ export const products: Product[] = [
         "title": "California King (88'' x 104'') / Cotton-Linen Damask 3.0",
         "material": "Cotton",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 179.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -10634,7 +10634,7 @@ export const products: Product[] = [
         "title": "California King (88'' x 104'') / Cotton-Linen Botanical 3.0",
         "material": "Cotton",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 179.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -10643,7 +10643,7 @@ export const products: Product[] = [
         "title": "California King (88'' x 104'') / Cooling PE Feather 3.0",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 159.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -10661,7 +10661,7 @@ export const products: Product[] = [
         "title": "California King (88'' x 104'') / Cotton Light Grey 3.0",
         "material": "Cotton",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 179.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -10688,7 +10688,7 @@ export const products: Product[] = [
         "title": "King (80'' x 87'') / Cotton Army Green 3.0",
         "material": "Cotton",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 179,
         "compareAtPrice": 0,
         "sku": ""
@@ -10706,7 +10706,7 @@ export const products: Product[] = [
         "title": "California King (88'' x 104'') / Cooling PE Pale Green 3.0",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 169,
         "compareAtPrice": 0,
         "sku": ""
@@ -10715,7 +10715,7 @@ export const products: Product[] = [
         "title": "California King (88'' x 104'') / Cooling PE Light Steel Blue 3.0",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 169,
         "compareAtPrice": 0,
         "sku": ""
@@ -10724,7 +10724,7 @@ export const products: Product[] = [
         "title": "California King (88'' x 104'') / Cooling PE Champagne Pink 3.0",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 169,
         "compareAtPrice": 0,
         "sku": ""
@@ -10733,7 +10733,7 @@ export const products: Product[] = [
         "title": "California King (88'' x 104'') / Cotton Fuchsia Purple 3.0",
         "material": "Cotton",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 139.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -10751,7 +10751,7 @@ export const products: Product[] = [
         "title": "King (90'' x 104'') / Bubble Tie-dye Brown 3.0",
         "material": "Standard",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 209,
         "compareAtPrice": 0,
         "sku": ""
@@ -10760,7 +10760,7 @@ export const products: Product[] = [
         "title": "California King (88'' x 104'') / Bamboo Matcha Green 3.0",
         "material": "Bamboo",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 239,
         "compareAtPrice": 0,
         "sku": ""
@@ -10778,7 +10778,7 @@ export const products: Product[] = [
         "title": "California King (88'' x 104'') / Bamboo Pink Rose 3.0",
         "material": "Bamboo",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 239,
         "compareAtPrice": 0,
         "sku": ""
@@ -10935,7 +10935,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Cotton Black 3.0",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 129.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -10953,7 +10953,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Cotton Sprout Green 2.0",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 129.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -10962,7 +10962,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Cotton Light Blue 2.0",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 139,
         "compareAtPrice": 0,
         "sku": ""
@@ -11007,7 +11007,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Cooling PE Jungle Bloom 3.0",
         "material": "Standard",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 109,
         "compareAtPrice": 0,
         "sku": ""
@@ -11025,7 +11025,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Bamboo Pink Rose 3.0",
         "material": "Bamboo",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 159.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -11034,7 +11034,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Bamboo Light Grey 3.0",
         "material": "Bamboo",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 159.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -11079,7 +11079,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Cotton Dark Grey 3.0",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 129.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -11097,7 +11097,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Bamboo Blue Grey 2.0",
         "material": "Bamboo",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 139,
         "compareAtPrice": 0,
         "sku": ""
@@ -11115,7 +11115,7 @@ export const products: Product[] = [
         "title": "King (80'' x 87'') / Cotton Charcoal 2.0",
         "material": "Cotton",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 179,
         "compareAtPrice": 0,
         "sku": ""
@@ -11160,7 +11160,7 @@ export const products: Product[] = [
         "title": "California King (88'' x 104'') / Cooling PE Jungle Bloom 3.0",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 149.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -11169,7 +11169,7 @@ export const products: Product[] = [
         "title": "California King (88'' x 104'') / Cotton-Linen Damask 3.0",
         "material": "Cotton",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 169.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -11178,7 +11178,7 @@ export const products: Product[] = [
         "title": "California King (88'' x 104'') / Cotton-Linen Campanula 3.0",
         "material": "Cotton",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 169.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -11187,7 +11187,7 @@ export const products: Product[] = [
         "title": "California King (88'' x 104'') / Bamboo Matcha Green 3.0",
         "material": "Bamboo",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 199,
         "compareAtPrice": 0,
         "sku": ""
@@ -11196,7 +11196,7 @@ export const products: Product[] = [
         "title": "California King (88'' x 104'') / Bamboo Pink Rose 3.0",
         "material": "Bamboo",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 199,
         "compareAtPrice": 0,
         "sku": ""
@@ -11241,7 +11241,7 @@ export const products: Product[] = [
         "title": "California King (88'' x 104'') / Bamboo Blue Grey 3.0",
         "material": "Bamboo",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 199,
         "compareAtPrice": 0,
         "sku": ""
@@ -11259,7 +11259,7 @@ export const products: Product[] = [
         "title": "California King (88'' x 104'') / Dual-Sided Blue Grey 3.0",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 199.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -11268,7 +11268,7 @@ export const products: Product[] = [
         "title": "California King (88'' x 104'') / Cotton Light Grey 3.0",
         "material": "Cotton",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 169.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -11286,7 +11286,7 @@ export const products: Product[] = [
         "title": "California King (88'' x 104'') / Cotton-Polyester Avocado White",
         "material": "Cotton",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 139,
         "compareAtPrice": 0,
         "sku": ""
@@ -11295,7 +11295,7 @@ export const products: Product[] = [
         "title": "California King (88'' x 104'') / Dual Side Grey 3.0",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 199.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -11331,7 +11331,7 @@ export const products: Product[] = [
         "title": "Full/Queen (90'' x 90'') / Bubble Black 3.0",
         "material": "Standard",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 149.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -11340,7 +11340,7 @@ export const products: Product[] = [
         "title": "Full/Queen (90'' x 90'') / Bubble Brown 3.0",
         "material": "Standard",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 149.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -11349,7 +11349,7 @@ export const products: Product[] = [
         "title": "Full/Queen (90'' x 90'') / Bubble Cream 3.0",
         "material": "Standard",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 149.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -11427,7 +11427,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Cotton Monaco Blue 2.0",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 89.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -11436,7 +11436,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Bamboo Khaki Flower 2.0",
         "material": "Bamboo",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 99,
         "compareAtPrice": 0,
         "sku": ""
@@ -11445,7 +11445,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Cotton Army Green 3.0",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 109.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -11454,7 +11454,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Dual Side Grey 3.0",
         "material": "Standard",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 139.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -11463,7 +11463,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Dual-Sided Blue Grey 3.0",
         "material": "Standard",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 139.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -11472,7 +11472,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Bamboo Light Grey 3.0",
         "material": "Bamboo",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 119.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -11481,7 +11481,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Bamboo Fresh Mint 2.0",
         "material": "Bamboo",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 109,
         "compareAtPrice": 0,
         "sku": ""
@@ -11490,7 +11490,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Bamboo Gradient Dark Grey 2.0",
         "material": "Bamboo",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 109,
         "compareAtPrice": 0,
         "sku": ""
@@ -11499,7 +11499,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Bamboo Charcoal 3.0",
         "material": "Bamboo",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 119.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -11508,7 +11508,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Bamboo Blue Grey 3.0",
         "material": "Bamboo",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 109,
         "compareAtPrice": 0,
         "sku": ""
@@ -11517,7 +11517,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Cooling PE Feather 3.0",
         "material": "Standard",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 105.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -11526,7 +11526,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Cooling PE Light Grey 3.0",
         "material": "Standard",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 105.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -11535,7 +11535,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Cooling PE Pale Pink 3.0",
         "material": "Standard",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 105.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -11544,7 +11544,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Bamboo Charcoal 2.0",
         "material": "Bamboo",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 109,
         "compareAtPrice": 0,
         "sku": ""
@@ -11553,7 +11553,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Cotton Sprout Green 2.0",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 89.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -11562,7 +11562,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Bamboo Light Grey 2.0",
         "material": "Bamboo",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 109,
         "compareAtPrice": 0,
         "sku": ""
@@ -11571,7 +11571,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Bamboo Khaki Flower 2.0",
         "material": "Bamboo",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 125,
         "compareAtPrice": 0,
         "sku": ""
@@ -11589,7 +11589,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Dual Side Grey 3.0",
         "material": "Standard",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 139.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -11616,7 +11616,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Bamboo Gradient Dark Grey 2.0",
         "material": "Bamboo",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 129,
         "compareAtPrice": 0,
         "sku": ""
@@ -11625,7 +11625,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Bamboo Charcoal 3.0",
         "material": "Bamboo",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 139.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -11634,7 +11634,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Cooling PE Feather 3.0",
         "material": "Standard",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 109.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -11643,7 +11643,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Cooling PE Light Grey 3.0",
         "material": "Standard",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 109.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -11652,7 +11652,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Cooling PE Pale Pink 3.0",
         "material": "Standard",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 109.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -11661,7 +11661,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Bamboo Charcoal 2.0",
         "material": "Bamboo",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 119,
         "compareAtPrice": 0,
         "sku": ""
@@ -11697,7 +11697,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Bamboo Cutting Motif 3.0",
         "material": "Bamboo",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 129.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -11715,7 +11715,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Bamboo Caribbean Sunset 3.0",
         "material": "Bamboo",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 139.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -11733,7 +11733,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Cotton lattice scroll 2.0",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 99.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -11751,7 +11751,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Cotton Light Grey 3.0",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 99.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -11760,7 +11760,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Cotton Infinite 2.0",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 99,
         "compareAtPrice": 0,
         "sku": ""
@@ -11787,7 +11787,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Cotton Magnolia 2.0",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 119,
         "compareAtPrice": 0,
         "sku": ""
@@ -11796,7 +11796,7 @@ export const products: Product[] = [
         "title": "California King (88'' x 104'') / Dual Side Grey 3.0",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 179,
         "compareAtPrice": 0,
         "sku": ""
@@ -11805,7 +11805,7 @@ export const products: Product[] = [
         "title": "California King (88'' x 104'') / Dual-Sided Blue Grey 3.0",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 179.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -11814,7 +11814,7 @@ export const products: Product[] = [
         "title": "California King (88'' x 104'') / Bamboo Light Grey 3.0",
         "material": "Bamboo",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 179,
         "compareAtPrice": 0,
         "sku": ""
@@ -11841,7 +11841,7 @@ export const products: Product[] = [
         "title": "California King (88'' x 104'') / Cooling PE Light Grey 3.0",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 179,
         "compareAtPrice": 0,
         "sku": ""
@@ -11868,7 +11868,7 @@ export const products: Product[] = [
         "title": "California King (88'' x 104'') / Cotton Light Grey 3.0",
         "material": "Cotton",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 159.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -11877,7 +11877,7 @@ export const products: Product[] = [
         "title": "King (80'' x 87'') / Cotton Army Green 3.0",
         "material": "Cotton",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 159,
         "compareAtPrice": 0,
         "sku": ""
@@ -11895,7 +11895,7 @@ export const products: Product[] = [
         "title": "King (80'' x 87'') / Cotton Charcoal 2.0",
         "material": "Cotton",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 159,
         "compareAtPrice": 0,
         "sku": ""
@@ -11904,7 +11904,7 @@ export const products: Product[] = [
         "title": "King (80'' x 87'') / Cotton Navy Blue 2.0",
         "material": "Cotton",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 159,
         "compareAtPrice": 0,
         "sku": ""
@@ -11976,7 +11976,7 @@ export const products: Product[] = [
         "title": "Full/Queen (90'' x 90'') / Bubble Black 3.0",
         "material": "Standard",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 139.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -11985,7 +11985,7 @@ export const products: Product[] = [
         "title": "King (90'' x 104'') / Bubble Black 3.0",
         "material": "Standard",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 159.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -11994,7 +11994,7 @@ export const products: Product[] = [
         "title": "King (90'' x 104'') / Bubble Light Grey 3.0",
         "material": "Standard",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 159.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -12003,7 +12003,7 @@ export const products: Product[] = [
         "title": "King (90'' x 104'') / Bubble Tie-dye Brown 3.0",
         "material": "Standard",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 159.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -12012,7 +12012,7 @@ export const products: Product[] = [
         "title": "King (90'' x 104'') / Bubble Cream 3.0",
         "material": "Standard",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 159.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -12039,7 +12039,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Bamboo Champagne Beige 3.0",
         "material": "Bamboo",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 139.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -12048,7 +12048,7 @@ export const products: Product[] = [
         "title": "California King (88'' x 104'') / Bamboo Champagne Beige 3.0",
         "material": "Bamboo",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 179,
         "compareAtPrice": 0,
         "sku": ""
@@ -12207,7 +12207,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Bamboo Light Grey 3.0",
         "material": "Bamboo",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 119.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -12261,7 +12261,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Cooling PE Pale Pink 3.0",
         "material": "Standard",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 99.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -12270,7 +12270,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Cooling PE Light Grey 3.0",
         "material": "Standard",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 99.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -12279,7 +12279,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Bamboo Blue Grey 2.0",
         "material": "Bamboo",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 119,
         "compareAtPrice": 0,
         "sku": ""
@@ -12288,7 +12288,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Bamboo Light Grey 2.0",
         "material": "Bamboo",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 119,
         "compareAtPrice": 0,
         "sku": ""
@@ -12297,7 +12297,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Cotton lattice scroll 2.0",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 89.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -12306,7 +12306,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Cooling PE Feather 3.0",
         "material": "Standard",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 99.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -12315,7 +12315,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Cotton Sand 2.0",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 89,
         "compareAtPrice": 0,
         "sku": ""
@@ -12324,7 +12324,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Cotton White 2.0",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 89.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -12333,7 +12333,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Cotton Bradied Apricot 2.0",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 89.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -12342,7 +12342,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Cotton Sprout Green 2.0",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 89.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -12351,7 +12351,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Cotton Light Blue 2.0",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 89.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -12369,7 +12369,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Dual-Sided Blue/Grey 3.0",
         "material": "Standard",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 109.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -12378,7 +12378,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Dual-Sided Light Grey 3.0",
         "material": "Standard",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 109.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -12396,7 +12396,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Bamboo Champagne Beige 3.0",
         "material": "Bamboo",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 119.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -12586,7 +12586,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Bamboo Blue Grey 2.0",
         "material": "Bamboo",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 89,
         "compareAtPrice": 0,
         "sku": ""
@@ -12604,7 +12604,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Bamboo Light Grey 3.0",
         "material": "Bamboo",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 79,
         "compareAtPrice": 0,
         "sku": ""
@@ -12613,7 +12613,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Cooling PE Feather 3.0",
         "material": "Standard",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 79,
         "compareAtPrice": 0,
         "sku": ""
@@ -12622,7 +12622,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Cooling PE Light Grey 3.0",
         "material": "Standard",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 79,
         "compareAtPrice": 0,
         "sku": ""
@@ -12631,7 +12631,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Cooling PE Pale Pink 3.0",
         "material": "Standard",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 79,
         "compareAtPrice": 0,
         "sku": ""
@@ -12640,7 +12640,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Cotton/Polyester Light Green/Grey 2.0",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 79,
         "compareAtPrice": 0,
         "sku": ""
@@ -12649,7 +12649,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Cotton/Polyester Deep Green/Grey 2.0",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 79,
         "compareAtPrice": 0,
         "sku": ""
@@ -12685,7 +12685,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Cotton Dark Grey 3.0",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 89,
         "compareAtPrice": 0,
         "sku": ""
@@ -12712,7 +12712,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Bamboo Champagne Beige 3.0",
         "material": "Bamboo",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 94,
         "compareAtPrice": 0,
         "sku": ""
@@ -12748,7 +12748,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Bamboo Champagne Beige 3.0",
         "material": "Bamboo",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 99.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -12766,7 +12766,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Cotton-Linen Damask 3.0",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 89,
         "compareAtPrice": 0,
         "sku": ""
@@ -12775,7 +12775,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Cotton-Linen Botanical 3.0",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 89,
         "compareAtPrice": 0,
         "sku": ""
@@ -12784,7 +12784,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Cotton-Linen Palmtree 3.0",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 89,
         "compareAtPrice": 0,
         "sku": ""
@@ -12793,7 +12793,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Cotton-Linen Campanula 3.0",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 89,
         "compareAtPrice": 0,
         "sku": ""
@@ -12802,7 +12802,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Cotton-Linen Damask 3.0",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 89,
         "compareAtPrice": 0,
         "sku": ""
@@ -12811,7 +12811,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Cotton-Linen Campanula 3.0",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 89,
         "compareAtPrice": 0,
         "sku": ""
@@ -12820,7 +12820,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Cotton-Linen Botanical 3.0",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 89,
         "compareAtPrice": 0,
         "sku": ""
@@ -12829,7 +12829,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Cotton-Linen Palmtree 3.0",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 89,
         "compareAtPrice": 0,
         "sku": ""
@@ -13003,7 +13003,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Bamboo Blue Grey 3.0",
         "material": "Bamboo",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 89,
         "compareAtPrice": 0,
         "sku": ""
@@ -13021,7 +13021,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Bamboo Champagne Beige 3.0",
         "material": "Bamboo",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 89,
         "compareAtPrice": 0,
         "sku": ""
@@ -13057,7 +13057,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Bamboo Fresh Mint 3.0",
         "material": "Bamboo",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 75,
         "compareAtPrice": 0,
         "sku": ""
@@ -13066,7 +13066,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Cotton-Linen Campanula 3.0",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 85,
         "compareAtPrice": 0,
         "sku": ""
@@ -13075,7 +13075,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Cotton-Linen Damask 3.0",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 85,
         "compareAtPrice": 0,
         "sku": ""
@@ -13084,7 +13084,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Cotton-Linen Botanical 3.0",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 85,
         "compareAtPrice": 0,
         "sku": ""
@@ -13093,7 +13093,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Cotton-Linen Palmtree 3.0",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 85,
         "compareAtPrice": 0,
         "sku": ""
@@ -13102,7 +13102,7 @@ export const products: Product[] = [
         "title": "Kids Twin (41'' x 60'') / Cotton Army Green 3.0",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 79,
         "compareAtPrice": 0,
         "sku": ""
@@ -13120,7 +13120,7 @@ export const products: Product[] = [
         "title": "Kids Twin (41'' x 60'') / Cotton Light Grey 3.0",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 79,
         "compareAtPrice": 0,
         "sku": ""
@@ -13129,7 +13129,7 @@ export const products: Product[] = [
         "title": "Kids Twin (41'' x 60'') / Cotton Dark Grey 3.0",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 79.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -13138,7 +13138,7 @@ export const products: Product[] = [
         "title": "Kids Twin (41'' x 60'') / Bamboo Fresh Mint 3.0",
         "material": "Bamboo",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 84.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -13147,7 +13147,7 @@ export const products: Product[] = [
         "title": "Kids Twin (41'' x 60'') / Bamboo Light Grey 3.0",
         "material": "Bamboo",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 84.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -13165,7 +13165,7 @@ export const products: Product[] = [
         "title": "Kids Twin (41'' x 60'') / Cooling PE Light Grey 3.0",
         "material": "Standard",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 75,
         "compareAtPrice": 0,
         "sku": ""
@@ -13174,7 +13174,7 @@ export const products: Product[] = [
         "title": "Kids Twin (41'' x 60'') / Cooling PE Pale Pink 3.0",
         "material": "Standard",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 75,
         "compareAtPrice": 0,
         "sku": ""
@@ -13183,7 +13183,7 @@ export const products: Product[] = [
         "title": "Kids Twin (41'' x 60'') / Bamboo Rose 2.0",
         "material": "Bamboo",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 79,
         "compareAtPrice": 0,
         "sku": ""
@@ -13192,7 +13192,7 @@ export const products: Product[] = [
         "title": "Kids Twin (41'' x 60'') / Cotton Unicorn 2.0",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 79,
         "compareAtPrice": 0,
         "sku": ""
@@ -13201,7 +13201,7 @@ export const products: Product[] = [
         "title": "Kids Twin (41'' x 60'') / Cotton Astronaut 2.0",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 89,
         "compareAtPrice": 0,
         "sku": ""
@@ -13210,7 +13210,7 @@ export const products: Product[] = [
         "title": "Kids Twin (41'' x 60'') / Cotton Penguin 2.0",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 79,
         "compareAtPrice": 0,
         "sku": ""
@@ -13219,7 +13219,7 @@ export const products: Product[] = [
         "title": "Kids Twin (41'' x 60'') / Bamboo Blue Grey 2.0",
         "material": "Bamboo",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 79,
         "compareAtPrice": 0,
         "sku": ""
@@ -13228,7 +13228,7 @@ export const products: Product[] = [
         "title": "Kids Twin (41'' x 60'') / Bamboo Fresh Mint 2.0",
         "material": "Bamboo",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 79,
         "compareAtPrice": 0,
         "sku": ""
@@ -13237,7 +13237,7 @@ export const products: Product[] = [
         "title": "Kids Twin (41'' x 60'') / Cotton White 2.0",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 69,
         "compareAtPrice": 0,
         "sku": ""
@@ -13246,7 +13246,7 @@ export const products: Product[] = [
         "title": "Kids Twin (41'' x 60'') / Cotton Monaco Blue 2.0",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 69,
         "compareAtPrice": 0,
         "sku": ""
@@ -13477,7 +13477,7 @@ export const products: Product[] = [
         "title": "King (80’’ x 87’') / Original Forest Green",
         "material": "Knitted",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 298,
         "compareAtPrice": 0,
         "sku": ""
@@ -13486,7 +13486,7 @@ export const products: Product[] = [
         "title": "King (80’’ x 87’') / Modal Tie Dye Calm Sea",
         "material": "Knitted",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 298,
         "compareAtPrice": 0,
         "sku": ""
@@ -13495,7 +13495,7 @@ export const products: Product[] = [
         "title": "King (80’’ x 87’') / Chenille Mysterious Forest",
         "material": "Chenille",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 298,
         "compareAtPrice": 0,
         "sku": ""
@@ -13504,7 +13504,7 @@ export const products: Product[] = [
         "title": "King (80’’ x 87’') / Chenille Night Sky",
         "material": "Chenille",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 298,
         "compareAtPrice": 0,
         "sku": ""
@@ -13513,7 +13513,7 @@ export const products: Product[] = [
         "title": "King (80’’ x 87’') / Cotton Light Grey",
         "material": "Cotton",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 298,
         "compareAtPrice": 0,
         "sku": ""
@@ -13531,7 +13531,7 @@ export const products: Product[] = [
         "title": "King (80’’ x 87’') / Modal Tie Dye Pink Sky",
         "material": "Knitted",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 298,
         "compareAtPrice": 0,
         "sku": ""
@@ -13540,7 +13540,7 @@ export const products: Product[] = [
         "title": "King (80’’ x 87’') / Velvet White",
         "material": "Velvet",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 298,
         "compareAtPrice": 0,
         "sku": ""
@@ -13549,7 +13549,7 @@ export const products: Product[] = [
         "title": "King (80’’ x 87’') / Original Yellow Fusion",
         "material": "Knitted",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 298,
         "compareAtPrice": 0,
         "sku": ""
@@ -13558,7 +13558,7 @@ export const products: Product[] = [
         "title": "King (80’’ x 87’') / Original Pacific Green",
         "material": "Knitted",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 298,
         "compareAtPrice": 0,
         "sku": ""
@@ -13567,7 +13567,7 @@ export const products: Product[] = [
         "title": "King (80’’ x 87’') / Velvet Light Grey",
         "material": "Velvet",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 268,
         "compareAtPrice": 0,
         "sku": ""
@@ -13576,7 +13576,7 @@ export const products: Product[] = [
         "title": "King (80’’ x 87’') / Original Blue Baby's Breath",
         "material": "Knitted",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 298,
         "compareAtPrice": 0,
         "sku": ""
@@ -13585,7 +13585,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Cotton Navy",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 269,
         "compareAtPrice": 0,
         "sku": ""
@@ -13594,7 +13594,7 @@ export const products: Product[] = [
         "title": "King (80’’ x 87’') / Cooling White",
         "material": "Knitted",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 298,
         "compareAtPrice": 0,
         "sku": ""
@@ -13603,7 +13603,7 @@ export const products: Product[] = [
         "title": "King (80’’ x 87’') / Cooling Menthe Green",
         "material": "Knitted",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 298,
         "compareAtPrice": 0,
         "sku": ""
@@ -13612,7 +13612,7 @@ export const products: Product[] = [
         "title": "King (80’’ x 87’') / Cooling Azure Blue",
         "material": "Knitted",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 298,
         "compareAtPrice": 0,
         "sku": ""
@@ -13621,7 +13621,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Cotton Beige",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 249,
         "compareAtPrice": 0,
         "sku": ""
@@ -13639,7 +13639,7 @@ export const products: Product[] = [
         "title": "King (80’’ x 87’') / Chenille Desert Safari",
         "material": "Chenille",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 258,
         "compareAtPrice": 0,
         "sku": ""
@@ -13648,7 +13648,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Cotton Light Grey",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 269,
         "compareAtPrice": 0,
         "sku": ""
@@ -13657,7 +13657,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Cotton Chocolate Brown",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 289,
         "compareAtPrice": 0,
         "sku": ""
@@ -13783,7 +13783,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Original Yellow Fusion",
         "material": "Knitted",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 235,
         "compareAtPrice": 0,
         "sku": ""
@@ -13792,7 +13792,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Original Pacific Green",
         "material": "Knitted",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 235,
         "compareAtPrice": 0,
         "sku": ""
@@ -13801,7 +13801,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Cooling Azure Blue",
         "material": "Knitted",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 239,
         "compareAtPrice": 0,
         "sku": ""
@@ -13810,7 +13810,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Velvet Cream",
         "material": "Velvet",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 235,
         "compareAtPrice": 0,
         "sku": ""
@@ -13819,7 +13819,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Velvet White",
         "material": "Velvet",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 249,
         "compareAtPrice": 0,
         "sku": ""
@@ -13828,7 +13828,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Velvet Avocado",
         "material": "Velvet",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 235,
         "compareAtPrice": 0,
         "sku": ""
@@ -13837,7 +13837,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Modal Tie Dye Calm Sea",
         "material": "Knitted",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 235,
         "compareAtPrice": 0,
         "sku": ""
@@ -13855,7 +13855,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Modal Tie Dye Pink Sky",
         "material": "Knitted",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 188,
         "compareAtPrice": 0,
         "sku": ""
@@ -13864,7 +13864,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Velvet Bella Sky",
         "material": "Velvet",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 219,
         "compareAtPrice": 0,
         "sku": ""
@@ -13873,7 +13873,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Original Forest Green",
         "material": "Knitted",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 199,
         "compareAtPrice": 0,
         "sku": ""
@@ -13891,7 +13891,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Velvet Light Grey",
         "material": "Velvet",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 235,
         "compareAtPrice": 0,
         "sku": ""
@@ -13900,7 +13900,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Original Dark Grey",
         "material": "Knitted",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 199.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -13909,7 +13909,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Cooling Menthe Green",
         "material": "Knitted",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 239,
         "compareAtPrice": 0,
         "sku": ""
@@ -13918,7 +13918,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Cooling White",
         "material": "Knitted",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 239,
         "compareAtPrice": 0,
         "sku": ""
@@ -13927,7 +13927,7 @@ export const products: Product[] = [
         "title": "Twin (48’’ x 72’') / Cotton Beige",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 209,
         "compareAtPrice": 0,
         "sku": ""
@@ -13936,7 +13936,7 @@ export const products: Product[] = [
         "title": "Twin (48’’ x 72’') / Cotton Cream White",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 209,
         "compareAtPrice": 0,
         "sku": ""
@@ -13945,7 +13945,7 @@ export const products: Product[] = [
         "title": "Twin (48’’ x 72’') / Cotton Dark Grey",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 209,
         "compareAtPrice": 0,
         "sku": ""
@@ -13954,7 +13954,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Chenille Desert Safari",
         "material": "Chenille",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 215,
         "compareAtPrice": 0,
         "sku": ""
@@ -13963,7 +13963,7 @@ export const products: Product[] = [
         "title": "Twin (48’’ x 72’') / Cotton Light Grey",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 209,
         "compareAtPrice": 0,
         "sku": ""
@@ -13972,7 +13972,7 @@ export const products: Product[] = [
         "title": "Twin (48’’ x 72’') / Cotton Chocolate Brown",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 209,
         "compareAtPrice": 0,
         "sku": ""
@@ -14074,7 +14074,7 @@ export const products: Product[] = [
         "title": "Small (50’’ x 60’') / Cotton Dark Grey",
         "material": "Cotton",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 179,
         "compareAtPrice": 0,
         "sku": ""
@@ -14083,7 +14083,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Original Navy",
         "material": "Knitted",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 189,
         "compareAtPrice": 0,
         "sku": ""
@@ -14101,7 +14101,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Original Forest Green",
         "material": "Knitted",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 195,
         "compareAtPrice": 0,
         "sku": ""
@@ -14110,7 +14110,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Original Yellow Fusion",
         "material": "Knitted",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 195,
         "compareAtPrice": 0,
         "sku": ""
@@ -14119,7 +14119,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Original Pink Carnival",
         "material": "Knitted",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 195,
         "compareAtPrice": 0,
         "sku": ""
@@ -14128,7 +14128,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Original Blue Baby's Breath",
         "material": "Knitted",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 165,
         "compareAtPrice": 0,
         "sku": ""
@@ -14137,7 +14137,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Original Lavender Dream",
         "material": "Knitted",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 195,
         "compareAtPrice": 0,
         "sku": ""
@@ -14146,7 +14146,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Original Red Blue Fancy Yarn",
         "material": "Knitted",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 195,
         "compareAtPrice": 0,
         "sku": ""
@@ -14164,7 +14164,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Original Dark Grey",
         "material": "Knitted",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 175,
         "compareAtPrice": 0,
         "sku": ""
@@ -14173,7 +14173,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Original Light Grey",
         "material": "Knitted",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 175,
         "compareAtPrice": 0,
         "sku": ""
@@ -14182,7 +14182,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Original Pacific Green",
         "material": "Knitted",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 195,
         "compareAtPrice": 0,
         "sku": ""
@@ -14200,7 +14200,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Cooling Azure Blue",
         "material": "Knitted",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 195,
         "compareAtPrice": 0,
         "sku": ""
@@ -14209,7 +14209,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Cooling Menthe Green",
         "material": "Knitted",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 195,
         "compareAtPrice": 0,
         "sku": ""
@@ -14218,7 +14218,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Cooling White",
         "material": "Knitted",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 195,
         "compareAtPrice": 0,
         "sku": ""
@@ -14227,7 +14227,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Chenille Mysterious Forest",
         "material": "Chenille",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 199,
         "compareAtPrice": 0,
         "sku": ""
@@ -14236,7 +14236,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Chenille Night Sky",
         "material": "Chenille",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 199,
         "compareAtPrice": 0,
         "sku": ""
@@ -14245,7 +14245,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Chenille Red Blue",
         "material": "Chenille",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 199,
         "compareAtPrice": 0,
         "sku": ""
@@ -14254,7 +14254,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Cotton Light Grey",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 155,
         "compareAtPrice": 0,
         "sku": ""
@@ -14263,7 +14263,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Cotton Navy Blue",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 155,
         "compareAtPrice": 0,
         "sku": ""
@@ -14272,7 +14272,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Modal Tie Dye Boundless Sea",
         "material": "Knitted",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 195,
         "compareAtPrice": 0,
         "sku": ""
@@ -14281,7 +14281,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Modal Tie Dye Pink Sky",
         "material": "Knitted",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 195,
         "compareAtPrice": 0,
         "sku": ""
@@ -14290,7 +14290,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Velvet Bella Sky",
         "material": "Velvet",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 199,
         "compareAtPrice": 0,
         "sku": ""
@@ -14299,7 +14299,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Velvet White",
         "material": "Velvet",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 199,
         "compareAtPrice": 0,
         "sku": ""
@@ -14308,7 +14308,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Velvet Cream",
         "material": "Velvet",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 129,
         "compareAtPrice": 0,
         "sku": ""
@@ -14317,7 +14317,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Velvet Winter Walk",
         "material": "Velvet",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 155,
         "compareAtPrice": 0,
         "sku": ""
@@ -14326,7 +14326,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Velvet Red Violet",
         "material": "Velvet",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 199,
         "compareAtPrice": 0,
         "sku": ""
@@ -14344,7 +14344,7 @@ export const products: Product[] = [
         "title": "Small (50’’ x 60’') / Cotton Cream White",
         "material": "Cotton",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 179,
         "compareAtPrice": 0,
         "sku": ""
@@ -14353,7 +14353,7 @@ export const products: Product[] = [
         "title": "Small (50’’ x 60’') / Cotton Beige",
         "material": "Cotton",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 179,
         "compareAtPrice": 0,
         "sku": ""
@@ -14362,7 +14362,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Chenille Desert Safari",
         "material": "Chenille",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 199,
         "compareAtPrice": 0,
         "sku": ""
@@ -14371,7 +14371,7 @@ export const products: Product[] = [
         "title": "Small (50’’ x 60’') / Cotton Light Grey",
         "material": "Cotton",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 179,
         "compareAtPrice": 0,
         "sku": ""
@@ -14380,7 +14380,7 @@ export const products: Product[] = [
         "title": "Small (50’’ x 60’') / Cotton Pine Green",
         "material": "Cotton",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 179,
         "compareAtPrice": 0,
         "sku": ""
@@ -14479,7 +14479,7 @@ export const products: Product[] = [
         "title": "Extra Small (43’’ x 50’') / Cotton Dark Grey",
         "material": "Cotton",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 159,
         "compareAtPrice": 0,
         "sku": ""
@@ -14488,7 +14488,7 @@ export const products: Product[] = [
         "title": "Small (50’’ x 60’') / Original Dark Grey",
         "material": "Knitted",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 159,
         "compareAtPrice": 0,
         "sku": ""
@@ -14497,7 +14497,7 @@ export const products: Product[] = [
         "title": "Small (50’’ x 60’') / Original Forest Green",
         "material": "Knitted",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 155,
         "compareAtPrice": 0,
         "sku": ""
@@ -14506,7 +14506,7 @@ export const products: Product[] = [
         "title": "Small (50’’ x 60’') / Original Pacific Green",
         "material": "Knitted",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 159,
         "compareAtPrice": 0,
         "sku": ""
@@ -14524,7 +14524,7 @@ export const products: Product[] = [
         "title": "Small (50’’ x 60’') / Original White",
         "material": "Knitted",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 155,
         "compareAtPrice": 0,
         "sku": ""
@@ -14533,7 +14533,7 @@ export const products: Product[] = [
         "title": "Small (50’’ x 60’') / Original Pink Carnival",
         "material": "Knitted",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 155,
         "compareAtPrice": 0,
         "sku": ""
@@ -14542,7 +14542,7 @@ export const products: Product[] = [
         "title": "Small (50’’ x 60’') / Original Blue Baby's Breath",
         "material": "Knitted",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 155,
         "compareAtPrice": 0,
         "sku": ""
@@ -14551,7 +14551,7 @@ export const products: Product[] = [
         "title": "Small (50’’ x 60’') / Original Red Blue Fancy Yarn",
         "material": "Knitted",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 155,
         "compareAtPrice": 0,
         "sku": ""
@@ -14560,7 +14560,7 @@ export const products: Product[] = [
         "title": "Small (50’’ x 60’') / Modal Tie Dye Calm Sea",
         "material": "Knitted",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 155,
         "compareAtPrice": 0,
         "sku": ""
@@ -14578,7 +14578,7 @@ export const products: Product[] = [
         "title": "Small (50’’ x 60’') / Cooling Azure Blue",
         "material": "Knitted",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 149,
         "compareAtPrice": 0,
         "sku": ""
@@ -14587,7 +14587,7 @@ export const products: Product[] = [
         "title": "Small (50’’ x 60’') / Cooling Menthe Green",
         "material": "Knitted",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 155,
         "compareAtPrice": 0,
         "sku": ""
@@ -14596,7 +14596,7 @@ export const products: Product[] = [
         "title": "Small (50’’ x 60’') / Chenille Mysterious Forest",
         "material": "Chenille",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 159,
         "compareAtPrice": 0,
         "sku": ""
@@ -14605,7 +14605,7 @@ export const products: Product[] = [
         "title": "Small (50’’ x 60’') / Chenille Night Sky",
         "material": "Chenille",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 159,
         "compareAtPrice": 0,
         "sku": ""
@@ -14614,7 +14614,7 @@ export const products: Product[] = [
         "title": "Small (50’’ x 60’') / Chenille Red Blue",
         "material": "Chenille",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 159,
         "compareAtPrice": 0,
         "sku": ""
@@ -14632,7 +14632,7 @@ export const products: Product[] = [
         "title": "Small (50’’ x 60’') / Velvet Bella Sky",
         "material": "Velvet",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 159,
         "compareAtPrice": 0,
         "sku": ""
@@ -14641,7 +14641,7 @@ export const products: Product[] = [
         "title": "Small (50’’ x 60’') / Velvet White",
         "material": "Velvet",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 159,
         "compareAtPrice": 0,
         "sku": ""
@@ -14650,7 +14650,7 @@ export const products: Product[] = [
         "title": "Small (50’’ x 60’') / Modal Tie Dye Boundless Sea",
         "material": "Knitted",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 155,
         "compareAtPrice": 0,
         "sku": ""
@@ -14659,7 +14659,7 @@ export const products: Product[] = [
         "title": "Small (50’’ x 60’') / Original Yellow Fusion",
         "material": "Knitted",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 155,
         "compareAtPrice": 0,
         "sku": ""
@@ -14668,7 +14668,7 @@ export const products: Product[] = [
         "title": "Small (50’’ x 60’') / Cooling White",
         "material": "Knitted",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 155,
         "compareAtPrice": 0,
         "sku": ""
@@ -14677,7 +14677,7 @@ export const products: Product[] = [
         "title": "Extra Small (43’’ x 50’') / Cotton Cream White",
         "material": "Cotton",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 159,
         "compareAtPrice": 0,
         "sku": ""
@@ -14686,7 +14686,7 @@ export const products: Product[] = [
         "title": "Extra Small (43’’ x 50’') / Cotton Beige",
         "material": "Cotton",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 159,
         "compareAtPrice": 0,
         "sku": ""
@@ -14695,7 +14695,7 @@ export const products: Product[] = [
         "title": "Small (50’’ x 60’') / Chenille Desert Safari",
         "material": "Chenille",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 137.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -14704,7 +14704,7 @@ export const products: Product[] = [
         "title": "Extra Small (43’’ x 50’') / Cotton Chocolate Brown",
         "material": "Cotton",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 159,
         "compareAtPrice": 0,
         "sku": ""
@@ -14713,7 +14713,7 @@ export const products: Product[] = [
         "title": "Small (50’’ x 60’') / Velvet Cream",
         "material": "Velvet",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 129,
         "compareAtPrice": 0,
         "sku": ""
@@ -14722,7 +14722,7 @@ export const products: Product[] = [
         "title": "Small (50’’ x 60’') / Velvet Avocado",
         "material": "Velvet",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 129,
         "compareAtPrice": 0,
         "sku": ""
@@ -14820,7 +14820,7 @@ export const products: Product[] = [
         "title": "Small (50'' x 60'') / Cream White",
         "material": "Standard",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 49.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -14829,7 +14829,7 @@ export const products: Product[] = [
         "title": "Small (50'' x 60'') / Beige",
         "material": "Standard",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 49.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -14847,7 +14847,7 @@ export const products: Product[] = [
         "title": "Small (50'' x 60'') / Quarry Grey",
         "material": "Standard",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 49.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -14856,7 +14856,7 @@ export const products: Product[] = [
         "title": "Small (50'' x 60'') / Moon Grey",
         "material": "Standard",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 49.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -14865,7 +14865,7 @@ export const products: Product[] = [
         "title": "Small (50'' x 60'') / Aqua Blue",
         "material": "Standard",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 49.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -14874,7 +14874,7 @@ export const products: Product[] = [
         "title": "Small (50'' x 60'') / Lilac Purple",
         "material": "Standard",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 49.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -14883,7 +14883,7 @@ export const products: Product[] = [
         "title": "Medium (60'' x 80'') / Pine Green",
         "material": "Standard",
         "size": "Medium",
-        "available": false,
+        "available": true,
         "price": 75,
         "compareAtPrice": 0,
         "sku": ""
@@ -14919,7 +14919,7 @@ export const products: Product[] = [
         "title": "Medium (60'' x 80'') / Quarry Grey",
         "material": "Standard",
         "size": "Medium",
-        "available": false,
+        "available": true,
         "price": 75,
         "compareAtPrice": 0,
         "sku": ""
@@ -14928,7 +14928,7 @@ export const products: Product[] = [
         "title": "Medium (60'' x 80'') / Moon Grey",
         "material": "Standard",
         "size": "Medium",
-        "available": false,
+        "available": true,
         "price": 75,
         "compareAtPrice": 0,
         "sku": ""
@@ -14937,7 +14937,7 @@ export const products: Product[] = [
         "title": "Medium (60'' x 80'') / Aqua Blue",
         "material": "Standard",
         "size": "Medium",
-        "available": false,
+        "available": true,
         "price": 75,
         "compareAtPrice": 0,
         "sku": ""
@@ -14946,7 +14946,7 @@ export const products: Product[] = [
         "title": "Medium (60'' x 80'') / Lilac Purple",
         "material": "Standard",
         "size": "Medium",
-        "available": false,
+        "available": true,
         "price": 75,
         "compareAtPrice": 0,
         "sku": ""
@@ -14955,7 +14955,7 @@ export const products: Product[] = [
         "title": "Large (80'' x 87'') / Pine Green",
         "material": "Standard",
         "size": "Large",
-        "available": false,
+        "available": true,
         "price": 96.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -14964,7 +14964,7 @@ export const products: Product[] = [
         "title": "Large (80'' x 87'') / Cream White",
         "material": "Standard",
         "size": "Large",
-        "available": false,
+        "available": true,
         "price": 96.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -14973,7 +14973,7 @@ export const products: Product[] = [
         "title": "Large (80'' x 87'') / Beige",
         "material": "Standard",
         "size": "Large",
-        "available": false,
+        "available": true,
         "price": 96.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -14982,7 +14982,7 @@ export const products: Product[] = [
         "title": "Large (80'' x 87'') / Chocolate Brown",
         "material": "Standard",
         "size": "Large",
-        "available": false,
+        "available": true,
         "price": 96.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -14991,7 +14991,7 @@ export const products: Product[] = [
         "title": "Large (80'' x 87'') / Quarry Grey",
         "material": "Standard",
         "size": "Large",
-        "available": false,
+        "available": true,
         "price": 89.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -15009,7 +15009,7 @@ export const products: Product[] = [
         "title": "Large (80'' x 87'') / Aqua Blue",
         "material": "Standard",
         "size": "Large",
-        "available": false,
+        "available": true,
         "price": 96.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -15018,7 +15018,7 @@ export const products: Product[] = [
         "title": "Large (80'' x 87'') / Lilac Purple",
         "material": "Standard",
         "size": "Large",
-        "available": false,
+        "available": true,
         "price": 89.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -15086,7 +15086,7 @@ export const products: Product[] = [
         "title": "Full/Queen (90'' x 90'') / Velvet Green 3.0 / 15 lbs",
         "material": "Velvet",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 109.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -15122,7 +15122,7 @@ export const products: Product[] = [
         "title": "Full/Queen (90'' x 90'') / Velvet Green 3.0 / 40 lbs",
         "material": "Velvet",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 149.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -15131,7 +15131,7 @@ export const products: Product[] = [
         "title": "Full/Queen (90'' x 90'') / Velvet Green 3.0 / 50 lbs",
         "material": "Velvet",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 159.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -15167,7 +15167,7 @@ export const products: Product[] = [
         "title": "Full/Queen (90'' x 90'') / Velvet Brown 3.0 / 30 lbs",
         "material": "Velvet",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 139.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -15176,7 +15176,7 @@ export const products: Product[] = [
         "title": "Full/Queen (90'' x 90'') / Velvet Brown 3.0 / 40 lbs",
         "material": "Velvet",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 149.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -15185,7 +15185,7 @@ export const products: Product[] = [
         "title": "Full/Queen (90'' x 90'') / Velvet Brown 3.0 / 50 lbs",
         "material": "Velvet",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 159.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -15194,7 +15194,7 @@ export const products: Product[] = [
         "title": "Full/Queen (90'' x 90'') / Velvet Beige 3.0 / 15 lbs",
         "material": "Velvet",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 109.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -15221,7 +15221,7 @@ export const products: Product[] = [
         "title": "Full/Queen (90'' x 90'') / Velvet Beige 3.0 / 30 lbs",
         "material": "Velvet",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 139.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -15230,7 +15230,7 @@ export const products: Product[] = [
         "title": "Full/Queen (90'' x 90'') / Velvet Beige 3.0 / 40 lbs",
         "material": "Velvet",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 149.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -15239,7 +15239,7 @@ export const products: Product[] = [
         "title": "Full/Queen (90'' x 90'') / Velvet Beige 3.0 / 50 lbs",
         "material": "Velvet",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 159.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -15257,7 +15257,7 @@ export const products: Product[] = [
         "title": "Full/Queen (90'' x 90'') / Velvet Cream 3.0 / 20 lbs",
         "material": "Velvet",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 119.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -15266,7 +15266,7 @@ export const products: Product[] = [
         "title": "Full/Queen (90'' x 90'') / Velvet Cream 3.0 / 25 lbs",
         "material": "Velvet",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 129.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -15275,7 +15275,7 @@ export const products: Product[] = [
         "title": "Full/Queen (90'' x 90'') / Velvet Cream 3.0 / 30 lbs",
         "material": "Velvet",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 139.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -15284,7 +15284,7 @@ export const products: Product[] = [
         "title": "Full/Queen (90'' x 90'') / Velvet Cream 3.0 / 40 lbs",
         "material": "Velvet",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 149.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -15293,7 +15293,7 @@ export const products: Product[] = [
         "title": "Full/Queen (90'' x 90'') / Velvet Cream 3.0 / 50 lbs",
         "material": "Velvet",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 159.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -15329,7 +15329,7 @@ export const products: Product[] = [
         "title": "Full/Queen (90'' x 90'') / Velvet White 3.0 / 30 lbs",
         "material": "Velvet",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 139.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -15338,7 +15338,7 @@ export const products: Product[] = [
         "title": "Full/Queen (90'' x 90'') / Velvet White 3.0 / 40 lbs",
         "material": "Velvet",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 149.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -15347,7 +15347,7 @@ export const products: Product[] = [
         "title": "Full/Queen (90'' x 90'') / Velvet White 3.0 / 50 lbs",
         "material": "Velvet",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 159.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -15356,7 +15356,7 @@ export const products: Product[] = [
         "title": "King (90'' x 104'') / Velvet Green 3.0 / 15 lbs",
         "material": "Velvet",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 119.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -15374,7 +15374,7 @@ export const products: Product[] = [
         "title": "King (90'' x 104'') / Velvet Green 3.0 / 25 lbs",
         "material": "Velvet",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 139.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -15383,7 +15383,7 @@ export const products: Product[] = [
         "title": "King (90'' x 104'') / Velvet Green 3.0 / 30 lbs",
         "material": "Velvet",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 149.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -15392,7 +15392,7 @@ export const products: Product[] = [
         "title": "King (90'' x 104'') / Velvet Green 3.0 / 40 lbs",
         "material": "Velvet",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 159.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -15410,7 +15410,7 @@ export const products: Product[] = [
         "title": "King (90'' x 104'') / Velvet Brown 3.0 / 15 lbs",
         "material": "Velvet",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 119.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -15428,7 +15428,7 @@ export const products: Product[] = [
         "title": "King (90'' x 104'') / Velvet Brown 3.0 / 25 lbs",
         "material": "Velvet",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 139.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -15437,7 +15437,7 @@ export const products: Product[] = [
         "title": "King (90'' x 104'') / Velvet Brown 3.0 / 30 lbs",
         "material": "Velvet",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 149.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -15446,7 +15446,7 @@ export const products: Product[] = [
         "title": "King (90'' x 104'') / Velvet Brown 3.0 / 40 lbs",
         "material": "Velvet",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 159.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -15455,7 +15455,7 @@ export const products: Product[] = [
         "title": "King (90'' x 104'') / Velvet Brown 3.0 / 50 lbs",
         "material": "Velvet",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 169.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -15464,7 +15464,7 @@ export const products: Product[] = [
         "title": "King (90'' x 104'') / Velvet Beige 3.0 / 15 lbs",
         "material": "Velvet",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 119.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -15473,7 +15473,7 @@ export const products: Product[] = [
         "title": "King (90'' x 104'') / Velvet Beige 3.0 / 20 lbs",
         "material": "Velvet",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 129.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -15482,7 +15482,7 @@ export const products: Product[] = [
         "title": "King (90'' x 104'') / Velvet Beige 3.0 / 25 lbs",
         "material": "Velvet",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 129.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -15491,7 +15491,7 @@ export const products: Product[] = [
         "title": "King (90'' x 104'') / Velvet Beige 3.0 / 30 lbs",
         "material": "Velvet",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 139.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -15518,7 +15518,7 @@ export const products: Product[] = [
         "title": "King (90'' x 104'') / Velvet Cream 3.0 / 15 lbs",
         "material": "Velvet",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 119.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -15536,7 +15536,7 @@ export const products: Product[] = [
         "title": "King (90'' x 104'') / Velvet Cream 3.0 / 25 lbs",
         "material": "Velvet",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 139.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -15545,7 +15545,7 @@ export const products: Product[] = [
         "title": "King (90'' x 104'') / Velvet Cream 3.0 / 30 lbs",
         "material": "Velvet",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 149.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -15563,7 +15563,7 @@ export const products: Product[] = [
         "title": "King (90'' x 104'') / Velvet Cream 3.0 / 50 lbs",
         "material": "Velvet",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 169.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -15572,7 +15572,7 @@ export const products: Product[] = [
         "title": "King (90'' x 104'') / Velvet White 3.0 / 15 lbs",
         "material": "Velvet",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 119.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -15581,7 +15581,7 @@ export const products: Product[] = [
         "title": "King (90'' x 104'') / Velvet White 3.0 / 20 lbs",
         "material": "Velvet",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 129.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -15590,7 +15590,7 @@ export const products: Product[] = [
         "title": "King (90'' x 104'') / Velvet White 3.0 / 25 lbs",
         "material": "Velvet",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 139.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -15599,7 +15599,7 @@ export const products: Product[] = [
         "title": "King (90'' x 104'') / Velvet White 3.0 / 30 lbs",
         "material": "Velvet",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 149.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -15608,7 +15608,7 @@ export const products: Product[] = [
         "title": "King (90'' x 104'') / Velvet White 3.0 / 40 lbs",
         "material": "Velvet",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 159.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -15617,7 +15617,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Cotton-Polyester Avocado White / 15 lbs",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 89.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -15626,7 +15626,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Cotton-Polyester Avocado White / 20 lbs",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 89.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -15635,7 +15635,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Cooling Nylon/PE Light-Grey Quill / 15 lbs",
         "material": "Standard",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 99.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -15644,7 +15644,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Cooling Nylon/PE Light-Grey Quill / 12 lbs",
         "material": "Standard",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 89.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -15653,7 +15653,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Cooling Nylon/PE Feather / 15 lbs",
         "material": "Standard",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 99.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -15662,7 +15662,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Cooling Nylon/PE Feather / 12 lbs",
         "material": "Standard",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 89.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -15671,7 +15671,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Cooling Nylon/PE Pale Pink / 15 lbs",
         "material": "Standard",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 99.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -15680,7 +15680,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Cooling Nylon/PE Pale Pink / 12 lbs",
         "material": "Standard",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 89.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -15689,7 +15689,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Cooling PE Ice Grey 3.0 / 15 lbs",
         "material": "Standard",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 89,
         "compareAtPrice": 0,
         "sku": ""
@@ -15761,7 +15761,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Microfiber Dark Grey / 12 lbs",
         "material": "Microfiber",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 79.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -15770,7 +15770,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Microfiber Terracotta 3.0 / 15 lbs",
         "material": "Microfiber",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 59.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -15779,7 +15779,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Microfiber Terracotta 3.0 / 12 lbs",
         "material": "Microfiber",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 59.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -15788,7 +15788,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Microfiber Pastel Yellow 3.0 / 15 lbs",
         "material": "Microfiber",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 59.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -15797,7 +15797,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Microfiber Pastel Yellow 3.0 / 12 lbs",
         "material": "Microfiber",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 59.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -15806,7 +15806,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Microfiber Mint Green 3.0 / 15 lbs",
         "material": "Microfiber",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 59.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -15815,7 +15815,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Microfiber Mint Green 3.0 / 12 lbs",
         "material": "Microfiber",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 59.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -15824,7 +15824,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Cotton-Polyester Avocado White / 15 lbs",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 99.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -15842,7 +15842,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Cotton-Polyester Avocado White / 25 lbs",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 119,
         "compareAtPrice": 0,
         "sku": ""
@@ -15851,7 +15851,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Cooling Nylon/PE Light-Grey Quill / 15 lbs",
         "material": "Standard",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 99.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -15860,7 +15860,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Cooling Nylon/PE Light-Grey Quill / 20 lbs",
         "material": "Standard",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 109.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -15869,7 +15869,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Cooling Nylon/PE Light-Grey Quill / 25 lbs",
         "material": "Standard",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 119.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -15878,7 +15878,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Cooling Nylon/PE Light-Grey Quill / 17 lbs",
         "material": "Standard",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 99.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -15887,7 +15887,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Cooling Nylon/PE Feather / 15 lbs",
         "material": "Standard",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 99.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -15896,7 +15896,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Cooling Nylon/PE Feather / 20 lbs",
         "material": "Standard",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 109.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -15905,7 +15905,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Cooling Nylon/PE Feather / 25 lbs",
         "material": "Standard",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 119.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -15914,7 +15914,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Cooling Nylon/PE Feather / 17 lbs",
         "material": "Standard",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 99.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -15923,7 +15923,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Cooling Nylon/PE Pale Pink / 15 lbs",
         "material": "Standard",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 99.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -15932,7 +15932,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Cooling Nylon/PE Pale Pink / 20 lbs",
         "material": "Standard",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 109.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -15941,7 +15941,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Cooling Nylon/PE Pale Pink / 25 lbs",
         "material": "Standard",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 119.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -15950,7 +15950,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Cooling Nylon/PE Pale Pink / 17 lbs",
         "material": "Standard",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 99.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -15968,7 +15968,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Cooling PE Ice Grey 3.0 / 20 lbs",
         "material": "Standard",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 99,
         "compareAtPrice": 0,
         "sku": ""
@@ -16058,7 +16058,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Microfiber Dark Grey / 15 lbs",
         "material": "Microfiber",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 79.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -16067,7 +16067,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Microfiber Dark Grey / 25 lbs",
         "material": "Microfiber",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 109.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -16076,7 +16076,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Microfiber Dark Grey / 17 lbs",
         "material": "Microfiber",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 89.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -16094,7 +16094,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Microfiber Terracotta 3.0 / 20 lbs",
         "material": "Microfiber",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 64.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -16103,7 +16103,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Microfiber Terracotta 3.0 / 25 lbs",
         "material": "Microfiber",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 89.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -16112,7 +16112,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Microfiber Terracotta 3.0 / 17 lbs",
         "material": "Microfiber",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 61.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -16121,7 +16121,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Microfiber Pastel Yellow 3.0 / 15 lbs",
         "material": "Microfiber",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 61.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -16130,7 +16130,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Microfiber Pastel Yellow 3.0 / 20 lbs",
         "material": "Microfiber",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 64.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -16148,7 +16148,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Microfiber Pastel Yellow 3.0 / 17 lbs",
         "material": "Microfiber",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 61.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -16157,7 +16157,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Microfiber Mint Green 3.0 / 15 lbs",
         "material": "Microfiber",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 61.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -16166,7 +16166,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Microfiber Mint Green 3.0 / 20 lbs",
         "material": "Microfiber",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 64.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -16175,7 +16175,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Microfiber Mint Green 3.0 / 25 lbs",
         "material": "Microfiber",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 89.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -16184,7 +16184,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Microfiber Mint Green 3.0 / 17 lbs",
         "material": "Microfiber",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 61.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -16193,7 +16193,7 @@ export const products: Product[] = [
         "title": "California King (88'' x 104'') / Cotton-Polyester Avocado White / 25 lbs",
         "material": "Cotton",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 139,
         "compareAtPrice": 0,
         "sku": ""
@@ -16202,7 +16202,7 @@ export const products: Product[] = [
         "title": "California King (88'' x 104'') / Cooling Nylon/PE Light-Grey Quill / 20 lbs",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 139.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -16211,7 +16211,7 @@ export const products: Product[] = [
         "title": "California King (88'' x 104'') / Cooling Nylon/PE Light-Grey Quill / 25 lbs",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 149.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -16220,7 +16220,7 @@ export const products: Product[] = [
         "title": "California King (88'' x 104'') / Cooling Nylon/PE Light-Grey Quill / 30 lbs",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 159.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -16229,7 +16229,7 @@ export const products: Product[] = [
         "title": "California King (88'' x 104'') / Cooling Nylon/PE Feather / 20 lbs",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 139.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -16238,7 +16238,7 @@ export const products: Product[] = [
         "title": "California King (88'' x 104'') / Cooling Nylon/PE Feather / 25 lbs",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 149.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -16247,7 +16247,7 @@ export const products: Product[] = [
         "title": "California King (88'' x 104'') / Cooling Nylon/PE Feather / 30 lbs",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 159.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -16256,7 +16256,7 @@ export const products: Product[] = [
         "title": "California King (88'' x 104'') / Cooling Nylon/PE Pale Pink / 20 lbs",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 139.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -16265,7 +16265,7 @@ export const products: Product[] = [
         "title": "California King (88'' x 104'') / Cooling Nylon/PE Pale Pink / 25 lbs",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 149.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -16274,7 +16274,7 @@ export const products: Product[] = [
         "title": "California King (88'' x 104'') / Cooling Nylon/PE Pale Pink / 30 lbs",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 159.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -16283,7 +16283,7 @@ export const products: Product[] = [
         "title": "California King (88'' x 104'') / Cooling PE Ice Grey 3.0 / 20 lbs",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 169,
         "compareAtPrice": 0,
         "sku": ""
@@ -16337,7 +16337,7 @@ export const products: Product[] = [
         "title": "California King (88'' x 104'') / Cooling PE Champagne Pink 3.0 / 30 lbs",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 169,
         "compareAtPrice": 0,
         "sku": ""
@@ -16364,7 +16364,7 @@ export const products: Product[] = [
         "title": "California King (88'' x 104'') / Cooling PE Light Steel Blue 3.0 / 20 lbs",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 139,
         "compareAtPrice": 0,
         "sku": ""
@@ -16373,7 +16373,7 @@ export const products: Product[] = [
         "title": "California King (88'' x 104'') / Cooling PE Light Steel Blue 3.0 / 30 lbs",
         "material": "Standard",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 169,
         "compareAtPrice": 0,
         "sku": ""
@@ -16400,7 +16400,7 @@ export const products: Product[] = [
         "title": "California King (88'' x 104'') / Microfiber Dark Grey / 20 lbs",
         "material": "Microfiber",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 129.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -16409,7 +16409,7 @@ export const products: Product[] = [
         "title": "California King (88'' x 104'') / Microfiber Dark Grey / 25 lbs",
         "material": "Microfiber",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 129.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -16418,7 +16418,7 @@ export const products: Product[] = [
         "title": "California King (88'' x 104'') / Microfiber Dark Grey / 30 lbs",
         "material": "Microfiber",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 139.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -16427,7 +16427,7 @@ export const products: Product[] = [
         "title": "Kids Toddler (36'' x 48'') / Cooling Nylon/PE Light-Grey Quill / 5 lbs",
         "material": "Standard",
         "size": "5 lb",
-        "available": false,
+        "available": true,
         "price": 69.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -16436,7 +16436,7 @@ export const products: Product[] = [
         "title": "Kids Toddler (36'' x 48'') / Cooling Nylon/PE Feather / 5 lbs",
         "material": "Standard",
         "size": "5 lb",
-        "available": false,
+        "available": true,
         "price": 69.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -16445,7 +16445,7 @@ export const products: Product[] = [
         "title": "Kids Toddler (36'' x 48'') / Cooling Nylon/PE Pale Pink / 5 lbs",
         "material": "Standard",
         "size": "5 lb",
-        "available": false,
+        "available": true,
         "price": 69.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -16454,7 +16454,7 @@ export const products: Product[] = [
         "title": "Kids Toddler (36'' x 48'') / Microfiber Dark Grey / 5 lbs",
         "material": "Microfiber",
         "size": "5 lb",
-        "available": false,
+        "available": true,
         "price": 59.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -16463,7 +16463,7 @@ export const products: Product[] = [
         "title": "Kids Twin (41'' x 60'') / Cooling Nylon/PE Light-Grey Quill / 7 lbs",
         "material": "Standard",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 79.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -16472,7 +16472,7 @@ export const products: Product[] = [
         "title": "Kids Twin (41'' x 60'') / Cooling Nylon/PE Light-Grey Quill / 10 lbs",
         "material": "Standard",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 89.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -16481,7 +16481,7 @@ export const products: Product[] = [
         "title": "Kids Twin (41'' x 60'') / Cooling Nylon/PE Feather / 7 lbs",
         "material": "Standard",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 69,
         "compareAtPrice": 0,
         "sku": ""
@@ -16490,7 +16490,7 @@ export const products: Product[] = [
         "title": "Kids Twin (41'' x 60'') / Cooling Nylon/PE Feather / 10 lbs",
         "material": "Standard",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 89.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -16499,7 +16499,7 @@ export const products: Product[] = [
         "title": "Kids Twin (41'' x 60'') / Cooling Nylon/PE Pale Pink / 7 lbs",
         "material": "Standard",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 79.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -16508,7 +16508,7 @@ export const products: Product[] = [
         "title": "Kids Twin (41'' x 60'') / Cooling Nylon/PE Pale Pink / 10 lbs",
         "material": "Standard",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 89.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -16517,7 +16517,7 @@ export const products: Product[] = [
         "title": "Kids Twin (41'' x 60'') / Microfiber Dark Grey / 10 lbs",
         "material": "Microfiber",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 69.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -16526,7 +16526,7 @@ export const products: Product[] = [
         "title": "Portable (29'' x 24'') / Microfiber Grey 3.0 / 7 lbs",
         "material": "Microfiber",
         "size": "Standard",
-        "available": false,
+        "available": true,
         "price": 39.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -16663,7 +16663,7 @@ export const products: Product[] = [
         "title": "Extra Small (30'' x 40'') / Chenille Sage Green",
         "material": "Chenille",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 49.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -16690,7 +16690,7 @@ export const products: Product[] = [
         "title": "Extra Small (30'' x 40'') / Chenille Petal Pink",
         "material": "Chenille",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 49.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -16699,7 +16699,7 @@ export const products: Product[] = [
         "title": "Extra Small (30'' x 40'') / Chenille Chambray Blue",
         "material": "Chenille",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 49.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -16708,7 +16708,7 @@ export const products: Product[] = [
         "title": "Extra Small (30'' x 40'') / Chenille Golden Yellow",
         "material": "Chenille",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 49.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -16726,7 +16726,7 @@ export const products: Product[] = [
         "title": "Small (40'' x 50'') / Chenille White",
         "material": "Chenille",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 59.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -16735,7 +16735,7 @@ export const products: Product[] = [
         "title": "Small (40'' x 50'') / Chenille Sage Green",
         "material": "Chenille",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 59.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -16753,7 +16753,7 @@ export const products: Product[] = [
         "title": "Small (40'' x 50'') / Chenille Glacier Grey",
         "material": "Chenille",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 59.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -16762,7 +16762,7 @@ export const products: Product[] = [
         "title": "Small (40'' x 50'') / Chenille Petal Pink",
         "material": "Chenille",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 59.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -16771,7 +16771,7 @@ export const products: Product[] = [
         "title": "Small (40'' x 50'') / Chenille Chambray Blue",
         "material": "Chenille",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 59.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -16780,7 +16780,7 @@ export const products: Product[] = [
         "title": "Small (40'' x 50'') / Chenille Golden Yellow",
         "material": "Chenille",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 59.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -16789,7 +16789,7 @@ export const products: Product[] = [
         "title": "Small (40'' x 50'') / Chenille ava Grey",
         "material": "Chenille",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 59.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -16798,7 +16798,7 @@ export const products: Product[] = [
         "title": "Medium (50'' x 60'') / Chenille White",
         "material": "Chenille",
         "size": "Medium",
-        "available": false,
+        "available": true,
         "price": 79.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -16807,7 +16807,7 @@ export const products: Product[] = [
         "title": "Medium (50'' x 60'') / Chenille Sage Green",
         "material": "Chenille",
         "size": "Medium",
-        "available": false,
+        "available": true,
         "price": 79.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -16825,7 +16825,7 @@ export const products: Product[] = [
         "title": "Medium (50'' x 60'') / Chenille Glacier Grey",
         "material": "Chenille",
         "size": "Medium",
-        "available": false,
+        "available": true,
         "price": 79.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -16834,7 +16834,7 @@ export const products: Product[] = [
         "title": "Medium (50'' x 60'') / Chenille Petal Pink",
         "material": "Chenille",
         "size": "Medium",
-        "available": false,
+        "available": true,
         "price": 79.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -16852,7 +16852,7 @@ export const products: Product[] = [
         "title": "Medium (50'' x 60'') / Chenille Golden Yellow",
         "material": "Chenille",
         "size": "Medium",
-        "available": false,
+        "available": true,
         "price": 79.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -16870,7 +16870,7 @@ export const products: Product[] = [
         "title": "Medium (50'' x 60'') / Navy Blue Checkered",
         "material": "Chenille",
         "size": "Medium",
-        "available": false,
+        "available": true,
         "price": 32.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -16879,7 +16879,7 @@ export const products: Product[] = [
         "title": "Medium (50'' x 60'') / Olive Green Checkered",
         "material": "Chenille",
         "size": "Medium",
-        "available": false,
+        "available": true,
         "price": 32.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -16888,7 +16888,7 @@ export const products: Product[] = [
         "title": "Medium (50'' x 60'') / Orange Toast Checkered",
         "material": "Chenille",
         "size": "Medium",
-        "available": false,
+        "available": true,
         "price": 32.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -16897,7 +16897,7 @@ export const products: Product[] = [
         "title": "Medium (50'' x 60'') / Black White Checkered",
         "material": "Chenille",
         "size": "Medium",
-        "available": false,
+        "available": true,
         "price": 32.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -16906,7 +16906,7 @@ export const products: Product[] = [
         "title": "Medium (50'' x 60'') / Black Checkered",
         "material": "Chenille",
         "size": "Medium",
-        "available": false,
+        "available": true,
         "price": 32.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -16915,7 +16915,7 @@ export const products: Product[] = [
         "title": "Medium (50'' x 60'') / Beige Checkered",
         "material": "Chenille",
         "size": "Medium",
-        "available": false,
+        "available": true,
         "price": 32.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -16924,7 +16924,7 @@ export const products: Product[] = [
         "title": "Medium (50'' x 60'') / Light Grey Checkered",
         "material": "Chenille",
         "size": "Medium",
-        "available": false,
+        "available": true,
         "price": 32.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -16933,7 +16933,7 @@ export const products: Product[] = [
         "title": "Medium (50'' x 60'') / Coffee Brown Checkered",
         "material": "Chenille",
         "size": "Medium",
-        "available": false,
+        "available": true,
         "price": 32.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -16942,7 +16942,7 @@ export const products: Product[] = [
         "title": "Medium (50'' x 60'') / Beige Chenille",
         "material": "Chenille",
         "size": "Medium",
-        "available": false,
+        "available": true,
         "price": 32.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -16951,7 +16951,7 @@ export const products: Product[] = [
         "title": "Large (60'' x 80'') / Chenille White",
         "material": "Chenille",
         "size": "Large",
-        "available": false,
+        "available": true,
         "price": 119,
         "compareAtPrice": 0,
         "sku": ""
@@ -16960,7 +16960,7 @@ export const products: Product[] = [
         "title": "Large (60'' x 80'') / Chenille Sage Green",
         "material": "Chenille",
         "size": "Large",
-        "available": false,
+        "available": true,
         "price": 119,
         "compareAtPrice": 0,
         "sku": ""
@@ -16969,7 +16969,7 @@ export const products: Product[] = [
         "title": "Large (60'' x 80'') / Chenille Buttercream",
         "material": "Chenille",
         "size": "Large",
-        "available": false,
+        "available": true,
         "price": 118,
         "compareAtPrice": 0,
         "sku": ""
@@ -16978,7 +16978,7 @@ export const products: Product[] = [
         "title": "Large (60'' x 80'') / Chenille Glacier Grey",
         "material": "Chenille",
         "size": "Large",
-        "available": false,
+        "available": true,
         "price": 118,
         "compareAtPrice": 0,
         "sku": ""
@@ -16987,7 +16987,7 @@ export const products: Product[] = [
         "title": "Large (60'' x 80'') / Chenille Petal Pink",
         "material": "Chenille",
         "size": "Large",
-        "available": false,
+        "available": true,
         "price": 119,
         "compareAtPrice": 0,
         "sku": ""
@@ -16996,7 +16996,7 @@ export const products: Product[] = [
         "title": "Large (60'' x 80'') / Chenille Chambray Blue",
         "material": "Chenille",
         "size": "Large",
-        "available": false,
+        "available": true,
         "price": 119,
         "compareAtPrice": 0,
         "sku": ""
@@ -17005,7 +17005,7 @@ export const products: Product[] = [
         "title": "Large (60'' x 80'') / Chenille Golden Yellow",
         "material": "Chenille",
         "size": "Large",
-        "available": false,
+        "available": true,
         "price": 119,
         "compareAtPrice": 0,
         "sku": ""
@@ -17014,7 +17014,7 @@ export const products: Product[] = [
         "title": "Large (60'' x 80'') / Chenille Lava Grey",
         "material": "Chenille",
         "size": "Large",
-        "available": false,
+        "available": true,
         "price": 119,
         "compareAtPrice": 0,
         "sku": ""
@@ -17023,7 +17023,7 @@ export const products: Product[] = [
         "title": "Large (60'' x 80'') / Navy Blue Checkered",
         "material": "Chenille",
         "size": "Large",
-        "available": false,
+        "available": true,
         "price": 47.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -17032,7 +17032,7 @@ export const products: Product[] = [
         "title": "Large (60'' x 80'') / Olive Green Checkered",
         "material": "Chenille",
         "size": "Large",
-        "available": false,
+        "available": true,
         "price": 47.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -17041,7 +17041,7 @@ export const products: Product[] = [
         "title": "Large (60'' x 80'') / Orange Toast Checkered",
         "material": "Chenille",
         "size": "Large",
-        "available": false,
+        "available": true,
         "price": 47.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -17050,7 +17050,7 @@ export const products: Product[] = [
         "title": "Large (60'' x 80'') / Black White Checkered",
         "material": "Chenille",
         "size": "Large",
-        "available": false,
+        "available": true,
         "price": 47.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -17059,7 +17059,7 @@ export const products: Product[] = [
         "title": "Large (60'' x 80'') / Black Checkered",
         "material": "Chenille",
         "size": "Large",
-        "available": false,
+        "available": true,
         "price": 49.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -17068,7 +17068,7 @@ export const products: Product[] = [
         "title": "Large (60'' x 80'') / Beige Checkered",
         "material": "Chenille",
         "size": "Large",
-        "available": false,
+        "available": true,
         "price": 49.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -17077,7 +17077,7 @@ export const products: Product[] = [
         "title": "Large (60'' x 80'') / Light Grey Checkered",
         "material": "Chenille",
         "size": "Large",
-        "available": false,
+        "available": true,
         "price": 49.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -17086,7 +17086,7 @@ export const products: Product[] = [
         "title": "Large (60'' x 80'') / Coffee Brown Checkered",
         "material": "Chenille",
         "size": "Large",
-        "available": false,
+        "available": true,
         "price": 49.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -17095,7 +17095,7 @@ export const products: Product[] = [
         "title": "Large (60'' x 80'') / Beige Chenille",
         "material": "Chenille",
         "size": "Large",
-        "available": false,
+        "available": true,
         "price": 49.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -17104,7 +17104,7 @@ export const products: Product[] = [
         "title": "Extra Large (80'' x 87'') / Chenille White",
         "material": "Chenille",
         "size": "Large",
-        "available": false,
+        "available": true,
         "price": 149.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -17122,7 +17122,7 @@ export const products: Product[] = [
         "title": "Extra Large (80'' x 87'') / Chenille Buttercream",
         "material": "Chenille",
         "size": "Large",
-        "available": false,
+        "available": true,
         "price": 149.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -17140,7 +17140,7 @@ export const products: Product[] = [
         "title": "Extra Large (80'' x 87'') / Chenille Petal Pink",
         "material": "Chenille",
         "size": "Large",
-        "available": false,
+        "available": true,
         "price": 149.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -17149,7 +17149,7 @@ export const products: Product[] = [
         "title": "Extra Large (80'' x 87'') / Chenille Chambray Blue",
         "material": "Chenille",
         "size": "Large",
-        "available": false,
+        "available": true,
         "price": 149.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -17158,7 +17158,7 @@ export const products: Product[] = [
         "title": "Extra Large (80'' x 87'') / Chenille Golden Yellow",
         "material": "Chenille",
         "size": "Large",
-        "available": false,
+        "available": true,
         "price": 149.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -17167,7 +17167,7 @@ export const products: Product[] = [
         "title": "Extra Large (80'' x 87'') / Chenille Lava Grey",
         "material": "Chenille",
         "size": "Large",
-        "available": false,
+        "available": true,
         "price": 149.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -17229,7 +17229,7 @@ export const products: Product[] = [
         "title": "Twin (50’' x 60’') / Boundless Sea / 10 lbs",
         "material": "Knitted",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 155,
         "compareAtPrice": 0,
         "sku": ""
@@ -17238,7 +17238,7 @@ export const products: Product[] = [
         "title": "Twin (50’' x 60’') / Calm Sea / 10 lbs",
         "material": "Knitted",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 155,
         "compareAtPrice": 0,
         "sku": ""
@@ -17247,7 +17247,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Boundless Sea / 15 lbs",
         "material": "Knitted",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 215,
         "compareAtPrice": 0,
         "sku": ""
@@ -17274,7 +17274,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Calm Sea / 20 lbs",
         "material": "Knitted",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 235,
         "compareAtPrice": 0,
         "sku": ""
@@ -17283,7 +17283,7 @@ export const products: Product[] = [
         "title": "King (80’' x 87’') / Boundless Sea / 25 lbs",
         "material": "Knitted",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 298,
         "compareAtPrice": 0,
         "sku": ""
@@ -17310,7 +17310,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Pink Sky / 15 lbs",
         "material": "Knitted",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 215,
         "compareAtPrice": 0,
         "sku": ""
@@ -17319,7 +17319,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Pink Sky / 20 lbs",
         "material": "Knitted",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 235,
         "compareAtPrice": 0,
         "sku": ""
@@ -17573,7 +17573,7 @@ export const products: Product[] = [
         "title": "Kids Toddle (36'' x 48'') / Monaco Blue / 5 lbs",
         "material": "Cotton",
         "size": "5 lb",
-        "available": false,
+        "available": true,
         "price": 65,
         "compareAtPrice": 0,
         "sku": ""
@@ -17582,7 +17582,7 @@ export const products: Product[] = [
         "title": "Kids Toddle (36'' x 48'') / Penguin / 5 lbs",
         "material": "Cotton",
         "size": "5 lb",
-        "available": false,
+        "available": true,
         "price": 65,
         "compareAtPrice": 0,
         "sku": ""
@@ -17591,7 +17591,7 @@ export const products: Product[] = [
         "title": "Kids Toddle (36'' x 48'') / Blue White Stripe / 5 lbs",
         "material": "Cotton",
         "size": "5 lb",
-        "available": false,
+        "available": true,
         "price": 65,
         "compareAtPrice": 0,
         "sku": ""
@@ -17600,7 +17600,7 @@ export const products: Product[] = [
         "title": "Kids Toddle (36'' x 48'') / Terrazzo / 5 lbs",
         "material": "Cotton",
         "size": "5 lb",
-        "available": false,
+        "available": true,
         "price": 65,
         "compareAtPrice": 0,
         "sku": ""
@@ -17609,7 +17609,7 @@ export const products: Product[] = [
         "title": "Kids Twin (41'' x 60'') / Penguin / 7 lbs",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 69,
         "compareAtPrice": 0,
         "sku": ""
@@ -17618,7 +17618,7 @@ export const products: Product[] = [
         "title": "Kids Twin (41'' x 60'') / Penguin / 10 lbs",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 75,
         "compareAtPrice": 0,
         "sku": ""
@@ -17627,7 +17627,7 @@ export const products: Product[] = [
         "title": "Kids Twin (41'' x 60'') / Blue White Stripe / 7 lbs",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 69.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -17636,7 +17636,7 @@ export const products: Product[] = [
         "title": "Kids Twin (41'' x 60'') / Terrazzo / 7 lbs",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 75,
         "compareAtPrice": 0,
         "sku": ""
@@ -17654,7 +17654,7 @@ export const products: Product[] = [
         "title": "Kids Twin (41'' x 60'') / Pure White / 7 lbs",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 69.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -17663,7 +17663,7 @@ export const products: Product[] = [
         "title": "Kids Twin (41'' x 60'') / Charcoal / 7 lbs",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 79.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -17672,7 +17672,7 @@ export const products: Product[] = [
         "title": "Kids Twin (41'' x 60'') / Sand / 7 lbs",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 79.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -17681,7 +17681,7 @@ export const products: Product[] = [
         "title": "Kids Twin (41'' x 60'') / Sprout Green / 7 lbs",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 79.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -17690,7 +17690,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Monaco Blue / 15 lbs",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 69.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -17699,7 +17699,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Monaco Blue / 20 lbs",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 69.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -17708,7 +17708,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Penguin / 15 lbs",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 89,
         "compareAtPrice": 0,
         "sku": ""
@@ -17717,7 +17717,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Penguin / 12 lbs",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 79,
         "compareAtPrice": 0,
         "sku": ""
@@ -17726,7 +17726,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Blue White Stripe / 20 lbs",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 89.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -17735,7 +17735,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Blue White Stripe / 12 lbs",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 89.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -17744,7 +17744,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Charcoal / 15 lbs",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 79,
         "compareAtPrice": 0,
         "sku": ""
@@ -17753,7 +17753,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Charcoal / 20 lbs",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 79.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -17762,7 +17762,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Charcoal / 12 lbs",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 65,
         "compareAtPrice": 0,
         "sku": ""
@@ -17771,7 +17771,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Sand / 15 lbs",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 79,
         "compareAtPrice": 0,
         "sku": ""
@@ -17780,7 +17780,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Sand / 20 lbs",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 79.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -17789,7 +17789,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Sand / 12 lbs",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 74.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -17798,7 +17798,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Sprout Green / 20 lbs",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 89,
         "compareAtPrice": 0,
         "sku": ""
@@ -17807,7 +17807,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Brandied Apricot / 20 lbs",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 89,
         "compareAtPrice": 0,
         "sku": ""
@@ -17816,7 +17816,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Light Blue / 15 lbs",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 79,
         "compareAtPrice": 0,
         "sku": ""
@@ -17825,7 +17825,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Light Blue / 20 lbs",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 89,
         "compareAtPrice": 0,
         "sku": ""
@@ -17834,7 +17834,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Light Blue / 12 lbs",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 65,
         "compareAtPrice": 0,
         "sku": ""
@@ -17843,7 +17843,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / lattice scroll / 15 lbs",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 89,
         "compareAtPrice": 0,
         "sku": ""
@@ -17852,7 +17852,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Infinite / 20 lbs",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 89,
         "compareAtPrice": 0,
         "sku": ""
@@ -17861,7 +17861,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Light Grey / 15 lbs",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 89.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -17870,7 +17870,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Light Grey / 20 lbs",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 99.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -17879,7 +17879,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Light Grey / 17 lbs",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 89.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -17888,7 +17888,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Light Grey / 22 lbs",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 119,
         "compareAtPrice": 0,
         "sku": ""
@@ -17897,7 +17897,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Light Grey / 25 lbs",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 149,
         "compareAtPrice": 0,
         "sku": ""
@@ -17906,7 +17906,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Monaco Blue / 15 lbs",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 99.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -17915,7 +17915,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Monaco Blue / 25 lbs",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 109,
         "compareAtPrice": 0,
         "sku": ""
@@ -17924,7 +17924,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Penguin / 15 lbs",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 89.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -17933,7 +17933,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Blue White Stripe / 15 lbs",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 115,
         "compareAtPrice": 0,
         "sku": ""
@@ -17942,7 +17942,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Blue White Stripe / 20 lbs",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 119,
         "compareAtPrice": 0,
         "sku": ""
@@ -17951,7 +17951,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Terrazzo / 15 lbs",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 89,
         "compareAtPrice": 0,
         "sku": ""
@@ -17960,7 +17960,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Pure White / 20 lbs",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 109.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -17969,7 +17969,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Pure White / 17 lbs",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 89.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -17978,7 +17978,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Pure White / 22 lbs",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 89.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -17987,7 +17987,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Pure White / 25 lbs",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 149,
         "compareAtPrice": 0,
         "sku": ""
@@ -17996,7 +17996,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Midnight Blue / 15 lbs",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 89.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -18005,7 +18005,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Midnight Blue / 20 lbs",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 99.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -18014,7 +18014,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Midnight Blue / 22 lbs",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 99,
         "compareAtPrice": 0,
         "sku": ""
@@ -18023,7 +18023,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Midnight Blue / 25 lbs",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 149,
         "compareAtPrice": 0,
         "sku": ""
@@ -18032,7 +18032,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Charcoal / 15 lbs",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 99.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -18041,7 +18041,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Charcoal / 20 lbs",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 109.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -18050,7 +18050,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Charcoal / 17 lbs",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 99.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -18059,7 +18059,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Charcoal / 22 lbs",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 119,
         "compareAtPrice": 0,
         "sku": ""
@@ -18068,7 +18068,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Charcoal / 25 lbs",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 139,
         "compareAtPrice": 0,
         "sku": ""
@@ -18077,7 +18077,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Sand / 20 lbs",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 89.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -18086,7 +18086,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Sand / 17 lbs",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 89,
         "compareAtPrice": 0,
         "sku": ""
@@ -18095,7 +18095,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Sprout Green / 15 lbs",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 89.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -18104,7 +18104,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Sprout Green / 20 lbs",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 99,
         "compareAtPrice": 0,
         "sku": ""
@@ -18113,7 +18113,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Sprout Green / 17 lbs",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 89,
         "compareAtPrice": 0,
         "sku": ""
@@ -18122,7 +18122,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Sprout Green / 25 lbs",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 139,
         "compareAtPrice": 0,
         "sku": ""
@@ -18131,7 +18131,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Brandied Apricot / 15 lbs",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 99.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -18140,7 +18140,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Brandied Apricot / 20 lbs",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 99.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -18149,7 +18149,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Brandied Apricot / 17 lbs",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 89.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -18158,7 +18158,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Light Blue / 15 lbs",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 99.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -18167,7 +18167,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Light Blue / 20 lbs",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 89.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -18176,7 +18176,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Light Blue / 22 lbs",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 129,
         "compareAtPrice": 0,
         "sku": ""
@@ -18185,7 +18185,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Light Blue / 25 lbs",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 139,
         "compareAtPrice": 0,
         "sku": ""
@@ -18194,7 +18194,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / lattice scroll / 15 lbs",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 89.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -18203,7 +18203,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Cotton Magnolia 2.0 / 20 lbs",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 119,
         "compareAtPrice": 0,
         "sku": ""
@@ -18212,7 +18212,7 @@ export const products: Product[] = [
         "title": "King (80'' x 87'') / Light Grey / 30 lbs",
         "material": "Cotton",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 159,
         "compareAtPrice": 0,
         "sku": ""
@@ -18221,7 +18221,7 @@ export const products: Product[] = [
         "title": "King (80'' x 87'') / Blue White Stripe / 20 lbs",
         "material": "Cotton",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 159,
         "compareAtPrice": 0,
         "sku": ""
@@ -18230,7 +18230,7 @@ export const products: Product[] = [
         "title": "King (80'' x 87'') / Blue White Stripe / 25 lbs",
         "material": "Cotton",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 179,
         "compareAtPrice": 0,
         "sku": ""
@@ -18239,7 +18239,7 @@ export const products: Product[] = [
         "title": "King (80'' x 87'') / Midnight Blue / 20 lbs",
         "material": "Cotton",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 159,
         "compareAtPrice": 0,
         "sku": ""
@@ -18248,7 +18248,7 @@ export const products: Product[] = [
         "title": "King (80'' x 87'') / Midnight Blue / 25 lbs",
         "material": "Cotton",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 179,
         "compareAtPrice": 0,
         "sku": ""
@@ -18257,7 +18257,7 @@ export const products: Product[] = [
         "title": "King (80'' x 87'') / Charcoal / 20 lbs",
         "material": "Cotton",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 159,
         "compareAtPrice": 0,
         "sku": ""
@@ -18266,7 +18266,7 @@ export const products: Product[] = [
         "title": "King (80'' x 87'') / Charcoal / 25 lbs",
         "material": "Cotton",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 179,
         "compareAtPrice": 0,
         "sku": ""
@@ -18284,7 +18284,7 @@ export const products: Product[] = [
         "title": "King (80'' x 87'') / Sprout Green / 20 lbs",
         "material": "Cotton",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 109,
         "compareAtPrice": 0,
         "sku": ""
@@ -18293,7 +18293,7 @@ export const products: Product[] = [
         "title": "King (80'' x 87'') / Brandied Apricot / 20 lbs",
         "material": "Cotton",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 159,
         "compareAtPrice": 0,
         "sku": ""
@@ -18302,7 +18302,7 @@ export const products: Product[] = [
         "title": "King (80'' x 87'') / Brandied Apricot / 30 lbs",
         "material": "Cotton",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 159,
         "compareAtPrice": 0,
         "sku": ""
@@ -18329,7 +18329,7 @@ export const products: Product[] = [
         "title": "King (80'' x 87'') / lattice scroll / 20 lbs",
         "material": "Cotton",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 119.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -18423,7 +18423,7 @@ export const products: Product[] = [
         "title": "Twin (50’' x 60’') / White / 10 lbs",
         "material": "Knitted",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 155,
         "compareAtPrice": 0,
         "sku": ""
@@ -18432,7 +18432,7 @@ export const products: Product[] = [
         "title": "Twin (50’' x 60’') / Lilac / 10 lbs",
         "material": "Knitted",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 155,
         "compareAtPrice": 0,
         "sku": ""
@@ -18441,7 +18441,7 @@ export const products: Product[] = [
         "title": "Twin (50’' x 60’') / Forest Green / 10 lbs",
         "material": "Knitted",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 155,
         "compareAtPrice": 0,
         "sku": ""
@@ -18450,7 +18450,7 @@ export const products: Product[] = [
         "title": "Twin (50’' x 60’') / Coca Brown / 10 lbs",
         "material": "Knitted",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 155,
         "compareAtPrice": 0,
         "sku": ""
@@ -18459,7 +18459,7 @@ export const products: Product[] = [
         "title": "Twin (50’' x 60’') / Yellow Fusion / 10 lbs",
         "material": "Knitted",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 155,
         "compareAtPrice": 0,
         "sku": ""
@@ -18468,7 +18468,7 @@ export const products: Product[] = [
         "title": "Twin (50’' x 60’') / Pink Carnival / 10 lbs",
         "material": "Knitted",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 125,
         "compareAtPrice": 0,
         "sku": ""
@@ -18477,7 +18477,7 @@ export const products: Product[] = [
         "title": "Twin (50’' x 60’') / Blue Baby's Breath / 10 lbs",
         "material": "Knitted",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 125,
         "compareAtPrice": 0,
         "sku": ""
@@ -18486,7 +18486,7 @@ export const products: Product[] = [
         "title": "Twin (50’' x 60’') / Lavender Dream / 10 lbs",
         "material": "Knitted",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 125,
         "compareAtPrice": 0,
         "sku": ""
@@ -18495,7 +18495,7 @@ export const products: Product[] = [
         "title": "Twin (50’' x 60’') / Red Blue Fancy Yarn / 10 lbs",
         "material": "Knitted",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 155,
         "compareAtPrice": 0,
         "sku": ""
@@ -18504,7 +18504,7 @@ export const products: Product[] = [
         "title": "Twin (50’' x 60’') / Calm Sea / 10 lbs",
         "material": "Knitted",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 135,
         "compareAtPrice": 0,
         "sku": ""
@@ -18513,7 +18513,7 @@ export const products: Product[] = [
         "title": "Twin (50’' x 60’') / Dark Grey / 10 lbs",
         "material": "Knitted",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 155,
         "compareAtPrice": 0,
         "sku": ""
@@ -18522,7 +18522,7 @@ export const products: Product[] = [
         "title": "Twin (50’' x 60’') / Light Grey / 10 lbs",
         "material": "Knitted",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 137.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -18531,7 +18531,7 @@ export const products: Product[] = [
         "title": "Twin (50’' x 60’') / Denim Blue / 10 lbs",
         "material": "Knitted",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 137.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -18540,7 +18540,7 @@ export const products: Product[] = [
         "title": "Twin (50’' x 60’') / Galaxy Blue / 10 lbs",
         "material": "Knitted",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 137.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -18549,7 +18549,7 @@ export const products: Product[] = [
         "title": "Twin (50’' x 60’') / Pacific Green / 10 lbs",
         "material": "Knitted",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 159,
         "compareAtPrice": 0,
         "sku": ""
@@ -18558,7 +18558,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Navy / 15 lbs",
         "material": "Knitted",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 189,
         "compareAtPrice": 0,
         "sku": ""
@@ -18567,7 +18567,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Navy / 20 lbs",
         "material": "Knitted",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 209,
         "compareAtPrice": 0,
         "sku": ""
@@ -18585,7 +18585,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / White / 20 lbs",
         "material": "Knitted",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 215,
         "compareAtPrice": 0,
         "sku": ""
@@ -18594,7 +18594,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Lilac / 15 lbs",
         "material": "Knitted",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 149.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -18603,7 +18603,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Lilac / 20 lbs",
         "material": "Knitted",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 174.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -18612,7 +18612,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Forest Green / 15 lbs",
         "material": "Knitted",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 195,
         "compareAtPrice": 0,
         "sku": ""
@@ -18621,7 +18621,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Forest Green / 20 lbs",
         "material": "Knitted",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 199,
         "compareAtPrice": 0,
         "sku": ""
@@ -18630,7 +18630,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Coca Brown / 15 lbs",
         "material": "Knitted",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 149.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -18639,7 +18639,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Coca Brown / 20 lbs",
         "material": "Knitted",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 174.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -18648,7 +18648,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Yellow Fusion / 15 lbs",
         "material": "Knitted",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 195,
         "compareAtPrice": 0,
         "sku": ""
@@ -18657,7 +18657,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Yellow Fusion / 20 lbs",
         "material": "Knitted",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 235,
         "compareAtPrice": 0,
         "sku": ""
@@ -18666,7 +18666,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Pink Carnival / 15 lbs",
         "material": "Knitted",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 155,
         "compareAtPrice": 0,
         "sku": ""
@@ -18675,7 +18675,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Blue Baby's Breath / 15 lbs",
         "material": "Knitted",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 165,
         "compareAtPrice": 0,
         "sku": ""
@@ -18684,7 +18684,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Lavender Dream / 15 lbs",
         "material": "Knitted",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 155,
         "compareAtPrice": 0,
         "sku": ""
@@ -18693,7 +18693,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Red Blue Fancy Yarn / 15 lbs",
         "material": "Knitted",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 155,
         "compareAtPrice": 0,
         "sku": ""
@@ -18702,7 +18702,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Calm Sea / 15 lbs",
         "material": "Knitted",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 185,
         "compareAtPrice": 0,
         "sku": ""
@@ -18711,7 +18711,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Calm Sea / 20 lbs",
         "material": "Knitted",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 235,
         "compareAtPrice": 0,
         "sku": ""
@@ -18720,7 +18720,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Dark Grey / 15 lbs",
         "material": "Knitted",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 175,
         "compareAtPrice": 0,
         "sku": ""
@@ -18729,7 +18729,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Dark Grey / 20 lbs",
         "material": "Knitted",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 235,
         "compareAtPrice": 0,
         "sku": ""
@@ -18738,7 +18738,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Light Grey / 15 lbs",
         "material": "Knitted",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 175,
         "compareAtPrice": 0,
         "sku": ""
@@ -18756,7 +18756,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Denim Blue / 15 lbs",
         "material": "Knitted",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 149.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -18765,7 +18765,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Denim Blue / 20 lbs",
         "material": "Knitted",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 198.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -18774,7 +18774,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Galaxy Blue / 15 lbs",
         "material": "Knitted",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 149.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -18783,7 +18783,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Pacific Green / 15 lbs",
         "material": "Knitted",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 195,
         "compareAtPrice": 0,
         "sku": ""
@@ -18792,7 +18792,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Pacific Green / 20 lbs",
         "material": "Knitted",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 235,
         "compareAtPrice": 0,
         "sku": ""
@@ -18801,7 +18801,7 @@ export const products: Product[] = [
         "title": "King (80’' x 87’') / Navy / 25 lbs",
         "material": "Knitted",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 274.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -18810,7 +18810,7 @@ export const products: Product[] = [
         "title": "King (80’' x 87’') / White / 25 lbs",
         "material": "Knitted",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 274.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -18819,7 +18819,7 @@ export const products: Product[] = [
         "title": "King (80’' x 87’') / Forest Green / 25 lbs",
         "material": "Knitted",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 298,
         "compareAtPrice": 0,
         "sku": ""
@@ -18828,7 +18828,7 @@ export const products: Product[] = [
         "title": "King (80’' x 87’') / Yellow Fusion / 25 lbs",
         "material": "Knitted",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 298,
         "compareAtPrice": 0,
         "sku": ""
@@ -18837,7 +18837,7 @@ export const products: Product[] = [
         "title": "King (80’' x 87’') / Pink Carnival / 25 lbs",
         "material": "Knitted",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 279,
         "compareAtPrice": 0,
         "sku": ""
@@ -18846,7 +18846,7 @@ export const products: Product[] = [
         "title": "King (80’' x 87’') / Blue Baby's Breath / 25 lbs",
         "material": "Knitted",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 298,
         "compareAtPrice": 0,
         "sku": ""
@@ -18855,7 +18855,7 @@ export const products: Product[] = [
         "title": "King (80’' x 87’') / Dark Grey / 25 lbs",
         "material": "Knitted",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 298,
         "compareAtPrice": 0,
         "sku": ""
@@ -18864,7 +18864,7 @@ export const products: Product[] = [
         "title": "King (80’' x 87’') / Light Grey / 25 lbs",
         "material": "Knitted",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 274.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -18873,7 +18873,7 @@ export const products: Product[] = [
         "title": "King (80’' x 87’') / Galaxy Blue / 25 lbs",
         "material": "Knitted",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 274.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -18882,7 +18882,7 @@ export const products: Product[] = [
         "title": "King (80’' x 87’') / Pacific Green / 25 lbs",
         "material": "Knitted",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 298,
         "compareAtPrice": 0,
         "sku": ""
@@ -18891,7 +18891,7 @@ export const products: Product[] = [
         "title": "King (80’' x 87’') / Coffee Brown / 25 lbs",
         "material": "Knitted",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 274.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -18918,7 +18918,7 @@ export const products: Product[] = [
         "title": "King (80’' x 87’') / Coca Brown / 25 lbs",
         "material": "Knitted",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 274.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -18936,7 +18936,7 @@ export const products: Product[] = [
         "title": "King (80’' x 87’') / Silver Grey / 25 lbs",
         "material": "Knitted",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 274.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -18945,7 +18945,7 @@ export const products: Product[] = [
         "title": "King (80’' x 87’') / Denim Blue / 25 lbs",
         "material": "Knitted",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 298,
         "compareAtPrice": 0,
         "sku": ""
@@ -19055,7 +19055,7 @@ export const products: Product[] = [
         "title": "Twin (50’' x 60’') / Velvet White / 10 lbs",
         "material": "Velvet",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 129,
         "compareAtPrice": 0,
         "sku": ""
@@ -19064,7 +19064,7 @@ export const products: Product[] = [
         "title": "Twin (50’' x 60’') / Velvet Cream / 10 lbs",
         "material": "Velvet",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 129,
         "compareAtPrice": 0,
         "sku": ""
@@ -19073,7 +19073,7 @@ export const products: Product[] = [
         "title": "Twin (50’' x 60’') / Velvet Pink Blossom / 10 lbs",
         "material": "Velvet",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 129,
         "compareAtPrice": 0,
         "sku": ""
@@ -19082,7 +19082,7 @@ export const products: Product[] = [
         "title": "Twin (50’' x 60’') / Velvet Orange / 10 lbs",
         "material": "Velvet",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 129,
         "compareAtPrice": 0,
         "sku": ""
@@ -19091,7 +19091,7 @@ export const products: Product[] = [
         "title": "Twin (50’' x 60’') / Velvet Light Grey / 10 lbs",
         "material": "Velvet",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 129,
         "compareAtPrice": 0,
         "sku": ""
@@ -19100,7 +19100,7 @@ export const products: Product[] = [
         "title": "Twin (50’' x 60’') / Velvet Green Olive / 10 lbs",
         "material": "Velvet",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 129,
         "compareAtPrice": 0,
         "sku": ""
@@ -19109,7 +19109,7 @@ export const products: Product[] = [
         "title": "Twin (50’' x 60’') / Velvet Red Violet / 10 lbs",
         "material": "Velvet",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 129,
         "compareAtPrice": 0,
         "sku": ""
@@ -19118,7 +19118,7 @@ export const products: Product[] = [
         "title": "Twin (50’' x 60’') / Velvet Avocado / 10 lbs",
         "material": "Velvet",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 129,
         "compareAtPrice": 0,
         "sku": ""
@@ -19127,7 +19127,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Velvet Bella Sky / 15 lbs",
         "material": "Velvet",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 199,
         "compareAtPrice": 0,
         "sku": ""
@@ -19136,7 +19136,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Velvet Bella Sky / 20 lbs",
         "material": "Velvet",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 219,
         "compareAtPrice": 0,
         "sku": ""
@@ -19145,7 +19145,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Velvet White / 15 lbs",
         "material": "Velvet",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 149.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -19154,7 +19154,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Velvet White / 20 lbs",
         "material": "Velvet",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 219,
         "compareAtPrice": 0,
         "sku": ""
@@ -19163,7 +19163,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Velvet Cream / 15 lbs",
         "material": "Velvet",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 149.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -19172,7 +19172,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Velvet Cream / 20 lbs",
         "material": "Velvet",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 235,
         "compareAtPrice": 0,
         "sku": ""
@@ -19181,7 +19181,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Velvet Pink Blossom / 15 lbs",
         "material": "Velvet",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 199,
         "compareAtPrice": 0,
         "sku": ""
@@ -19190,7 +19190,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Velvet Pink Blossom / 20 lbs",
         "material": "Velvet",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 249,
         "compareAtPrice": 0,
         "sku": ""
@@ -19199,7 +19199,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Velvet Orange / 15 lbs",
         "material": "Velvet",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 149.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -19208,7 +19208,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Velvet Orange / 20 lbs",
         "material": "Velvet",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 174.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -19217,7 +19217,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Velvet Light Grey / 20 lbs",
         "material": "Velvet",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 235,
         "compareAtPrice": 0,
         "sku": ""
@@ -19226,7 +19226,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Velvet Green Olive / 15 lbs",
         "material": "Velvet",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 149.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -19235,7 +19235,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Velvet Green Olive / 20 lbs",
         "material": "Velvet",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 174.8,
         "compareAtPrice": 0,
         "sku": ""
@@ -19244,7 +19244,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Velvet Red Violet / 15 lbs",
         "material": "Velvet",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 199,
         "compareAtPrice": 0,
         "sku": ""
@@ -19253,7 +19253,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Velvet Red Violet / 20 lbs",
         "material": "Velvet",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 174.8,
         "compareAtPrice": 0,
         "sku": ""
@@ -19262,7 +19262,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Velvet Avocado / 15 lbs",
         "material": "Velvet",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 189,
         "compareAtPrice": 0,
         "sku": ""
@@ -19271,7 +19271,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60’’ x 80’') / Velvet Avocado / 20 lbs",
         "material": "Velvet",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 235,
         "compareAtPrice": 0,
         "sku": ""
@@ -19280,7 +19280,7 @@ export const products: Product[] = [
         "title": "King (80’' x 87’') / Velvet Bella Sky / 25 lbs",
         "material": "Velvet",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 298,
         "compareAtPrice": 0,
         "sku": ""
@@ -19289,7 +19289,7 @@ export const products: Product[] = [
         "title": "King (80’' x 87’') / Velvet White / 25 lbs",
         "material": "Velvet",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 248,
         "compareAtPrice": 0,
         "sku": ""
@@ -19298,7 +19298,7 @@ export const products: Product[] = [
         "title": "King (80’' x 87’') / Velvet Cream / 25 lbs",
         "material": "Velvet",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 268,
         "compareAtPrice": 0,
         "sku": ""
@@ -19307,7 +19307,7 @@ export const products: Product[] = [
         "title": "King (80’' x 87’') / Velvet Orange / 25 lbs",
         "material": "Velvet",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 248,
         "compareAtPrice": 0,
         "sku": ""
@@ -19316,7 +19316,7 @@ export const products: Product[] = [
         "title": "King (80’' x 87’') / Velvet Green Olive / 25 lbs",
         "material": "Velvet",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 248,
         "compareAtPrice": 0,
         "sku": ""
@@ -19325,7 +19325,7 @@ export const products: Product[] = [
         "title": "King (80’' x 87’') / Velvet Red Violet / 25 lbs",
         "material": "Velvet",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 248,
         "compareAtPrice": 0,
         "sku": ""
@@ -19334,7 +19334,7 @@ export const products: Product[] = [
         "title": "King (80’' x 87’') / Velvet Avocado / 25 lbs",
         "material": "Velvet",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 298,
         "compareAtPrice": 0,
         "sku": ""
@@ -19343,7 +19343,7 @@ export const products: Product[] = [
         "title": "King (80’' x 87’') / Velvet Light Grey / 25 lbs",
         "material": "Velvet",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 268,
         "compareAtPrice": 0,
         "sku": ""
@@ -19454,7 +19454,7 @@ export const products: Product[] = [
         "title": "Mini (25'' x 35'') / Yellow Lemon / 3 lbs",
         "material": "Knitted",
         "size": "Standard",
-        "available": false,
+        "available": true,
         "price": 59.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -19463,7 +19463,7 @@ export const products: Product[] = [
         "title": "Mini (25'' x 35'') / Pink / 3 lbs",
         "material": "Knitted",
         "size": "Standard",
-        "available": false,
+        "available": true,
         "price": 59.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -19472,7 +19472,7 @@ export const products: Product[] = [
         "title": "Mini (25'' x 35'') / Purple / 3 lbs",
         "material": "Knitted",
         "size": "Standard",
-        "available": false,
+        "available": true,
         "price": 59.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -19490,7 +19490,7 @@ export const products: Product[] = [
         "title": "Junior (35'' x 45'') / Yellow Lemon / 5 lbs",
         "material": "Knitted",
         "size": "5 lb",
-        "available": false,
+        "available": true,
         "price": 79.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -19508,7 +19508,7 @@ export const products: Product[] = [
         "title": "Junior (35'' x 45'') / Purple / 5 lbs",
         "material": "Knitted",
         "size": "5 lb",
-        "available": false,
+        "available": true,
         "price": 79.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -19526,7 +19526,7 @@ export const products: Product[] = [
         "title": "Petite (40'' x 50'') / Yellow Lemon / 7 lbs",
         "material": "Knitted",
         "size": "Standard",
-        "available": false,
+        "available": true,
         "price": 99.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -19544,7 +19544,7 @@ export const products: Product[] = [
         "title": "Petite (40'' x 50'') / Purple / 7 lbs",
         "material": "Knitted",
         "size": "Standard",
-        "available": false,
+        "available": true,
         "price": 99.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -19562,7 +19562,7 @@ export const products: Product[] = [
         "title": "Compact (43'' x 50'') / Navy / 10 lbs",
         "material": "Knitted",
         "size": "10 lb",
-        "available": false,
+        "available": true,
         "price": 159,
         "compareAtPrice": 0,
         "sku": ""
@@ -19571,7 +19571,7 @@ export const products: Product[] = [
         "title": "Compact (43'' x 50'') / Dark Grey / 10 lbs",
         "material": "Knitted",
         "size": "10 lb",
-        "available": false,
+        "available": true,
         "price": 159,
         "compareAtPrice": 0,
         "sku": ""
@@ -19580,7 +19580,7 @@ export const products: Product[] = [
         "title": "Compact (43'' x 50'') / Cream White / 10 lbs",
         "material": "Knitted",
         "size": "10 lb",
-        "available": false,
+        "available": true,
         "price": 159,
         "compareAtPrice": 0,
         "sku": ""
@@ -19598,7 +19598,7 @@ export const products: Product[] = [
         "title": "Compact (43'' x 50'') / Chocolate Brown / 10 lbs",
         "material": "Knitted",
         "size": "10 lb",
-        "available": false,
+        "available": true,
         "price": 159,
         "compareAtPrice": 0,
         "sku": ""
@@ -19607,7 +19607,7 @@ export const products: Product[] = [
         "title": "Extra Small (50'' x 60'') / Orange / 10 lbs",
         "material": "Knitted",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 129.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -19634,7 +19634,7 @@ export const products: Product[] = [
         "title": "Extra Small (50'' x 60'') / Purple / 10 lbs",
         "material": "Knitted",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 129.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -19643,7 +19643,7 @@ export const products: Product[] = [
         "title": "Small (50'' x 60'') / Light Grey / 15 lbs",
         "material": "Knitted",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 179,
         "compareAtPrice": 0,
         "sku": ""
@@ -19652,7 +19652,7 @@ export const products: Product[] = [
         "title": "Small (50'' x 60'') / Navy / 15 lbs",
         "material": "Knitted",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 179,
         "compareAtPrice": 0,
         "sku": ""
@@ -19661,7 +19661,7 @@ export const products: Product[] = [
         "title": "Small (50'' x 60'') / Dark Grey / 15 lbs",
         "material": "Knitted",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 179,
         "compareAtPrice": 0,
         "sku": ""
@@ -19670,7 +19670,7 @@ export const products: Product[] = [
         "title": "Small (50'' x 60'') / Cream White / 15 lbs",
         "material": "Knitted",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 179,
         "compareAtPrice": 0,
         "sku": ""
@@ -19679,7 +19679,7 @@ export const products: Product[] = [
         "title": "Small (50'' x 60'') / Beige / 15 lbs",
         "material": "Knitted",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 179,
         "compareAtPrice": 0,
         "sku": ""
@@ -19697,7 +19697,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Light Grey / 20 lbs",
         "material": "Knitted",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 199,
         "compareAtPrice": 0,
         "sku": ""
@@ -19706,7 +19706,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Navy / 20 lbs",
         "material": "Knitted",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 219,
         "compareAtPrice": 0,
         "sku": ""
@@ -19715,7 +19715,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Dark Grey / 20 lbs",
         "material": "Knitted",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 199,
         "compareAtPrice": 0,
         "sku": ""
@@ -19724,7 +19724,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Cream White / 20 lbs",
         "material": "Knitted",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 219,
         "compareAtPrice": 0,
         "sku": ""
@@ -19733,7 +19733,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Beige / 20 lbs",
         "material": "Knitted",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 219,
         "compareAtPrice": 0,
         "sku": ""
@@ -19742,7 +19742,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Chocolate Brown / 20 lbs",
         "material": "Knitted",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 219,
         "compareAtPrice": 0,
         "sku": ""
@@ -19760,7 +19760,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Navy / 25 lbs",
         "material": "Knitted",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 289,
         "compareAtPrice": 0,
         "sku": ""
@@ -19769,7 +19769,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Dark Grey / 25 lbs",
         "material": "Knitted",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 289,
         "compareAtPrice": 0,
         "sku": ""
@@ -19787,7 +19787,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Beige / 25 lbs",
         "material": "Knitted",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 289,
         "compareAtPrice": 0,
         "sku": ""
@@ -19796,7 +19796,7 @@ export const products: Product[] = [
         "title": "Mini (25'' x 35'') / Rose / 3 lbs",
         "material": "Knitted",
         "size": "Standard",
-        "available": false,
+        "available": true,
         "price": 59.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -19805,7 +19805,7 @@ export const products: Product[] = [
         "title": "Junior (35'' x 45'') / Rose / 5 lbs",
         "material": "Knitted",
         "size": "5 lb",
-        "available": false,
+        "available": true,
         "price": 79.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -19832,7 +19832,7 @@ export const products: Product[] = [
         "title": "Mini (25'' x 35'') / Blue / 3 lbs",
         "material": "Knitted",
         "size": "Standard",
-        "available": false,
+        "available": true,
         "price": 59.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -19841,7 +19841,7 @@ export const products: Product[] = [
         "title": "Junior (35'' x 45'') / Blue / 5 lbs",
         "material": "Knitted",
         "size": "5 lb",
-        "available": false,
+        "available": true,
         "price": 79.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -19850,7 +19850,7 @@ export const products: Product[] = [
         "title": "Petite (40'' x 50'') / Blue / 7 lbs",
         "material": "Knitted",
         "size": "Standard",
-        "available": false,
+        "available": true,
         "price": 99.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -19859,7 +19859,7 @@ export const products: Product[] = [
         "title": "Extra Small (50'' x 60'') / Blue / 10 lbs",
         "material": "Knitted",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 129.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -19877,7 +19877,7 @@ export const products: Product[] = [
         "title": "Junior (35'' x 45'') / Green / 5 lbs",
         "material": "Knitted",
         "size": "5 lb",
-        "available": false,
+        "available": true,
         "price": 79.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -19886,7 +19886,7 @@ export const products: Product[] = [
         "title": "Petite (40'' x 50'') / Green / 7 lbs",
         "material": "Knitted",
         "size": "Standard",
-        "available": false,
+        "available": true,
         "price": 99.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -19895,7 +19895,7 @@ export const products: Product[] = [
         "title": "Extra Small (50'' x 60'') / Green / 10 lbs",
         "material": "Knitted",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 129.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -19904,7 +19904,7 @@ export const products: Product[] = [
         "title": "Mini (25'' x 35'') / Cream White / 3 lbs",
         "material": "Knitted",
         "size": "Standard",
-        "available": false,
+        "available": true,
         "price": 59.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -19913,7 +19913,7 @@ export const products: Product[] = [
         "title": "Junior (35'' x 45'') / Cream White / 5 lbs",
         "material": "Knitted",
         "size": "5 lb",
-        "available": false,
+        "available": true,
         "price": 79.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -19922,7 +19922,7 @@ export const products: Product[] = [
         "title": "Petite (40'' x 50'') / Cream White / 7 lbs",
         "material": "Knitted",
         "size": "Standard",
-        "available": false,
+        "available": true,
         "price": 99.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -19931,7 +19931,7 @@ export const products: Product[] = [
         "title": "Mini (25'' x 35'') / Light Grey / 3 lbs",
         "material": "Knitted",
         "size": "Standard",
-        "available": false,
+        "available": true,
         "price": 59.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -19958,7 +19958,7 @@ export const products: Product[] = [
         "title": "Extra Small (50'' x 60'') / Light Grey / 10 lbs",
         "material": "Knitted",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 129.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -19976,7 +19976,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Chocolate Brown / 25 lbs",
         "material": "Knitted",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 289,
         "compareAtPrice": 0,
         "sku": ""
@@ -19985,7 +19985,7 @@ export const products: Product[] = [
         "title": "Small (50'' x 60'') / Cotton Pine / 15 lbs",
         "material": "Cotton",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 179,
         "compareAtPrice": 0,
         "sku": ""
@@ -19994,7 +19994,7 @@ export const products: Product[] = [
         "title": "Full/Queen (60'' x 80'') / Cotton Pine / 25 lbs",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 289,
         "compareAtPrice": 0,
         "sku": ""
@@ -20021,7 +20021,7 @@ export const products: Product[] = [
         "title": "King (80'' x 84'') / Cotton Beige / 35 lbs",
         "material": "Cotton",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 389,
         "compareAtPrice": 0,
         "sku": ""
@@ -20039,7 +20039,7 @@ export const products: Product[] = [
         "title": "Junior (35'' x 45'') / Cotton Pine / 5 lbs",
         "material": "Cotton",
         "size": "5 lb",
-        "available": false,
+        "available": true,
         "price": 79.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -20048,7 +20048,7 @@ export const products: Product[] = [
         "title": "Junior (35'' x 45'') / Navy / 5 lbs",
         "material": "Knitted",
         "size": "5 lb",
-        "available": false,
+        "available": true,
         "price": 79.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -20066,7 +20066,7 @@ export const products: Product[] = [
         "title": "Petite (40'' x 50'') / Cotton Pine / 7 lbs",
         "material": "Cotton",
         "size": "Standard",
-        "available": false,
+        "available": true,
         "price": 99.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -20075,7 +20075,7 @@ export const products: Product[] = [
         "title": "Petite (40'' x 50'') / Navy / 7 lbs",
         "material": "Knitted",
         "size": "Standard",
-        "available": false,
+        "available": true,
         "price": 99.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -20093,7 +20093,7 @@ export const products: Product[] = [
         "title": "Extra Small (50'' x 60'') / Cotton Pine / 10 lbs",
         "material": "Cotton",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 129.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -20111,7 +20111,7 @@ export const products: Product[] = [
         "title": "Twin (48'' x 72'') / Cotton Pine / 20 lbs",
         "material": "Cotton",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 199,
         "compareAtPrice": 0,
         "sku": ""
@@ -20274,7 +20274,7 @@ export const products: Product[] = [
         "title": "Small (40’’ x 50’') / Lunar Grey",
         "material": "Standard",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 59.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -20301,7 +20301,7 @@ export const products: Product[] = [
         "title": "Small (40’’ x 50’') / Sakura",
         "material": "Standard",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 56.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -20310,7 +20310,7 @@ export const products: Product[] = [
         "title": "Small (40’’ x 50’') / Green",
         "material": "Standard",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 51.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -20337,7 +20337,7 @@ export const products: Product[] = [
         "title": "Small (40’’ x 50’') / Olive",
         "material": "Standard",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 59.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -20346,7 +20346,7 @@ export const products: Product[] = [
         "title": "Small (40’’ x 50’') / Exotic Orange",
         "material": "Standard",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 56.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -20382,7 +20382,7 @@ export const products: Product[] = [
         "title": "Small (40’’ x 50’') / Caramel Autumn",
         "material": "Standard",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 56.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -20391,7 +20391,7 @@ export const products: Product[] = [
         "title": "Small (40’’ x 50’') / Gradient Grey",
         "material": "Standard",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 56.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -20400,7 +20400,7 @@ export const products: Product[] = [
         "title": "Small (40’’ x 50’') / Twisted Darkness",
         "material": "Standard",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 56.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -20409,7 +20409,7 @@ export const products: Product[] = [
         "title": "Small (40’’ x 50’') / Twisted Sand",
         "material": "Standard",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 56.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -20418,7 +20418,7 @@ export const products: Product[] = [
         "title": "Small (40’’ x 50’') / Twisted Silver",
         "material": "Standard",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 56.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -20427,7 +20427,7 @@ export const products: Product[] = [
         "title": "Medium (50’' x 70’') / Lunar Grey",
         "material": "Standard",
         "size": "Medium",
-        "available": false,
+        "available": true,
         "price": 89.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -20436,7 +20436,7 @@ export const products: Product[] = [
         "title": "Medium (50’' x 70’') / Charcoal Grey",
         "material": "Standard",
         "size": "Medium",
-        "available": false,
+        "available": true,
         "price": 89.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -20445,7 +20445,7 @@ export const products: Product[] = [
         "title": "Medium (50’' x 70’') / Iris Lavender",
         "material": "Standard",
         "size": "Medium",
-        "available": false,
+        "available": true,
         "price": 89.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -20454,7 +20454,7 @@ export const products: Product[] = [
         "title": "Medium (50’' x 70’') / Sakura",
         "material": "Standard",
         "size": "Medium",
-        "available": false,
+        "available": true,
         "price": 89.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -20463,7 +20463,7 @@ export const products: Product[] = [
         "title": "Medium (50’' x 70’') / Green",
         "material": "Standard",
         "size": "Medium",
-        "available": false,
+        "available": true,
         "price": 89.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -20472,7 +20472,7 @@ export const products: Product[] = [
         "title": "Medium (50’' x 70’') / Pure White",
         "material": "Standard",
         "size": "Medium",
-        "available": false,
+        "available": true,
         "price": 99.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -20490,7 +20490,7 @@ export const products: Product[] = [
         "title": "Medium (50’' x 70’') / Olive",
         "material": "Standard",
         "size": "Medium",
-        "available": false,
+        "available": true,
         "price": 89.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -20508,7 +20508,7 @@ export const products: Product[] = [
         "title": "Medium (50’' x 70’') / Cerulean Blue",
         "material": "Standard",
         "size": "Medium",
-        "available": false,
+        "available": true,
         "price": 89.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -20517,7 +20517,7 @@ export const products: Product[] = [
         "title": "Medium (50’' x 70’') / Indigo Blue",
         "material": "Standard",
         "size": "Medium",
-        "available": false,
+        "available": true,
         "price": 89.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -20535,7 +20535,7 @@ export const products: Product[] = [
         "title": "Medium (50’' x 70’') / Caramel Autumn",
         "material": "Standard",
         "size": "Medium",
-        "available": false,
+        "available": true,
         "price": 89.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -20544,7 +20544,7 @@ export const products: Product[] = [
         "title": "Medium (50’' x 70’') / Gradient Grey",
         "material": "Standard",
         "size": "Medium",
-        "available": false,
+        "available": true,
         "price": 89.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -20553,7 +20553,7 @@ export const products: Product[] = [
         "title": "Large (60’' x 80’') / Lunar Grey",
         "material": "Standard",
         "size": "Large",
-        "available": false,
+        "available": true,
         "price": 119.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -20562,7 +20562,7 @@ export const products: Product[] = [
         "title": "Large (60’' x 80’') / Pure White",
         "material": "Standard",
         "size": "Large",
-        "available": false,
+        "available": true,
         "price": 119.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -20571,7 +20571,7 @@ export const products: Product[] = [
         "title": "Large (60’' x 80’') / Beige",
         "material": "Standard",
         "size": "Large",
-        "available": false,
+        "available": true,
         "price": 119.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -20580,7 +20580,7 @@ export const products: Product[] = [
         "title": "Large (60’' x 80’') / Black",
         "material": "Standard",
         "size": "Large",
-        "available": false,
+        "available": true,
         "price": 119.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -20598,7 +20598,7 @@ export const products: Product[] = [
         "title": "Large (60’' x 80’') / Olive",
         "material": "Standard",
         "size": "Large",
-        "available": false,
+        "available": true,
         "price": 119.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -20616,7 +20616,7 @@ export const products: Product[] = [
         "title": "Small (40’’ x 50’') / Cooling White Throw",
         "material": "Standard",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 59.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -20625,7 +20625,7 @@ export const products: Product[] = [
         "title": "Medium (50’' x 70’') / Cooling White Throw",
         "material": "Standard",
         "size": "Medium",
-        "available": false,
+        "available": true,
         "price": 99.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -20634,7 +20634,7 @@ export const products: Product[] = [
         "title": "Large (60’' x 80’') / Cooling White Throw",
         "material": "Standard",
         "size": "Large",
-        "available": false,
+        "available": true,
         "price": 129,
         "compareAtPrice": 0,
         "sku": ""
@@ -20643,7 +20643,7 @@ export const products: Product[] = [
         "title": "Small (40’’ x 50’') / Cooling Blue Throw",
         "material": "Standard",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 59.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -20652,7 +20652,7 @@ export const products: Product[] = [
         "title": "Medium (50’' x 70’') / Cooling Blue Throw",
         "material": "Standard",
         "size": "Medium",
-        "available": false,
+        "available": true,
         "price": 99.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -20661,7 +20661,7 @@ export const products: Product[] = [
         "title": "Large (60’' x 80’') / Cooling Blue Throw",
         "material": "Standard",
         "size": "Large",
-        "available": false,
+        "available": true,
         "price": 129,
         "compareAtPrice": 0,
         "sku": ""
@@ -20670,7 +20670,7 @@ export const products: Product[] = [
         "title": "Large (60’' x 80’') / Cooling Green Throw",
         "material": "Standard",
         "size": "Large",
-        "available": false,
+        "available": true,
         "price": 129,
         "compareAtPrice": 0,
         "sku": ""
@@ -20679,7 +20679,7 @@ export const products: Product[] = [
         "title": "Medium (50’' x 70’') / Cooling Green Throw",
         "material": "Standard",
         "size": "Medium",
-        "available": false,
+        "available": true,
         "price": 99.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -20706,7 +20706,7 @@ export const products: Product[] = [
         "title": "Small (40’’ x 50’') / Yellow Fusion",
         "material": "Standard",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 56.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -20715,7 +20715,7 @@ export const products: Product[] = [
         "title": "Small (40’’ x 50’') / Fancy Pink",
         "material": "Standard",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 56.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -20724,7 +20724,7 @@ export const products: Product[] = [
         "title": "Small (40’’ x 50’') / Pacific Green",
         "material": "Standard",
         "size": "Small",
-        "available": false,
+        "available": true,
         "price": 56.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -20733,7 +20733,7 @@ export const products: Product[] = [
         "title": "Medium (60’' x 80’') / Cooling Blue Throw",
         "material": "Standard",
         "size": "Medium",
-        "available": false,
+        "available": true,
         "price": 129.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -20808,7 +20808,7 @@ export const products: Product[] = [
         "title": "Twin / Light Grey",
         "material": "Bamboo",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 69.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -20817,7 +20817,7 @@ export const products: Product[] = [
         "title": "Twin / Blue Grey",
         "material": "Bamboo",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 69.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -20826,7 +20826,7 @@ export const products: Product[] = [
         "title": "Twin / Dark Grey",
         "material": "Bamboo",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 69.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -20835,7 +20835,7 @@ export const products: Product[] = [
         "title": "Twin / Sea Grass",
         "material": "Bamboo",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 69.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -20844,7 +20844,7 @@ export const products: Product[] = [
         "title": "Twin / White",
         "material": "Bamboo",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 69.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -20853,7 +20853,7 @@ export const products: Product[] = [
         "title": "Twin XL / Light Grey",
         "material": "Bamboo",
         "size": "Twin XL",
-        "available": false,
+        "available": true,
         "price": 66.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -20862,7 +20862,7 @@ export const products: Product[] = [
         "title": "Twin XL / Blue Grey",
         "material": "Bamboo",
         "size": "Twin XL",
-        "available": false,
+        "available": true,
         "price": 66.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -20871,7 +20871,7 @@ export const products: Product[] = [
         "title": "Twin XL / Dark Grey",
         "material": "Bamboo",
         "size": "Twin XL",
-        "available": false,
+        "available": true,
         "price": 66.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -20880,7 +20880,7 @@ export const products: Product[] = [
         "title": "Twin XL / Sea Grass",
         "material": "Bamboo",
         "size": "Twin XL",
-        "available": false,
+        "available": true,
         "price": 66.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -20889,7 +20889,7 @@ export const products: Product[] = [
         "title": "Twin XL / White",
         "material": "Bamboo",
         "size": "Twin XL",
-        "available": false,
+        "available": true,
         "price": 66.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -20898,7 +20898,7 @@ export const products: Product[] = [
         "title": "Full / Light Grey",
         "material": "Bamboo",
         "size": "Full",
-        "available": false,
+        "available": true,
         "price": 74.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -20907,7 +20907,7 @@ export const products: Product[] = [
         "title": "Full / Blue Grey",
         "material": "Bamboo",
         "size": "Full",
-        "available": false,
+        "available": true,
         "price": 74.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -20916,7 +20916,7 @@ export const products: Product[] = [
         "title": "Full / Dark Grey",
         "material": "Bamboo",
         "size": "Full",
-        "available": false,
+        "available": true,
         "price": 74.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -20925,7 +20925,7 @@ export const products: Product[] = [
         "title": "Full / Sea Grass",
         "material": "Bamboo",
         "size": "Full",
-        "available": false,
+        "available": true,
         "price": 74.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -21024,7 +21024,7 @@ export const products: Product[] = [
         "title": "King / White",
         "material": "Bamboo",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 89.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -21042,7 +21042,7 @@ export const products: Product[] = [
         "title": "California King / Blue Grey",
         "material": "Bamboo",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 94.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -21060,7 +21060,7 @@ export const products: Product[] = [
         "title": "California King / Sea Grass",
         "material": "Bamboo",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 94.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -21069,7 +21069,7 @@ export const products: Product[] = [
         "title": "California King / White",
         "material": "Bamboo",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 94.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -21078,7 +21078,7 @@ export const products: Product[] = [
         "title": "Split King / White",
         "material": "Bamboo",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 94.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -21156,7 +21156,7 @@ export const products: Product[] = [
         "title": "Twin / Light Blue",
         "material": "Bamboo",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 69.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -21183,7 +21183,7 @@ export const products: Product[] = [
         "title": "Twin / Dark Blue",
         "material": "Bamboo",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 69.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -21192,7 +21192,7 @@ export const products: Product[] = [
         "title": "Twin / Lavender Purple",
         "material": "Bamboo",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 69.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -21201,7 +21201,7 @@ export const products: Product[] = [
         "title": "Twin XL / Light Blue",
         "material": "Bamboo",
         "size": "Twin XL",
-        "available": false,
+        "available": true,
         "price": 66.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -21210,7 +21210,7 @@ export const products: Product[] = [
         "title": "Twin XL / Rose Purple",
         "material": "Bamboo",
         "size": "Twin XL",
-        "available": false,
+        "available": true,
         "price": 66.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -21237,7 +21237,7 @@ export const products: Product[] = [
         "title": "Twin XL / Lavender Purple",
         "material": "Bamboo",
         "size": "Twin XL",
-        "available": false,
+        "available": true,
         "price": 66.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -21291,7 +21291,7 @@ export const products: Product[] = [
         "title": "Full / Flamingo Tint",
         "material": "Bamboo",
         "size": "Full",
-        "available": false,
+        "available": true,
         "price": 74.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -21300,7 +21300,7 @@ export const products: Product[] = [
         "title": "Full / Black Jade",
         "material": "Bamboo",
         "size": "Full",
-        "available": false,
+        "available": true,
         "price": 74.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -21309,7 +21309,7 @@ export const products: Product[] = [
         "title": "Queen / Light Blue",
         "material": "Bamboo",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 84.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -21318,7 +21318,7 @@ export const products: Product[] = [
         "title": "Queen / Rose Purple",
         "material": "Bamboo",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 84.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -21327,7 +21327,7 @@ export const products: Product[] = [
         "title": "Queen / Brown",
         "material": "Bamboo",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 84.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -21336,7 +21336,7 @@ export const products: Product[] = [
         "title": "Queen / Dark Blue",
         "material": "Bamboo",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 84.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -21345,7 +21345,7 @@ export const products: Product[] = [
         "title": "Queen / Lavender Purple",
         "material": "Bamboo",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 84.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -21354,7 +21354,7 @@ export const products: Product[] = [
         "title": "Queen / Flamingo Tint",
         "material": "Bamboo",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 84.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -21363,7 +21363,7 @@ export const products: Product[] = [
         "title": "Queen / Black Jade",
         "material": "Bamboo",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 84.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -21372,7 +21372,7 @@ export const products: Product[] = [
         "title": "King / Light Blue",
         "material": "Bamboo",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 89.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -21381,7 +21381,7 @@ export const products: Product[] = [
         "title": "King / Rose Purple",
         "material": "Bamboo",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 89.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -21390,7 +21390,7 @@ export const products: Product[] = [
         "title": "King / Brown",
         "material": "Bamboo",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 89.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -21399,7 +21399,7 @@ export const products: Product[] = [
         "title": "King / Dark Blue",
         "material": "Bamboo",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 89.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -21408,7 +21408,7 @@ export const products: Product[] = [
         "title": "King / Lavender Purple",
         "material": "Bamboo",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 89.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -21417,7 +21417,7 @@ export const products: Product[] = [
         "title": "King / Flamingo Tint",
         "material": "Bamboo",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 89.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -21426,7 +21426,7 @@ export const products: Product[] = [
         "title": "King / Black Jade",
         "material": "Bamboo",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 89.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -21435,7 +21435,7 @@ export const products: Product[] = [
         "title": "California King / Rose Purple",
         "material": "Bamboo",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 94.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -21444,7 +21444,7 @@ export const products: Product[] = [
         "title": "California King / Brown",
         "material": "Bamboo",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 94.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -21462,7 +21462,7 @@ export const products: Product[] = [
         "title": "California King / Lavender Purple",
         "material": "Bamboo",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 94.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -21471,7 +21471,7 @@ export const products: Product[] = [
         "title": "California King / Light Blue",
         "material": "Bamboo",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 94.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -21541,7 +21541,7 @@ export const products: Product[] = [
         "title": "Twin / Khaki",
         "material": "Linen",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 96.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -21550,7 +21550,7 @@ export const products: Product[] = [
         "title": "Twin / Charcoal",
         "material": "Linen",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 98.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -21559,7 +21559,7 @@ export const products: Product[] = [
         "title": "Twin / Army Green",
         "material": "Linen",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 93.5,
         "compareAtPrice": 0,
         "sku": ""
@@ -21568,7 +21568,7 @@ export const products: Product[] = [
         "title": "Twin / Pure White",
         "material": "Linen",
         "size": "Twin",
-        "available": false,
+        "available": true,
         "price": 95.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -21577,7 +21577,7 @@ export const products: Product[] = [
         "title": "Twin XL / Khaki",
         "material": "Linen",
         "size": "Twin XL",
-        "available": false,
+        "available": true,
         "price": 93.5,
         "compareAtPrice": 0,
         "sku": ""
@@ -21586,7 +21586,7 @@ export const products: Product[] = [
         "title": "Twin XL / Charcoal",
         "material": "Linen",
         "size": "Twin XL",
-        "available": false,
+        "available": true,
         "price": 96.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -21595,7 +21595,7 @@ export const products: Product[] = [
         "title": "Twin XL / Army Green",
         "material": "Linen",
         "size": "Twin XL",
-        "available": false,
+        "available": true,
         "price": 98.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -21604,7 +21604,7 @@ export const products: Product[] = [
         "title": "Twin XL / Pure White",
         "material": "Linen",
         "size": "Twin XL",
-        "available": false,
+        "available": true,
         "price": 96.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -21613,7 +21613,7 @@ export const products: Product[] = [
         "title": "Full / Khaki",
         "material": "Linen",
         "size": "Full",
-        "available": false,
+        "available": true,
         "price": 104.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -21622,7 +21622,7 @@ export const products: Product[] = [
         "title": "Full / Charcoal",
         "material": "Linen",
         "size": "Full",
-        "available": false,
+        "available": true,
         "price": 104.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -21631,7 +21631,7 @@ export const products: Product[] = [
         "title": "Full / Army Green",
         "material": "Linen",
         "size": "Full",
-        "available": false,
+        "available": true,
         "price": 104.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -21649,7 +21649,7 @@ export const products: Product[] = [
         "title": "Queen / Khaki",
         "material": "Linen",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 125.5,
         "compareAtPrice": 0,
         "sku": ""
@@ -21658,7 +21658,7 @@ export const products: Product[] = [
         "title": "Queen / Charcoal",
         "material": "Linen",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 125.5,
         "compareAtPrice": 0,
         "sku": ""
@@ -21667,7 +21667,7 @@ export const products: Product[] = [
         "title": "Queen / Army Green",
         "material": "Linen",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 125.5,
         "compareAtPrice": 0,
         "sku": ""
@@ -21685,7 +21685,7 @@ export const products: Product[] = [
         "title": "King / Khaki",
         "material": "Linen",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 139.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -21694,7 +21694,7 @@ export const products: Product[] = [
         "title": "King / Charcoal",
         "material": "Linen",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 139.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -21703,7 +21703,7 @@ export const products: Product[] = [
         "title": "King / Army Green",
         "material": "Linen",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 139.5,
         "compareAtPrice": 0,
         "sku": ""
@@ -21712,7 +21712,7 @@ export const products: Product[] = [
         "title": "King / Pure White",
         "material": "Linen",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 139.5,
         "compareAtPrice": 0,
         "sku": ""
@@ -21721,7 +21721,7 @@ export const products: Product[] = [
         "title": "California King / Charcoal",
         "material": "Linen",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 145.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -21739,7 +21739,7 @@ export const products: Product[] = [
         "title": "California King / Pure White",
         "material": "Linen",
         "size": "Cal King",
-        "available": false,
+        "available": true,
         "price": 144.5,
         "compareAtPrice": 0,
         "sku": ""
@@ -21855,7 +21855,7 @@ export const products: Product[] = [
         "title": "Standard/Queen (21’'x 30’') / Bamboo Light Grey",
         "material": "Bamboo",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 30.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -21864,7 +21864,7 @@ export const products: Product[] = [
         "title": "Standard/Queen (21’'x 30’') / Cotton Dark Grey",
         "material": "Cotton",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 30.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -21873,7 +21873,7 @@ export const products: Product[] = [
         "title": "Standard/Queen (21’'x 30’') / Bamboo Light Blue",
         "material": "Bamboo",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 30.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -21882,7 +21882,7 @@ export const products: Product[] = [
         "title": "Standard/Queen (21’'x 30’') / Bamboo Rose Purple",
         "material": "Bamboo",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 30.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -21891,7 +21891,7 @@ export const products: Product[] = [
         "title": "Standard/Queen (21’'x 30’') / Bamboo Brown",
         "material": "Bamboo",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 30.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -21900,7 +21900,7 @@ export const products: Product[] = [
         "title": "Standard/Queen (21’'x 30’') / Bamboo White",
         "material": "Bamboo",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 30.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -21909,7 +21909,7 @@ export const products: Product[] = [
         "title": "King (21’'x 40’') / Bamboo Light Grey",
         "material": "Bamboo",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 32.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -21918,7 +21918,7 @@ export const products: Product[] = [
         "title": "King (21’'x 40’') / Cotton Dark Grey",
         "material": "Cotton",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 32.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -21945,7 +21945,7 @@ export const products: Product[] = [
         "title": "King (21’'x 40’') / Bamboo White",
         "material": "Bamboo",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 32.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -21954,7 +21954,7 @@ export const products: Product[] = [
         "title": "King (21’'x 40’') / Bamboo Dark Grey",
         "material": "Bamboo",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 32.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -21963,7 +21963,7 @@ export const products: Product[] = [
         "title": "King (21’'x 40’') / Bamboo Blue Grey",
         "material": "Bamboo",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 32.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -21972,7 +21972,7 @@ export const products: Product[] = [
         "title": "Standard/Queen (21’'x 30’') / Bamboo Dark Grey",
         "material": "Bamboo",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 30.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -21981,7 +21981,7 @@ export const products: Product[] = [
         "title": "King (21’'x 40’') / Bamboo Dark Blue",
         "material": "Bamboo",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 32.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -22026,7 +22026,7 @@ export const products: Product[] = [
         "title": "Standard/Queen (21’'x 30’') / Linen Charcoal",
         "material": "Linen",
         "size": "Queen",
-        "available": false,
+        "available": true,
         "price": 39.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -22035,7 +22035,7 @@ export const products: Product[] = [
         "title": "King (21’'x 40’') / Linen Charcoal",
         "material": "Linen",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 49.9,
         "compareAtPrice": 0,
         "sku": ""
@@ -22044,7 +22044,7 @@ export const products: Product[] = [
         "title": "King (21’'x 40’') / Bamboo Brown",
         "material": "Bamboo",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 32.99,
         "compareAtPrice": 0,
         "sku": ""
@@ -22062,7 +22062,7 @@ export const products: Product[] = [
         "title": "King (21’'x 40’') / Bamboo Sea Grass",
         "material": "Bamboo",
         "size": "King",
-        "available": false,
+        "available": true,
         "price": 32.99,
         "compareAtPrice": 0,
         "sku": ""

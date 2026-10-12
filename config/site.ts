@@ -1,13 +1,13 @@
 export const siteConfig = {
-  name: "Nocturne",
+  name: "JANI ZORVEX",
   tagline: "Sleep & Bedding Accessories",
   description: "Pillows, weighted blankets, sleep masks, bedding sets, mattress toppers, and sleep accessories. Materials and specs listed on every product page.",
-  url: "https://nocturne.shop",
-  email: "support@nocturne.shop",
-  phone: "+1-800-555-0311",
-  address: { street: "500 Madison Ave, Suite 19", city: "New York", state: "NY", zip: "10022", country: "United States" },
+  url: "https://janizorvex.com",
+  email: "support@janizorvex.com",
+  
+  address: { street: "2187 E 2700 S", city: "Salt Lake City", state: "UT", zip: "84109", country: "United States" },
   shipping: { freeThreshold: 75, standardRate: 7.95, expeditedRate: 19.95, overnightRate: 34.95 },
-  legal: { companyName: "Nocturne", state: "New York", governingLaw: "State of New York, United States of America" },
+  legal: { companyName: "JANI ZORVEX INC", state: "Utah", governingLaw: "State of Utah, United States of America" },
   returnsWindowDays: 7,
 };
 

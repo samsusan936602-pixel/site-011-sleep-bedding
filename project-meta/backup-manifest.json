@@ -1,0 +1,1019 @@
+{
+  "date": "2026-10-12",
+  "excludedRegenerable": [
+    "node_modules/",
+    ".next/",
+    ".git/",
+    "*.tsbuildinfo"
+  ],
+  "files": [
+    {
+      "original": "build-state.json",
+      "repositoryPath": "project-meta/build-state.json",
+      "bytes": 2523,
+      "sha256": "6e5cc5cdd84fe5906e932b028e729e18fc67ba387c39e7f41cf9dcaaa336da6e"
+    },
+    {
+      "original": "CODEX-PROMPT.md",
+      "repositoryPath": "project-meta/CODEX-PROMPT.md",
+      "bytes": 4686,
+      "sha256": "cd60d63c53bec4a832685ba5fef4003806c44d44a2b1409de3250adfa5606bd7"
+    },
+    {
+      "original": "deployment/.gitignore",
+      "repositoryPath": "deployment/.gitignore",
+      "bytes": 15,
+      "sha256": "657db567cfdb8db1ae92941721748c0b7fffa981ba6db6523a91a344f014c959"
+    },
+    {
+      "original": "deployment/bootstrap.sh",
+      "repositoryPath": "deployment/bootstrap.sh",
+      "bytes": 1152,
+      "sha256": "c6f270f2e37fea5f4e6fe0a07dcea4ebb5a1c3b8159e5a0a7365c33ca1135e18"
+    },
+    {
+      "original": "deployment/brevo-dns-request.json",
+      "repositoryPath": "deployment/brevo-dns-request.json",
+      "bytes": 812,
+      "sha256": "1df1c0a92ffd8ef4d624440854fbd74d04649b816d1dcd6c40ad5e46a6508441"
+    },
+    {
+      "original": "deployment/brevo-verified.json",
+      "repositoryPath": "deployment/brevo-verified.json",
+      "bytes": 806,
+      "sha256": "085716543c51fd9b923e561604cf35b6beb76c0cd7d48e24c6685c20bb958406"
+    },
+    {
+      "original": "deployment/checkout-mobile.png",
+      "repositoryPath": "deployment/checkout-mobile.png",
+      "bytes": 274063,
+      "sha256": "f8bf5759046d999c31451c35cda928d56656d4cc19c563ecbb04f0e94f01d1be"
+    },
+    {
+      "original": "deployment/cloudflare-final-state.json",
+      "repositoryPath": "deployment/cloudflare-final-state.json",
+      "bytes": 2366,
+      "sha256": "17149ca599caf19749f9ed0513da7c4f92c36f9edbee447152ffbe730a9f5e71"
+    },
+    {
+      "original": "deployment/dns-before-website.json",
+      "repositoryPath": "deployment/dns-before-website.json",
+      "bytes": 3103,
+      "sha256": "0f007adbee33a12e9fa0210f18c8548fc254fea02a13e72c4ea3c018e0536713"
+    },
+    {
+      "original": "deployment/dns-records.json",
+      "repositoryPath": "deployment/dns-records.json",
+      "bytes": 2363,
+      "sha256": "16861d5be1a4fccc388ff8904a0cbdf66f7f4de1b36e69508c8d20a0917e012c"
+    },
+    {
+      "original": "deployment/HANDOVER.zh-CN.md",
+      "repositoryPath": "deployment/HANDOVER.zh-CN.md",
+      "bytes": 8905,
+      "sha256": "0544b2e9dcb424fda69ab9c93d83fd9969792410f5dfc0e8fdaafb58b85575ee"
+    },
+    {
+      "original": "deployment/home-desktop.png",
+      "repositoryPath": "deployment/home-desktop.png",
+      "bytes": 1237135,
+      "sha256": "abe764fbfe4d43ce1c1f2269744b916face3edb0d4322eb6cf19776ee6150d81"
+    },
+    {
+      "original": "deployment/home-mobile.png",
+      "repositoryPath": "deployment/home-mobile.png",
+      "bytes": 342106,
+      "sha256": "c09bd674649776d00b62560cd17a26116571c41f5ddadde193d4836a3330926b"
+    },
+    {
+      "original": "deployment/janizorvex-source.tar.gz",
+      "repositoryPath": "deployment/janizorvex-source.tar.gz",
+      "bytes": 8480264,
+      "sha256": "d707fa8392a9a23f992b84e7c51f925c8207e36fe4aab96ae8006837a722dd2c"
+    },
+    {
+      "original": "deployment/janizorvex.conf",
+      "repositoryPath": "deployment/janizorvex.conf",
+      "bytes": 1975,
+      "sha256": "bf345de3469eebb00333b94faf59f45dcf0899911c94747faaa59d9daf077cee"
+    },
+    {
+      "original": "deployment/janizorvex.service",
+      "repositoryPath": "deployment/janizorvex.service",
+      "bytes": 588,
+      "sha256": "afd644473b813795079369ee29624761ccd523ced7c686539db2e0df03549cbb"
+    },
+    {
+      "original": "deployment/release.sh",
+      "repositoryPath": "deployment/release.sh",
+      "bytes": 2098,
+      "sha256": "edf2a1752fb8f8b7ab915153896549e186a805a688f6ecb1db280b84fb8b3dee"
+    },
+    {
+      "original": "deployment/verification.json",
+      "repositoryPath": "deployment/verification.json",
+      "bytes": 1104,
+      "sha256": "dce706e4ac073bcb8abecf8f18e9c34d9f70fa17c8001740f88b7f3682a05d13"
+    },
+    {
+      "original": "HANDOFF.md",
+      "repositoryPath": "project-meta/HANDOFF.md",
+      "bytes": 13586,
+      "sha256": "c8c9b86a506efc2841b1e1be85e9c659f8be7974d54c4ace920f16c4f6e09191"
+    },
+    {
+      "original": "nextjs/.gitignore",
+      "repositoryPath": ".gitignore",
+      "bytes": 112,
+      "sha256": "c1ecadcc631e5a426430e8b0491adaa95a4c950829c2bd34b97018820cb9bf4e"
+    },
+    {
+      "original": "nextjs/.playwright-cli/console-2026-08-05T07-55-25-149Z.log",
+      "repositoryPath": "project-meta/diagnostics/.playwright-cli/console-2026-08-05T07-55-25-149Z.log",
+      "bytes": 65716,
+      "sha256": "04917082a2852f643476c422318d0beb12497ecef9b569c3fe703b6a1bebdc86"
+    },
+    {
+      "original": "nextjs/.playwright-cli/console-2026-08-05T08-06-27-236Z.log",
+      "repositoryPath": "project-meta/diagnostics/.playwright-cli/console-2026-08-05T08-06-27-236Z.log",
+      "bytes": 43761,
+      "sha256": "90399562e76102fd90619fca930ffa2fca5d34be04ce7126806feb47f26bfb0a"
+    },
+    {
+      "original": "nextjs/.playwright-cli/console-2026-08-05T08-07-00-650Z.log",
+      "repositoryPath": "project-meta/diagnostics/.playwright-cli/console-2026-08-05T08-07-00-650Z.log",
+      "bytes": 156070,
+      "sha256": "5d895de33521463497452c07d1b08037c20c1988244e7b5ebbf62f238fe1da29"
+    },
+    {
+      "original": "nextjs/.playwright-cli/console-2026-08-05T08-12-23-316Z.log",
+      "repositoryPath": "project-meta/diagnostics/.playwright-cli/console-2026-08-05T08-12-23-316Z.log",
+      "bytes": 237719,
+      "sha256": "bd4ebf3f9bb7e0e69da91545a4d22e502159d2c4e6a32288a9f385ae2b79283f"
+    },
+    {
+      "original": "nextjs/.playwright-cli/console-2026-08-05T08-14-40-955Z.log",
+      "repositoryPath": "project-meta/diagnostics/.playwright-cli/console-2026-08-05T08-14-40-955Z.log",
+      "bytes": 10925,
+      "sha256": "15f8f991fc534ca8d2fe443f8c4a4e702bb170708a05649b37227f9bc6e278e7"
+    },
+    {
+      "original": "nextjs/.playwright-cli/element-2026-08-05T07-57-12-075Z.png",
+      "repositoryPath": "project-meta/diagnostics/.playwright-cli/element-2026-08-05T07-57-12-075Z.png",
+      "bytes": 301064,
+      "sha256": "923a8e3ed673e41a6d7b1718359ee6ca16339d8d94c7e1e51d4d5b6a2db6ad5f"
+    },
+    {
+      "original": "nextjs/.playwright-cli/element-2026-08-05T08-00-36-275Z.png",
+      "repositoryPath": "project-meta/diagnostics/.playwright-cli/element-2026-08-05T08-00-36-275Z.png",
+      "bytes": 898882,
+      "sha256": "eb1e03587e25b45cf93bcb6be8bb7e45268a33eed005d363b1e149fc7e9e8172"
+    },
+    {
+      "original": "nextjs/.playwright-cli/page-2026-08-05T07-55-25-986Z.yml",
+      "repositoryPath": "project-meta/diagnostics/.playwright-cli/page-2026-08-05T07-55-25-986Z.yml",
+      "bytes": 24703,
+      "sha256": "8a06615fca74ef7918c9ef4056d2860fca1c3ef0689a1d7cc8425e71cc97c171"
+    },
+    {
+      "original": "nextjs/.playwright-cli/page-2026-08-05T07-56-45-073Z.yml",
+      "repositoryPath": "project-meta/diagnostics/.playwright-cli/page-2026-08-05T07-56-45-073Z.yml",
+      "bytes": 25299,
+      "sha256": "b9c0a30ca47aecddc511c364173cb8b67dd2ce6c655e501e7a3a1cab027f53d9"
+    },
+    {
+      "original": "nextjs/.playwright-cli/page-2026-08-05T07-56-50-175Z.png",
+      "repositoryPath": "project-meta/diagnostics/.playwright-cli/page-2026-08-05T07-56-50-175Z.png",
+      "bytes": 1229774,
+      "sha256": "5523e8ee83e8ed33893b17918e69f0bbfa890af606c63daae0426e2a19bdd7fe"
+    },
+    {
+      "original": "nextjs/.playwright-cli/page-2026-08-05T07-57-15-887Z.yml",
+      "repositoryPath": "project-meta/diagnostics/.playwright-cli/page-2026-08-05T07-57-15-887Z.yml",
+      "bytes": 25485,
+      "sha256": "93913f3f41a1c9bb7fd4ead4e4858cdd9649f437430201d556f8918c98f26f0a"
+    },
+    {
+      "original": "nextjs/.playwright-cli/page-2026-08-05T07-57-47-385Z.png",
+      "repositoryPath": "project-meta/diagnostics/.playwright-cli/page-2026-08-05T07-57-47-385Z.png",
+      "bytes": 721329,
+      "sha256": "ea58bea08a64033090c9ccc26efac0cbb17269ae52fbc3fc086afee6049e1cb0"
+    },
+    {
+      "original": "nextjs/.playwright-cli/page-2026-08-05T07-58-17-580Z.png",
+      "repositoryPath": "project-meta/diagnostics/.playwright-cli/page-2026-08-05T07-58-17-580Z.png",
+      "bytes": 679050,
+      "sha256": "56c44399cb6df82a7a7a097f8beab65666e21236292863acee47aa1df5b8b7e7"
+    },
+    {
+      "original": "nextjs/.playwright-cli/page-2026-08-05T07-58-42-698Z.png",
+      "repositoryPath": "project-meta/diagnostics/.playwright-cli/page-2026-08-05T07-58-42-698Z.png",
+      "bytes": 679050,
+      "sha256": "56c44399cb6df82a7a7a097f8beab65666e21236292863acee47aa1df5b8b7e7"
+    },
+    {
+      "original": "nextjs/.playwright-cli/page-2026-08-05T07-58-58-988Z.png",
+      "repositoryPath": "project-meta/diagnostics/.playwright-cli/page-2026-08-05T07-58-58-988Z.png",
+      "bytes": 915817,
+      "sha256": "1dd9735d8ec1fd5d88eb91b2dc15358f1c31b39cb629bddd7e6cdbae28dbf721"
+    },
+    {
+      "original": "nextjs/.playwright-cli/page-2026-08-05T07-59-28-364Z.png",
+      "repositoryPath": "project-meta/diagnostics/.playwright-cli/page-2026-08-05T07-59-28-364Z.png",
+      "bytes": 342813,
+      "sha256": "dd5815eea24d51afb8d888ccb84cfaf238eaa6adff3ea6d8faf0ca6a105d2df8"
+    },
+    {
+      "original": "nextjs/.playwright-cli/page-2026-08-05T07-59-54-928Z.yml",
+      "repositoryPath": "project-meta/diagnostics/.playwright-cli/page-2026-08-05T07-59-54-928Z.yml",
+      "bytes": 24964,
+      "sha256": "35ae30437c955e43b6c6cc5963f99ca36d35339463422dda599af3230ec15f5f"
+    },
+    {
+      "original": "nextjs/.playwright-cli/page-2026-08-05T07-59-57-138Z.png",
+      "repositoryPath": "project-meta/diagnostics/.playwright-cli/page-2026-08-05T07-59-57-138Z.png",
+      "bytes": 372037,
+      "sha256": "ba0f6010b5e5ab00e9cb860f6e11d525204d6aeae0483c03f4c3600152476dcc"
+    },
+    {
+      "original": "nextjs/.playwright-cli/page-2026-08-05T08-06-28-531Z.yml",
+      "repositoryPath": "project-meta/diagnostics/.playwright-cli/page-2026-08-05T08-06-28-531Z.yml",
+      "bytes": 24793,
+      "sha256": "baa4a827e267b05cb0d9b35f88f098bd29ab8ea8b3e77415b4db8c6f44d172b9"
+    },
+    {
+      "original": "nextjs/.playwright-cli/page-2026-08-05T08-06-50-637Z.yml",
+      "repositoryPath": "project-meta/diagnostics/.playwright-cli/page-2026-08-05T08-06-50-637Z.yml",
+      "bytes": 97168,
+      "sha256": "ee048041b9340cd22c815c8d9416c2ba4f4958c72fb110afb143ebd379e6b70b"
+    },
+    {
+      "original": "nextjs/.playwright-cli/page-2026-08-05T08-07-02-498Z.yml",
+      "repositoryPath": "project-meta/diagnostics/.playwright-cli/page-2026-08-05T08-07-02-498Z.yml",
+      "bytes": 24865,
+      "sha256": "34d4d487f6c1f33ac10a9bc16c4633bff32d3340f98408d0918f95c190ea4a03"
+    },
+    {
+      "original": "nextjs/.playwright-cli/page-2026-08-05T08-07-27-406Z.yml",
+      "repositoryPath": "project-meta/diagnostics/.playwright-cli/page-2026-08-05T08-07-27-406Z.yml",
+      "bytes": 26592,
+      "sha256": "02b65b6dd1180154d971dbe5f59dda3969ebd341ffaef0fe0e66b32700fa75f3"
+    },
+    {
+      "original": "nextjs/.playwright-cli/page-2026-08-05T08-07-47-593Z.yml",
+      "repositoryPath": "project-meta/diagnostics/.playwright-cli/page-2026-08-05T08-07-47-593Z.yml",
+      "bytes": 26592,
+      "sha256": "bf591f0ee6d623a7a98e3922e885242a42862be17de74996a21741c4f6a95ec5"
+    },
+    {
+      "original": "nextjs/.playwright-cli/page-2026-08-05T08-08-34-483Z.png",
+      "repositoryPath": "project-meta/diagnostics/.playwright-cli/page-2026-08-05T08-08-34-483Z.png",
+      "bytes": 120852,
+      "sha256": "1ed70190369fc6bf23c4a1b10cb7e15f351a8ba112aaf731a9475472da87cd81"
+    },
+    {
+      "original": "nextjs/.playwright-cli/page-2026-08-05T08-12-27-380Z.yml",
+      "repositoryPath": "project-meta/diagnostics/.playwright-cli/page-2026-08-05T08-12-27-380Z.yml",
+      "bytes": 25126,
+      "sha256": "e17830779312a94eba93ba87e381fcac38bd9e797957bdb29a747b61bfb9339a"
+    },
+    {
+      "original": "nextjs/.playwright-cli/page-2026-08-05T08-12-44-226Z.yml",
+      "repositoryPath": "project-meta/diagnostics/.playwright-cli/page-2026-08-05T08-12-44-226Z.yml",
+      "bytes": 25126,
+      "sha256": "4b307f23043bbbce4398f143ba6440cb0749792c466e8e4f5f0402454928b3c8"
+    },
+    {
+      "original": "nextjs/.playwright-cli/page-2026-08-05T08-13-15-440Z.yml",
+      "repositoryPath": "project-meta/diagnostics/.playwright-cli/page-2026-08-05T08-13-15-440Z.yml",
+      "bytes": 25126,
+      "sha256": "4b307f23043bbbce4398f143ba6440cb0749792c466e8e4f5f0402454928b3c8"
+    },
+    {
+      "original": "nextjs/.playwright-cli/page-2026-08-05T08-14-45-615Z.yml",
+      "repositoryPath": "project-meta/diagnostics/.playwright-cli/page-2026-08-05T08-14-45-615Z.yml",
+      "bytes": 24793,
+      "sha256": "baa4a827e267b05cb0d9b35f88f098bd29ab8ea8b3e77415b4db8c6f44d172b9"
+    },
+    {
+      "original": "nextjs/.playwright-cli/page-2026-08-05T08-17-30-107Z.yml",
+      "repositoryPath": "project-meta/diagnostics/.playwright-cli/page-2026-08-05T08-17-30-107Z.yml",
+      "bytes": 24793,
+      "sha256": "baa4a827e267b05cb0d9b35f88f098bd29ab8ea8b3e77415b4db8c6f44d172b9"
+    },
+    {
+      "original": "nextjs/.playwright-cli/page-2026-08-05T08-17-43-411Z.yml",
+      "repositoryPath": "project-meta/diagnostics/.playwright-cli/page-2026-08-05T08-17-43-411Z.yml",
+      "bytes": 97097,
+      "sha256": "c212393b3c2150b755c7f1aada3534ddc52745fac6b7065910923220059ad690"
+    },
+    {
+      "original": "nextjs/add-low-price.cjs",
+      "repositoryPath": "add-low-price.cjs",
+      "bytes": 6685,
+      "sha256": "11424d7afb05983134147974872fff4560a8624d854ebe904ee1279f74c967d7"
+    },
+    {
+      "original": "nextjs/app/about/page.tsx",
+      "repositoryPath": "app/about/page.tsx",
+      "bytes": 3942,
+      "sha256": "e41a03c23ad64d4b24d1c681dd7f56b70f298b20d72a4b86886a04fc05b82249"
+    },
+    {
+      "original": "nextjs/app/accessibility/page.tsx",
+      "repositoryPath": "app/accessibility/page.tsx",
+      "bytes": 4884,
+      "sha256": "11884dc7c0f95af859d446042b1d45290a37f3371dc641854f140b679de2ca9f"
+    },
+    {
+      "original": "nextjs/app/account/layout.tsx",
+      "repositoryPath": "app/account/layout.tsx",
+      "bytes": 224,
+      "sha256": "f5b9353c1a3a4cfdeb528b9814187c19ed395adca2b4a1b9f51843563ce2c99c"
+    },
+    {
+      "original": "nextjs/app/account/page.tsx",
+      "repositoryPath": "app/account/page.tsx",
+      "bytes": 4431,
+      "sha256": "acd98a533779d73519de95408644a1c113f6fb1f2271fd0b7208c89b7d92ddf7"
+    },
+    {
+      "original": "nextjs/app/api/categories/route.ts",
+      "repositoryPath": "app/api/categories/route.ts",
+      "bytes": 313,
+      "sha256": "9dee07fd5b7b2c51937fea822f5e67f2b0680d18cea2d0b2d7d13a5ed3e30e62"
+    },
+    {
+      "original": "nextjs/app/api/products/route.ts",
+      "repositoryPath": "app/api/products/route.ts",
+      "bytes": 894,
+      "sha256": "3d76579cd92b932db7a72e4a518b67cc91966d87cc044cebcddc381bbaa831cb"
+    },
+    {
+      "original": "nextjs/app/api/search/route.ts",
+      "repositoryPath": "app/api/search/route.ts",
+      "bytes": 611,
+      "sha256": "f65ea384ec9ced925523d82a3179670e9ad642849d6f644eb5ad5bebb74e7d3d"
+    },
+    {
+      "original": "nextjs/app/cart/layout.tsx",
+      "repositoryPath": "app/cart/layout.tsx",
+      "bytes": 224,
+      "sha256": "f5b9353c1a3a4cfdeb528b9814187c19ed395adca2b4a1b9f51843563ce2c99c"
+    },
+    {
+      "original": "nextjs/app/cart/page.tsx",
+      "repositoryPath": "app/cart/page.tsx",
+      "bytes": 4567,
+      "sha256": "b48f8c30a052ec57125fed5c3511e716d8ce13b2f600c1269a00b26c1aa48478"
+    },
+    {
+      "original": "nextjs/app/checkout/layout.tsx",
+      "repositoryPath": "app/checkout/layout.tsx",
+      "bytes": 224,
+      "sha256": "f5b9353c1a3a4cfdeb528b9814187c19ed395adca2b4a1b9f51843563ce2c99c"
+    },
+    {
+      "original": "nextjs/app/checkout/page.tsx",
+      "repositoryPath": "app/checkout/page.tsx",
+      "bytes": 11262,
+      "sha256": "586a086f10a5d890400bc4426c7e5991cdc0e6652ec59be0372575f89ff05a57"
+    },
+    {
+      "original": "nextjs/app/contact/page.tsx",
+      "repositoryPath": "app/contact/page.tsx",
+      "bytes": 4523,
+      "sha256": "daca72df8b8889590fe7f68d8046e00e3a21bc4f23e2af1e32eaca9487d3850d"
+    },
+    {
+      "original": "nextjs/app/cookie-policy/page.tsx",
+      "repositoryPath": "app/cookie-policy/page.tsx",
+      "bytes": 1681,
+      "sha256": "6d7bea8a03eac347e76ceb6d98bbeb878dc384b24c4540b383c955b8ab0c2521"
+    },
+    {
+      "original": "nextjs/app/faq/page.tsx",
+      "repositoryPath": "app/faq/page.tsx",
+      "bytes": 5597,
+      "sha256": "867d752a64769058d16ddaed0252f087b1b7a9c1bad35ae3f02caef204a5f4ee"
+    },
+    {
+      "original": "nextjs/app/globals.css",
+      "repositoryPath": "app/globals.css",
+      "bytes": 10395,
+      "sha256": "e4bbafa67fa4dcc4758a51cffc83608062199cf271964138d48f432ffdb4dec3"
+    },
+    {
+      "original": "nextjs/app/icon.svg",
+      "repositoryPath": "app/icon.svg",
+      "bytes": 184,
+      "sha256": "cc0a49b13a2e15243c11876932c10052baba663a64ef381ac03f7c93058775db"
+    },
+    {
+      "original": "nextjs/app/layout.tsx",
+      "repositoryPath": "app/layout.tsx",
+      "bytes": 1859,
+      "sha256": "0d5e62375e75145d82254cb5db0a1543dacd40c720ddaccbf3d3e32f4c5dc5ee"
+    },
+    {
+      "original": "nextjs/app/login/layout.tsx",
+      "repositoryPath": "app/login/layout.tsx",
+      "bytes": 224,
+      "sha256": "f5b9353c1a3a4cfdeb528b9814187c19ed395adca2b4a1b9f51843563ce2c99c"
+    },
+    {
+      "original": "nextjs/app/login/page.tsx",
+      "repositoryPath": "app/login/page.tsx",
+      "bytes": 3221,
+      "sha256": "196a86985f47839651179efa6d681fcb1ec2beaf8deeec289286965779fb5cba"
+    },
+    {
+      "original": "nextjs/app/page.tsx",
+      "repositoryPath": "app/page.tsx",
+      "bytes": 19512,
+      "sha256": "4bfb72def6661853f2f069336561297e54f52cd682c8381895516f7a347477e7"
+    },
+    {
+      "original": "nextjs/app/privacy/page.tsx",
+      "repositoryPath": "app/privacy/page.tsx",
+      "bytes": 2305,
+      "sha256": "040d002e2ea79f4d579a415e2617fc436cefaed11936823fd71a06348118b228"
+    },
+    {
+      "original": "nextjs/app/product/[id]/page.tsx",
+      "repositoryPath": "app/product/[id]/page.tsx",
+      "bytes": 1811,
+      "sha256": "6dbe3ef52f597e4951af22fd4e155deb82af9f7167f92a425ff9a6707d32973a"
+    },
+    {
+      "original": "nextjs/app/product/[id]/ProductDetailClient.tsx",
+      "repositoryPath": "app/product/[id]/ProductDetailClient.tsx",
+      "bytes": 9612,
+      "sha256": "8766ef66b1b7ee1247142d98c75a431b3f88c5a4b8ac8e6431a14fcb2899ff31"
+    },
+    {
+      "original": "nextjs/app/prop65/page.tsx",
+      "repositoryPath": "app/prop65/page.tsx",
+      "bytes": 4466,
+      "sha256": "e23628b8ae7ac6cf84b28bb5551cf34f9ac9fc36baa3b38d2bc893df4c933326"
+    },
+    {
+      "original": "nextjs/app/refund/page.tsx",
+      "repositoryPath": "app/refund/page.tsx",
+      "bytes": 5575,
+      "sha256": "3398c90053e1c7104ef2b057c0be88760fa6108a1ac475f7c146eeb136835575"
+    },
+    {
+      "original": "nextjs/app/register/layout.tsx",
+      "repositoryPath": "app/register/layout.tsx",
+      "bytes": 224,
+      "sha256": "f5b9353c1a3a4cfdeb528b9814187c19ed395adca2b4a1b9f51843563ce2c99c"
+    },
+    {
+      "original": "nextjs/app/register/page.tsx",
+      "repositoryPath": "app/register/page.tsx",
+      "bytes": 4341,
+      "sha256": "5d89ec8173a0664102b6654ee5c39e91eda72d2a00bde1e0bcfc4f1f0590d1e0"
+    },
+    {
+      "original": "nextjs/app/returns/page.tsx",
+      "repositoryPath": "app/returns/page.tsx",
+      "bytes": 5543,
+      "sha256": "35c1fc7f0cf454a98c8c3807c6f6c80fff3e3b19b67ea61d8c41c48ee78e621b"
+    },
+    {
+      "original": "nextjs/app/robots.ts",
+      "repositoryPath": "app/robots.ts",
+      "bytes": 329,
+      "sha256": "c09877a74472942ba7dde4c40bb4350de503fdff589e61a59fef116c97a83719"
+    },
+    {
+      "original": "nextjs/app/search/page.tsx",
+      "repositoryPath": "app/search/page.tsx",
+      "bytes": 3859,
+      "sha256": "a83f7c8941d05cfbc1b337cbbbb32948d750af000d813e2cf6ab4536a5a25a12"
+    },
+    {
+      "original": "nextjs/app/shipping/page.tsx",
+      "repositoryPath": "app/shipping/page.tsx",
+      "bytes": 5710,
+      "sha256": "7d8f742144d785dceb4df9a2d81d78d6c5283c5ecaecb2d5c6de24ad4f40969e"
+    },
+    {
+      "original": "nextjs/app/shop/page.tsx",
+      "repositoryPath": "app/shop/page.tsx",
+      "bytes": 4022,
+      "sha256": "5d38d83be8de537cbd04de6251d5430daa9626c5254523a093898fc3068ff413"
+    },
+    {
+      "original": "nextjs/app/sitemap.ts",
+      "repositoryPath": "app/sitemap.ts",
+      "bytes": 2160,
+      "sha256": "77e6c305a8082e907db94011dc385a442996d2f5eec34c027adbc75478bd6da8"
+    },
+    {
+      "original": "nextjs/app/sleep-guide/page.tsx",
+      "repositoryPath": "app/sleep-guide/page.tsx",
+      "bytes": 4352,
+      "sha256": "a0905f737272d75086549fc2d430283c947cc40ac37967e3bc6592e3c5a0070a"
+    },
+    {
+      "original": "nextjs/app/terms/page.tsx",
+      "repositoryPath": "app/terms/page.tsx",
+      "bytes": 14138,
+      "sha256": "94702fc9e616acaa1b1e4d8f9e0ee9e85e02ecd9cff2d5aa93ab42822eb46bcb"
+    },
+    {
+      "original": "nextjs/app/warranty/page.tsx",
+      "repositoryPath": "app/warranty/page.tsx",
+      "bytes": 5365,
+      "sha256": "9cde0514e18e33879741343e3e9e30ebc3853e8cdffa5f2e4d9cf278150c6c55"
+    },
+    {
+      "original": "nextjs/audit-full.cjs",
+      "repositoryPath": "audit-full.cjs",
+      "bytes": 14775,
+      "sha256": "5edd99800b9fee756015c920d4b7e162ad32ddb2e0530ac6008c4087ee9799d8"
+    },
+    {
+      "original": "nextjs/build-final.cjs",
+      "repositoryPath": "build-final.cjs",
+      "bytes": 15619,
+      "sha256": "31d27e753388ad31d7b22719e26f50d9c27364285b6415a9ff3914d59bd054a4"
+    },
+    {
+      "original": "nextjs/check-product.cjs",
+      "repositoryPath": "check-product.cjs",
+      "bytes": 691,
+      "sha256": "4aad77e61e6a7dca147c57c2d908744efc232689619352f17736ec6a69894bc0"
+    },
+    {
+      "original": "nextjs/check-routes.cjs",
+      "repositoryPath": "check-routes.cjs",
+      "bytes": 1582,
+      "sha256": "6b74aa2b81cc2a9e5332c4f82aaea1be5c0407702ec56df9837cf62e31a62dcd"
+    },
+    {
+      "original": "nextjs/components/animations/MagneticButton.tsx",
+      "repositoryPath": "components/animations/MagneticButton.tsx",
+      "bytes": 1076,
+      "sha256": "baa195806c4584e5d45e29d68c276a04f5fa4b990fc2ee35fd9db8475d08b182"
+    },
+    {
+      "original": "nextjs/components/animations/RevealOnScroll.tsx",
+      "repositoryPath": "components/animations/RevealOnScroll.tsx",
+      "bytes": 602,
+      "sha256": "d200aeafd4f9ce47974fb96d87cfed024f8d1a0e3f5154cc01e95ad8f5152c66"
+    },
+    {
+      "original": "nextjs/components/cart/CartDrawer.tsx",
+      "repositoryPath": "components/cart/CartDrawer.tsx",
+      "bytes": 5132,
+      "sha256": "70bd999772ee56705f9a1ad0d5acce465cc1635cba0e6a4f5d916af2930d58a3"
+    },
+    {
+      "original": "nextjs/components/layout/CookieBanner.tsx",
+      "repositoryPath": "components/layout/CookieBanner.tsx",
+      "bytes": 1710,
+      "sha256": "713db8ff5eef22a55f7bbc8f2e2cdcfd1d7a977028bf51dc0673412e270e7576"
+    },
+    {
+      "original": "nextjs/components/layout/Footer.tsx",
+      "repositoryPath": "components/layout/Footer.tsx",
+      "bytes": 5519,
+      "sha256": "e9a9f5a160a2def32cd7616f36788cc5b4eb3561e5f3a17a988ffce53b53790c"
+    },
+    {
+      "original": "nextjs/components/layout/Header.tsx",
+      "repositoryPath": "components/layout/Header.tsx",
+      "bytes": 6428,
+      "sha256": "1fadce1f930bdabb22018310b29924c848e00d9be336f2866b8329165d908d33"
+    },
+    {
+      "original": "nextjs/components/LocalAccountProvider.tsx",
+      "repositoryPath": "components/LocalAccountProvider.tsx",
+      "bytes": 388,
+      "sha256": "c02d89de4d7b65aedb0c3b2d0db0acc210a313687a7128dac1601e553d127c7a"
+    },
+    {
+      "original": "nextjs/components/product/ProductCard.tsx",
+      "repositoryPath": "components/product/ProductCard.tsx",
+      "bytes": 4462,
+      "sha256": "7849e812ca9a363bcf524ca236fb0f35ad3fd79945b5e08d80d6d1579f962d32"
+    },
+    {
+      "original": "nextjs/components/Reveal.tsx",
+      "repositoryPath": "components/Reveal.tsx",
+      "bytes": 82,
+      "sha256": "e3a190943870f74bd4f2caa0b626a96ab5eef86094ada2928c337d17f0217c0e"
+    },
+    {
+      "original": "nextjs/components/ui/button.tsx",
+      "repositoryPath": "components/ui/button.tsx",
+      "bytes": 1617,
+      "sha256": "19797dc4226748a0e5b65ab0cdba0e31d7d08cf7229e6d955b6d729be66022aa"
+    },
+    {
+      "original": "nextjs/components/ui/PaymentIcons.tsx",
+      "repositoryPath": "components/ui/PaymentIcons.tsx",
+      "bytes": 2528,
+      "sha256": "f91fa2309fc72cde93d314dad497e4e0a2955a7fde1169ba578c5d86f2c27b8f"
+    },
+    {
+      "original": "nextjs/components/ui/Toast.tsx",
+      "repositoryPath": "components/ui/Toast.tsx",
+      "bytes": 1922,
+      "sha256": "844f8ea5cbf749878a3faf05d5fd921382b1a35845f78d66b5bc563443c5abd5"
+    },
+    {
+      "original": "nextjs/config/site.ts",
+      "repositoryPath": "config/site.ts",
+      "bytes": 2020,
+      "sha256": "239a4b5fe505eb5ca5d0df693af9faa552ffd45e2f06876b8b5683ba12667ba1"
+    },
+    {
+      "original": "nextjs/design-qa.md",
+      "repositoryPath": "design-qa.md",
+      "bytes": 2812,
+      "sha256": "c061e23dbb79e5c775df574b61e3a510cb641ad508a0277b5563d210f574b788"
+    },
+    {
+      "original": "nextjs/dev-err.log",
+      "repositoryPath": "project-meta/diagnostics/dev-err.log",
+      "bytes": 640,
+      "sha256": "88ff712c76eab0c40c48cf64d8df25df88a29e74da701b4caf0b4ec6b97ef277"
+    },
+    {
+      "original": "nextjs/dev-err2.log",
+      "repositoryPath": "project-meta/diagnostics/dev-err2.log",
+      "bytes": 1130,
+      "sha256": "bc4e893f1ccd7895d84687c3963dcf118134b2883986f5601654ae143087ae02"
+    },
+    {
+      "original": "nextjs/dev-err3.log",
+      "repositoryPath": "project-meta/diagnostics/dev-err3.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "nextjs/dev-error.log",
+      "repositoryPath": "project-meta/diagnostics/dev-error.log",
+      "bytes": 1130,
+      "sha256": "bc4e893f1ccd7895d84687c3963dcf118134b2883986f5601654ae143087ae02"
+    },
+    {
+      "original": "nextjs/dev-out.log",
+      "repositoryPath": "project-meta/diagnostics/dev-out.log",
+      "bytes": 7,
+      "sha256": "c52b48874de32a440259904bb25f07d4279762beda729823ef8399006f6b258c"
+    },
+    {
+      "original": "nextjs/dev-out2.log",
+      "repositoryPath": "project-meta/diagnostics/dev-out2.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "nextjs/dev-out3.log",
+      "repositoryPath": "project-meta/diagnostics/dev-out3.log",
+      "bytes": 144,
+      "sha256": "1cd497a50fbe1f947e91a65efb16ec418f80b6765aed30b418347c9290c98c24"
+    },
+    {
+      "original": "nextjs/docs/superpowers/plans/2026-08-05-homepage-promotional-imagery.md",
+      "repositoryPath": "docs/superpowers/plans/2026-08-05-homepage-promotional-imagery.md",
+      "bytes": 4634,
+      "sha256": "7f22312b057a1e49148d952d610269bf82e0b4c368c8ebcd53959a16a2d0eae4"
+    },
+    {
+      "original": "nextjs/docs/superpowers/specs/2026-08-05-homepage-promotional-imagery-design.md",
+      "repositoryPath": "docs/superpowers/specs/2026-08-05-homepage-promotional-imagery-design.md",
+      "bytes": 1728,
+      "sha256": "0d5192e2e3c33c8d3b086894993f32bd3c3f65602f06172c35c5bd90929d9d46"
+    },
+    {
+      "original": "nextjs/enrich-products.cjs",
+      "repositoryPath": "enrich-products.cjs",
+      "bytes": 6157,
+      "sha256": "0c085f8e0a669494ba2ab9cab0f1baf348fe08e07b2ac14273bf384c5130c024"
+    },
+    {
+      "original": "nextjs/eslint.config.mjs",
+      "repositoryPath": "eslint.config.mjs",
+      "bytes": 314,
+      "sha256": "d4716297d37e117fa481919aa72b37bd9d77b7e71445295371c430310bfa6093"
+    },
+    {
+      "original": "nextjs/fetch-aliexpress.cjs",
+      "repositoryPath": "fetch-aliexpress.cjs",
+      "bytes": 14629,
+      "sha256": "627abb10b950cd240a4486d41c4a82338e38f10871eecfe5f59b18df46724209"
+    },
+    {
+      "original": "nextjs/fetch-amazon.cjs",
+      "repositoryPath": "fetch-amazon.cjs",
+      "bytes": 15432,
+      "sha256": "95695f53b0a9147b0bcd673ae4e424fcb0614ff5886237a517b9a57dd450a960"
+    },
+    {
+      "original": "nextjs/fetch-products.cjs",
+      "repositoryPath": "fetch-products.cjs",
+      "bytes": 12519,
+      "sha256": "5407f71c63a34c467593ba77d32e89bed9342f4f3dd7f57164c565a09b16087b"
+    },
+    {
+      "original": "nextjs/fix-final.cjs",
+      "repositoryPath": "fix-final.cjs",
+      "bytes": 4130,
+      "sha256": "45d6ace0bfa483dc8baea295bff559bb1ebd617a5706c45d0fa686ba2aefa586"
+    },
+    {
+      "original": "nextjs/fix-final2.cjs",
+      "repositoryPath": "fix-final2.cjs",
+      "bytes": 15667,
+      "sha256": "20e0883331bed4ae53b407bb11b4bd9d48a749f267b572c110899000ff82bf26"
+    },
+    {
+      "original": "nextjs/fix-images.cjs",
+      "repositoryPath": "fix-images.cjs",
+      "bytes": 2653,
+      "sha256": "52a1a1c6a16ea94afdda80cda466f6eabfecb08a746b0b460bd952807d5ab3b5"
+    },
+    {
+      "original": "nextjs/fix-images2.cjs",
+      "repositoryPath": "fix-images2.cjs",
+      "bytes": 4438,
+      "sha256": "dd8abf21250ac97a48f650bfe0baf131040400a1f63b7912f22776ed423daa1a"
+    },
+    {
+      "original": "nextjs/fix-match.cjs",
+      "repositoryPath": "fix-match.cjs",
+      "bytes": 14167,
+      "sha256": "64f08aa3021d78f2e30c021365ae44023c64e2cc8c602f62a4eccd4eb89ecd84"
+    },
+    {
+      "original": "nextjs/fix-match2.cjs",
+      "repositoryPath": "fix-match2.cjs",
+      "bytes": 11976,
+      "sha256": "6e6b36d185f77dcb4bb3db48c2291d4362198f340d17a315c4f53facaeba3b54"
+    },
+    {
+      "original": "nextjs/lib/api/client.ts",
+      "repositoryPath": "lib/api/client.ts",
+      "bytes": 1257,
+      "sha256": "bc8eb68c29532ea68ea3de6e39ecb47cf51236bb52a115c6d66938af47828f7d"
+    },
+    {
+      "original": "nextjs/lib/api/types.ts",
+      "repositoryPath": "lib/api/types.ts",
+      "bytes": 597,
+      "sha256": "f2f29ef305dfc88f2fdd3bddabc836b7d64ec97b223a5b05ae17f40e6f87287f"
+    },
+    {
+      "original": "nextjs/lib/data/products.ts",
+      "repositoryPath": "lib/data/products.ts",
+      "bytes": 902392,
+      "sha256": "89f11a037e9fdbdc5f82917dfdfb45a0e5365dd97461b09a2815cf24e0943e60"
+    },
+    {
+      "original": "nextjs/lib/format.ts",
+      "repositoryPath": "lib/format.ts",
+      "bytes": 458,
+      "sha256": "e4cabf50f4f833a5a2442a60618a85749679c3e6001e92bb9a7ec1cd2e2f118b"
+    },
+    {
+      "original": "nextjs/lib/local-account.ts",
+      "repositoryPath": "lib/local-account.ts",
+      "bytes": 3003,
+      "sha256": "69ca9219f27412b4b438d6ed53c9724c611bf89b8631c551a297690b4b8bd425"
+    },
+    {
+      "original": "nextjs/lib/store/auth.ts",
+      "repositoryPath": "lib/store/auth.ts",
+      "bytes": 1663,
+      "sha256": "b6508787efd200f0a6e2edd5238f072f624371ec2d948f8417e79e65a2502351"
+    },
+    {
+      "original": "nextjs/lib/store/cart.ts",
+      "repositoryPath": "lib/store/cart.ts",
+      "bytes": 2670,
+      "sha256": "b0d4010718d94ef01d3e1190cf986e00b192d1f59009504e6fc43bdebad58390"
+    },
+    {
+      "original": "nextjs/lib/store/ui.ts",
+      "repositoryPath": "lib/store/ui.ts",
+      "bytes": 291,
+      "sha256": "5e79efb4a69e9bbc3c52b1287fd5cf14ac016ac05ad0de9d799ed5057a2f059d"
+    },
+    {
+      "original": "nextjs/lib/utils.ts",
+      "repositoryPath": "lib/utils.ts",
+      "bytes": 168,
+      "sha256": "982bf16c5d13d9ab58c3d3a6485c39fe44f3796f8f5163d880f8818432b22ee0"
+    },
+    {
+      "original": "nextjs/merge-3cat.cjs",
+      "repositoryPath": "merge-3cat.cjs",
+      "bytes": 4520,
+      "sha256": "6ef5f1548ded9cba4d7ada0a40fa5ecd5b9848122d2094c29d130f753a3fbb03"
+    },
+    {
+      "original": "nextjs/merge-products.cjs",
+      "repositoryPath": "merge-products.cjs",
+      "bytes": 12721,
+      "sha256": "094032f334e4f86afd0503a7ade66de1f091392ff6ac9c880f891db9fde3c3af"
+    },
+    {
+      "original": "nextjs/merge-split.cjs",
+      "repositoryPath": "merge-split.cjs",
+      "bytes": 11526,
+      "sha256": "f322ccd014425f60d837f1d35dd07353d6ebc990e3ebd5e1dc175c14729f393d"
+    },
+    {
+      "original": "nextjs/next-env.d.ts",
+      "repositoryPath": "next-env.d.ts",
+      "bytes": 262,
+      "sha256": "85ae5aee75f011967cf2d25cbc342f62d69314e9d925f7f4aa3456fc2cffcca6"
+    },
+    {
+      "original": "nextjs/next.config.ts",
+      "repositoryPath": "next.config.ts",
+      "bytes": 438,
+      "sha256": "7de867734f7e8123bd3e1a4a1149dc10c724377fb5c011a67dccff636418a160"
+    },
+    {
+      "original": "nextjs/output/playwright/hero-reference-vs-implementation.png",
+      "repositoryPath": "project-meta/diagnostics/output/playwright/hero-reference-vs-implementation.png",
+      "bytes": 1788489,
+      "sha256": "8c2a9e7382ed2c79edeaf43c887287a1ffecbc1c1e4f41afb896eb3c6b0e2a3e"
+    },
+    {
+      "original": "nextjs/package-lock.json",
+      "repositoryPath": "package-lock.json",
+      "bytes": 221001,
+      "sha256": "32478da0620e4aee8da72d9e94207721b02336281f7d5d241753305ac877f6dd"
+    },
+    {
+      "original": "nextjs/package.json",
+      "repositoryPath": "package.json",
+      "bytes": 816,
+      "sha256": "ae9234d64f2999457906542b5da211364efe9200cf2d2ecb2d9c9d9150a73127"
+    },
+    {
+      "original": "nextjs/parse-ynm.cjs",
+      "repositoryPath": "parse-ynm.cjs",
+      "bytes": 6369,
+      "sha256": "9880110be501fbb134a70e5a595f2df131c1df2ff67dd9f525f4b3e40f84a3d8"
+    },
+    {
+      "original": "nextjs/postcss.config.mjs",
+      "repositoryPath": "postcss.config.mjs",
+      "bytes": 94,
+      "sha256": "dfac7ac2d86d326a0e5adb024e7943c181393ed17a5fcb8f0315b24c7da6ddde"
+    },
+    {
+      "original": "nextjs/probe-all.cjs",
+      "repositoryPath": "probe-all.cjs",
+      "bytes": 2586,
+      "sha256": "ee5f515a39264ebc7bb8cd0b7812dba0f1ecd4bb02aa31a4441be4a3c64340d4"
+    },
+    {
+      "original": "nextjs/probe-stores.cjs",
+      "repositoryPath": "probe-stores.cjs",
+      "bytes": 2009,
+      "sha256": "eb6a351d22e5dcfff0e54a34cafc15fda80b59903e71bb9d3449daeab75ba121"
+    },
+    {
+      "original": "nextjs/probe-stores2.cjs",
+      "repositoryPath": "probe-stores2.cjs",
+      "bytes": 2066,
+      "sha256": "b96f71345a2a5f1bbd68a16eff302135e4be29bcdc615edc98b18cdafb4bc67a"
+    },
+    {
+      "original": "nextjs/probe-stores3.cjs",
+      "repositoryPath": "probe-stores3.cjs",
+      "bytes": 2135,
+      "sha256": "4540af33e49a026df1c79a44cb3c6f81c233fe0b6fc567b4fb64b78e5cccade6"
+    },
+    {
+      "original": "nextjs/probe-wide.cjs",
+      "repositoryPath": "probe-wide.cjs",
+      "bytes": 2895,
+      "sha256": "fc04166f672d95972ee01ca8a5f781b5ca027936831f08aba5188b5f032f9743"
+    },
+    {
+      "original": "nextjs/probe-wide2.cjs",
+      "repositoryPath": "probe-wide2.cjs",
+      "bytes": 3352,
+      "sha256": "5e527d7b1bf86f8ef8fe5c3105e3844568ff9bf4a28cb1785bbf85480228bcd7"
+    },
+    {
+      "original": "nextjs/probe4.cjs",
+      "repositoryPath": "probe4.cjs",
+      "bytes": 2581,
+      "sha256": "d127c31b40541316864fd7d35e237795948ccd0a8760c579b4bac691d1e2c7df"
+    },
+    {
+      "original": "nextjs/probe5.cjs",
+      "repositoryPath": "probe5.cjs",
+      "bytes": 2463,
+      "sha256": "e250722a0e642675ab6a8de3970d5883c21b39df785f1489254c3c649cee904f"
+    },
+    {
+      "original": "nextjs/public/images/home/guide-pillow-loft.png",
+      "repositoryPath": "public/images/home/guide-pillow-loft.png",
+      "bytes": 2104752,
+      "sha256": "123f3fe641e8d71858697733dcf5af034d76dbb7a6541f7b15fe90a76dd19705"
+    },
+    {
+      "original": "nextjs/public/images/home/guide-thread-count.png",
+      "repositoryPath": "public/images/home/guide-thread-count.png",
+      "bytes": 2278783,
+      "sha256": "33d2e1e5a766d3eba5910f885ebdaa6b4eb454276a6c6387440737e14c89d896"
+    },
+    {
+      "original": "nextjs/public/images/home/guide-weighted-blanket.png",
+      "repositoryPath": "public/images/home/guide-weighted-blanket.png",
+      "bytes": 2046974,
+      "sha256": "f8db41808cca7169d9c64347bd26bd7d5e9a050d6d2a1658936a8b0c47853de0"
+    },
+    {
+      "original": "nextjs/public/images/home/nocturne-moonlit-textiles.png",
+      "repositoryPath": "public/images/home/nocturne-moonlit-textiles.png",
+      "bytes": 1937801,
+      "sha256": "f70dbc91e1f7c56bb62244fd696bd901247026c5dfb2dfbf79b004c55502324b"
+    },
+    {
+      "original": "nextjs/rebuild-clean.cjs",
+      "repositoryPath": "rebuild-clean.cjs",
+      "bytes": 16337,
+      "sha256": "2ece883087b3658d70c1a512320c184509b533b4a8e5eacec8978dced8be6fc9"
+    },
+    {
+      "original": "nextjs/rebuild-final.cjs",
+      "repositoryPath": "rebuild-final.cjs",
+      "bytes": 15915,
+      "sha256": "864c5a26dbd00f06acbce1f2aa2d10961258384a42c54c3f16d758b42fc2af88"
+    },
+    {
+      "original": "nextjs/redistribute.cjs",
+      "repositoryPath": "redistribute.cjs",
+      "bytes": 10831,
+      "sha256": "3dd4a5fa124525b474c65717da92a1d4693f90470aa4475ebc3c3371f6009f6a"
+    },
+    {
+      "original": "nextjs/scripts/verify-header-search.mjs",
+      "repositoryPath": "scripts/verify-header-search.mjs",
+      "bytes": 586,
+      "sha256": "54323c0ba891df8f844080a3de9953f9e622484fe2dfa4289adf7a53f9c68e07"
+    },
+    {
+      "original": "nextjs/scripts/verify-homepage-imagery.mjs",
+      "repositoryPath": "scripts/verify-homepage-imagery.mjs",
+      "bytes": 544,
+      "sha256": "799a6976d13a98c4b0ada8a7aca04207745090a1de8eb55db5c17ca0db70c090"
+    },
+    {
+      "original": "nextjs/scripts/verify-local-account.mjs",
+      "repositoryPath": "scripts/verify-local-account.mjs",
+      "bytes": 1996,
+      "sha256": "b96c8c7203ff9636616fb2845e2e19f9cd3d11b29774e8971c15900eee648ebe"
+    },
+    {
+      "original": "nextjs/scripts/verify-product-images.mjs",
+      "repositoryPath": "scripts/verify-product-images.mjs",
+      "bytes": 711,
+      "sha256": "0edb8328f4aeba928119e35af56985249c96fdb65e20263fd3c6c57de81068ba"
+    },
+    {
+      "original": "nextjs/SITE-PLAN.md",
+      "repositoryPath": "SITE-PLAN.md",
+      "bytes": 3272,
+      "sha256": "cc4d0fbbc329729edfba402b459ae5f7b428bf7fbf755c5b829973978b0e31ca"
+    },
+    {
+      "original": "nextjs/split-4cat-v2.cjs",
+      "repositoryPath": "split-4cat-v2.cjs",
+      "bytes": 15567,
+      "sha256": "af0740630d21fd7f52419da5de60a786a2766078b2acb4270568b7c6df8200fe"
+    },
+    {
+      "original": "nextjs/split-4cat.cjs",
+      "repositoryPath": "split-4cat.cjs",
+      "bytes": 7257,
+      "sha256": "54907ba463c7f1c93db493bc9dc77c1766d4cd89a902e754f7d1ee914f3c07d2"
+    },
+    {
+      "original": "nextjs/tsconfig.json",
+      "repositoryPath": "tsconfig.json",
+      "bytes": 561,
+      "sha256": "36fa7e8bc015b293b52eb1146754e2ec77fdc988d4484112ee491edc6584e4dc"
+    },
+    {
+      "original": "nextjs/ynm-products.json",
+      "repositoryPath": "ynm-products.json",
+      "bytes": 1341394,
+      "sha256": "4034dc93427b68f0b69b51bf583a917ed47f077ca8ebb61486760ba112f910f4"
+    }
+  ]
+}

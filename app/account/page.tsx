@@ -17,7 +17,7 @@ export default function AccountPage() {
       <div className="mx-auto flex max-w-md flex-col items-center gap-6 px-4 py-24 text-center">
         <User size={56} className="text-[var(--text-muted)]" />
         <h1 className="font-[var(--font-display)] text-3xl font-semibold text-[var(--navy)]">Sign in to your account</h1>
-        <p className="text-[var(--text-secondary)]">Access your order history and saved items.</p>
+        <p className="text-[var(--text-secondary)]">Access the profile saved in this browser.</p>
         <div className="flex gap-3">
           <Link href="/login" className="btn-primary rounded-full px-8 py-3.5 text-sm">Sign In</Link>
           <Link href="/register" className="btn-ghost rounded-full px-8 py-3.5 text-sm">Create Account</Link>
@@ -38,6 +38,8 @@ export default function AccountPage() {
         </button>
       </div>
 
+      <p className="mt-4 text-sm text-[var(--text-secondary)]">Stored on this device only. No cloud sync or password recovery.</p>
+      <button className="mt-3 text-sm underline" onClick={() => { if (window.confirm("Delete this local profile? This cannot be undone.")) useAuthStore.getState().deleteAccount(); }}>Delete local account</button>
       <div className="mt-8 grid gap-6 sm:grid-cols-2">
         <div className="rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-6">
           <div className="flex items-center gap-3">
@@ -70,8 +72,8 @@ export default function AccountPage() {
               <Package size={20} className="text-[var(--accent)]" />
             </div>
             <div>
-              <p className="text-sm font-semibold text-[var(--navy)]">Order History</p>
-              <p className="text-xs text-[var(--text-muted)]">No orders yet.</p>
+              <p className="text-sm font-semibold text-[var(--navy)]">Local Account</p>
+              <p className="text-xs text-[var(--text-muted)]">This profile stays on this browser. Online payments and order tracking are not yet available.</p>
             </div>
           </div>
         </div>

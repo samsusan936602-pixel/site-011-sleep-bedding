@@ -36,7 +36,7 @@ export function ProductDetailClient({ product }: ProductDetailClientProps) {
 
   const handleAddToCart = () => {
     if (!isAvailable || !variant) return;
-    addItem({
+    for (let i = 0; i < quantity; i++) addItem({
       productId: product.id,
       title: product.title,
       price: variant.price,
@@ -132,7 +132,7 @@ export function ProductDetailClient({ product }: ProductDetailClientProps) {
             <div className="flex items-center gap-2 rounded-lg border border-[var(--border)] px-3 py-2.5">
               <button onClick={() => setQuantity(Math.max(1, quantity - 1))} aria-label="Decrease quantity"><Minus size={16} /></button>
               <span className="w-8 text-center text-sm font-medium">{quantity}</span>
-              <button onClick={() => setQuantity(quantity + 1)} aria-label="Increase quantity"><Plus size={16} /></button>
+              <button onClick={() => setQuantity(Math.min(99, quantity + 1))} aria-label="Increase quantity"><Plus size={16} /></button>
             </div>
             <button
               onClick={handleAddToCart}

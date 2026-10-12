@@ -1,0 +1,942 @@
+- generic [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e4]:
+      - link "Nocturne" [ref=e6] [cursor=pointer]:
+        - /url: /
+      - navigation [ref=e11]:
+        - link "Blankets" [ref=e12] [cursor=pointer]:
+          - /url: /shop?cat=weighted-blankets
+        - link "Bedding" [ref=e13] [cursor=pointer]:
+          - /url: /shop?cat=bedding-sheets
+        - link "Mattresses" [ref=e14] [cursor=pointer]:
+          - /url: /shop?cat=mattresses-frames
+        - link "Throws" [ref=e15] [cursor=pointer]:
+          - /url: /shop?cat=throws-accessories
+        - link "Shop All" [ref=e16] [cursor=pointer]:
+          - /url: /shop
+        - link "About" [ref=e17] [cursor=pointer]:
+          - /url: /about
+      - generic [ref=e18]:
+        - link "Search products" [active] [ref=e19] [cursor=pointer]:
+          - /url: /search
+        - link "Sign in" [ref=e23] [cursor=pointer]:
+          - /url: /login
+        - button "Open cart (0 items)" [ref=e27]
+  - main [ref=e31]:
+    - generic [ref=e477]:
+      - heading "Search" [level=1] [ref=e478]
+      - generic [ref=e479]:
+        - searchbox "Search products..." [ref=e484]
+        - button "Search" [ref=e485]
+      - generic [ref=e486]:
+        - link "All" [ref=e487] [cursor=pointer]:
+          - /url: /search
+        - link "Weighted Blankets" [ref=e488] [cursor=pointer]:
+          - /url: /search?cat=weighted-blankets
+        - link "Bedding & Sheets" [ref=e489] [cursor=pointer]:
+          - /url: /search?cat=bedding-sheets
+        - link "Mattresses & Frames" [ref=e490] [cursor=pointer]:
+          - /url: /search?cat=mattresses-frames
+        - link "Throws & Accessories" [ref=e491] [cursor=pointer]:
+          - /url: /search?cat=throws-accessories
+      - paragraph [ref=e492]: 101 results
+      - generic [ref=e493]:
+        - link "Puffy MONARCH Smart Bed Set (Free Upgrade) Mattresses & Frames Puffy MONARCH Smart Bed Set (Free Upgrade) Puffy MONARCH Smart Bed Set (Free Upgrade). Quality sleep and bedding accessory with materials and specifications listed. $4898.00" [ref=e494] [cursor=pointer]:
+          - /url: /product/puffy-monarch-smart-bed-set-upgrade-5
+          - img "Puffy MONARCH Smart Bed Set (Free Upgrade)" [ref=e496]
+          - generic [ref=e497]:
+            - paragraph [ref=e498]: Mattresses & Frames
+            - heading "Puffy MONARCH Smart Bed Set (Free Upgrade)" [level=3] [ref=e499]
+            - paragraph [ref=e500]: Puffy MONARCH Smart Bed Set (Free Upgrade). Quality sleep and bedding accessory with materials and specifications listed.
+          - generic [ref=e501]: $4898.00
+        - link "Puffy ROYAL Smart Bed Set (Free Upgrade) Mattresses & Frames Puffy ROYAL Smart Bed Set (Free Upgrade) Puffy ROYAL Smart Bed Set (Free Upgrade). Quality sleep and bedding accessory with materials and specifications listed. $4348.00" [ref=e503] [cursor=pointer]:
+          - /url: /product/puffy-royal-smart-bed-set-upgrade-5
+          - img "Puffy ROYAL Smart Bed Set (Free Upgrade)" [ref=e505]
+          - generic [ref=e506]:
+            - paragraph [ref=e507]: Mattresses & Frames
+            - heading "Puffy ROYAL Smart Bed Set (Free Upgrade)" [level=3] [ref=e508]
+            - paragraph [ref=e509]: Puffy ROYAL Smart Bed Set (Free Upgrade). Quality sleep and bedding accessory with materials and specifications listed.
+          - generic [ref=e510]: $4348.00
+        - link "Puffy LEGACY Smart Bed Set Mattresses & Frames Puffy LEGACY Smart Bed Set Puffy LEGACY Smart Bed Set. Quality sleep and bedding accessory with materials and specifications listed. $6398.00" [ref=e512] [cursor=pointer]:
+          - /url: /product/puffy-legacy-smart-bed-set
+          - img "Puffy LEGACY Smart Bed Set" [ref=e514]
+          - generic [ref=e515]:
+            - paragraph [ref=e516]: Mattresses & Frames
+            - heading "Puffy LEGACY Smart Bed Set" [level=3] [ref=e517]
+            - paragraph [ref=e518]: Puffy LEGACY Smart Bed Set. Quality sleep and bedding accessory with materials and specifications listed.
+          - generic [ref=e519]: $6398.00
+        - link "Puffy LUX Smart Bed Set Mattresses & Frames Puffy LUX Smart Bed Set Puffy LUX Smart Bed Set. Quality sleep and bedding accessory with materials and specifications listed. $3948.00" [ref=e521] [cursor=pointer]:
+          - /url: /product/puffy-lux-smart-bed-set
+          - img "Puffy LUX Smart Bed Set" [ref=e523]
+          - generic [ref=e524]:
+            - paragraph [ref=e525]: Mattresses & Frames
+            - heading "Puffy LUX Smart Bed Set" [level=3] [ref=e526]
+            - paragraph [ref=e527]: Puffy LUX Smart Bed Set. Quality sleep and bedding accessory with materials and specifications listed.
+          - generic [ref=e528]: $3948.00
+        - link "Puffy CLOUD Smart Bed Set Mattresses & Frames Puffy CLOUD Smart Bed Set Enjoy adjustable comfort at the click of a button with our medium-firm Puffy Cloud Smart Bed Set, which includes our classic memory foam Puffy Cloud Mattress and the Puffy Serenity Adjustable Base. This bestselling adjustable base features independent head and leg elevation, as well as a built-in Zero Gravity function for ultimate support. Luxurious add-ons include under-bed lighting, 3-speed massage zones, and USB charging. Choose your favorite settings with the backlit wireless remote. Every Puffy smart bed set comes with a 101-night sleep trial, lifetime warranty, free shipping, and luxury pillows and sleep masks worth $390. $3598.00" [ref=e530] [cursor=pointer]:
+          - /url: /product/puffy-cloud-smart-bed-set
+          - img "Puffy CLOUD Smart Bed Set" [ref=e532]
+          - generic [ref=e533]:
+            - paragraph [ref=e534]: Mattresses & Frames
+            - heading "Puffy CLOUD Smart Bed Set" [level=3] [ref=e535]
+            - paragraph [ref=e536]: Enjoy adjustable comfort at the click of a button with our medium-firm Puffy Cloud Smart Bed Set, which includes our classic memory foam Puffy Cloud Mattress and the Puffy Serenity Adjustable Base. This bestselling adjustable base features independent head and leg elevation, as well as a built-in Zero Gravity function for ultimate support. Luxurious add-ons include under-bed lighting, 3-speed massage zones, and USB charging. Choose your favorite settings with the backlit wireless remote. Every Puffy smart bed set comes with a 101-night sleep trial, lifetime warranty, free shipping, and luxury pillows and sleep masks worth $390.
+          - generic [ref=e537]: $3598.00
+        - 'link "Puffy LEGACY Mattress Mattresses & Frames Puffy LEGACY Mattress Official Puffy Legacy Mattress: Experience premium comfort with cloudlike support and luxury materials. Enjoy the best sleep of your life with savings today. $4899.00" [ref=e539] [cursor=pointer]':
+          - /url: /product/puffy-legacy-mattress-4
+          - img "Puffy LEGACY Mattress" [ref=e541]
+          - generic [ref=e542]:
+            - paragraph [ref=e543]: Mattresses & Frames
+            - heading "Puffy LEGACY Mattress" [level=3] [ref=e544]
+            - paragraph [ref=e545]: "Official Puffy Legacy Mattress: Experience premium comfort with cloudlike support and luxury materials. Enjoy the best sleep of your life with savings today."
+          - generic [ref=e546]: $4899.00
+        - link "Puffy ROYAL Mattress (Free Upgrade) Mattresses & Frames Puffy ROYAL Mattress (Free Upgrade) Ranked the Best Luxury Mattress , indulge in unparalleled comfort and superior cooling, crafted with specialized memory foam and coils for an exceptional sleep experience. $2499.00" [ref=e548] [cursor=pointer]:
+          - /url: /product/puffy-royal-mattress-upgrade-5
+          - img "Puffy ROYAL Mattress (Free Upgrade)" [ref=e550]
+          - generic [ref=e551]:
+            - paragraph [ref=e552]: Mattresses & Frames
+            - heading "Puffy ROYAL Mattress (Free Upgrade)" [level=3] [ref=e553]
+            - paragraph [ref=e554]: Ranked the Best Luxury Mattress , indulge in unparalleled comfort and superior cooling, crafted with specialized memory foam and coils for an exceptional sleep experience.
+          - generic [ref=e555]: $2499.00
+        - link "Puffy LUX Mattress Mattresses & Frames Puffy LUX Mattress The best luxury hybrid memory foam mattress with contour-adapt coils for enhanced stability, temperature regulation, and unparalleled comfort. $2149.00" [ref=e557] [cursor=pointer]:
+          - /url: /product/puffy-lux-mattress-6
+          - img "Puffy LUX Mattress" [ref=e559]
+          - generic [ref=e560]:
+            - paragraph [ref=e561]: Mattresses & Frames
+            - heading "Puffy LUX Mattress" [level=3] [ref=e562]
+            - paragraph [ref=e563]: The best luxury hybrid memory foam mattress with contour-adapt coils for enhanced stability, temperature regulation, and unparalleled comfort.
+          - generic [ref=e564]: $2149.00
+        - link "Puffy CLOUD Mattress Mattresses & Frames Puffy CLOUD Mattress Puffy CLOUD Mattress. Quality sleep and bedding accessory with materials and specifications listed. $1849.00" [ref=e566] [cursor=pointer]:
+          - /url: /product/puffy-mattress-4
+          - img "Puffy CLOUD Mattress" [ref=e568]
+          - generic [ref=e569]:
+            - paragraph [ref=e570]: Mattresses & Frames
+            - heading "Puffy CLOUD Mattress" [level=3] [ref=e571]
+            - paragraph [ref=e572]: Puffy CLOUD Mattress. Quality sleep and bedding accessory with materials and specifications listed.
+          - generic [ref=e573]: $1849.00
+        - link "Puffy MONARCH Mattress Mattresses & Frames Puffy MONARCH Mattress Puffy MONARCH Mattress. Quality sleep and bedding accessory with materials and specifications listed. $3399.00" [ref=e575] [cursor=pointer]:
+          - /url: /product/puffy-monarch-mattress-6
+          - img "Puffy MONARCH Mattress" [ref=e577]
+          - generic [ref=e578]:
+            - paragraph [ref=e579]: Mattresses & Frames
+            - heading "Puffy MONARCH Mattress" [level=3] [ref=e580]
+            - paragraph [ref=e581]: Puffy MONARCH Mattress. Quality sleep and bedding accessory with materials and specifications listed.
+          - generic [ref=e582]: $3399.00
+        - link "Puffy MONARCH Mattress (Free Upgrade) Mattresses & Frames Puffy MONARCH Mattress (Free Upgrade) Puffy MONARCH Mattress (Free Upgrade). Quality sleep and bedding accessory with materials and specifications listed. $3399.00" [ref=e584] [cursor=pointer]:
+          - /url: /product/puffy-monarch-mattress-upgrade-4
+          - img "Puffy MONARCH Mattress (Free Upgrade)" [ref=e586]
+          - generic [ref=e587]:
+            - paragraph [ref=e588]: Mattresses & Frames
+            - heading "Puffy MONARCH Mattress (Free Upgrade)" [level=3] [ref=e589]
+            - paragraph [ref=e590]: Puffy MONARCH Mattress (Free Upgrade). Quality sleep and bedding accessory with materials and specifications listed.
+          - generic [ref=e591]: $3399.00
+        - link "Puffy CAPRI Bed Frame Mattresses & Frames Puffy CAPRI Bed Frame Puffy CAPRI Bed Frame. Quality sleep and bedding accessory with materials and specifications listed. $1699.00" [ref=e593] [cursor=pointer]:
+          - /url: /product/puffy-capri-bed-frame-6
+          - img "Puffy CAPRI Bed Frame" [ref=e595]
+          - generic [ref=e596]:
+            - paragraph [ref=e597]: Mattresses & Frames
+            - heading "Puffy CAPRI Bed Frame" [level=3] [ref=e598]
+            - paragraph [ref=e599]: Puffy CAPRI Bed Frame. Quality sleep and bedding accessory with materials and specifications listed.
+          - generic [ref=e600]: $1699.00
+        - link "Puffy CAPRI Bed Frame Mattresses & Frames Puffy CAPRI Bed Frame Puffy CAPRI Bed Frame. Quality sleep and bedding accessory with materials and specifications listed. $1699.00" [ref=e602] [cursor=pointer]:
+          - /url: /product/puffy-capri-bed-frame-5
+          - img "Puffy CAPRI Bed Frame" [ref=e604]
+          - generic [ref=e605]:
+            - paragraph [ref=e606]: Mattresses & Frames
+            - heading "Puffy CAPRI Bed Frame" [level=3] [ref=e607]
+            - paragraph [ref=e608]: Puffy CAPRI Bed Frame. Quality sleep and bedding accessory with materials and specifications listed.
+          - generic [ref=e609]: $1699.00
+        - link "Puffy SERENITY Adjustable Base Mattresses & Frames Puffy SERENITY Adjustable Base Puffy SERENITY Adjustable Base. Quality sleep and bedding accessory with materials and specifications listed. $2498.00" [ref=e611] [cursor=pointer]:
+          - /url: /product/puffy-serenity-adjustable-base-1
+          - img "Puffy SERENITY Adjustable Base" [ref=e613]
+          - generic [ref=e614]:
+            - paragraph [ref=e615]: Mattresses & Frames
+            - heading "Puffy SERENITY Adjustable Base" [level=3] [ref=e616]
+            - paragraph [ref=e617]: Puffy SERENITY Adjustable Base. Quality sleep and bedding accessory with materials and specifications listed.
+          - generic [ref=e618]: $2498.00
+        - link "Puffy SELENE Swivel Chair Mattresses & Frames Puffy SELENE Swivel Chair Puffy SELENE Swivel Chair. Quality sleep and bedding accessory with materials and specifications listed. $1299.00" [ref=e620] [cursor=pointer]:
+          - /url: /product/puffy-selene-swivel-chair
+          - img "Puffy SELENE Swivel Chair" [ref=e622]
+          - generic [ref=e623]:
+            - paragraph [ref=e624]: Mattresses & Frames
+            - heading "Puffy SELENE Swivel Chair" [level=3] [ref=e625]
+            - paragraph [ref=e626]: Puffy SELENE Swivel Chair. Quality sleep and bedding accessory with materials and specifications listed.
+          - generic [ref=e627]: $1299.00
+        - link "Puffy MILAN Bed Frame Mattresses & Frames Puffy MILAN Bed Frame The Puffy Milan Bed Frame combines luxury and sophistication with its dramatic channel-tufted design in premium high-pile textured velvet. The frame features authentic deep-channel tufting and extended wings that elevate your bedroom with timeless elegance. $1699.00" [ref=e629] [cursor=pointer]:
+          - /url: /product/puffy-milan-bed-frame-4
+          - img "Puffy MILAN Bed Frame" [ref=e631]
+          - generic [ref=e632]:
+            - paragraph [ref=e633]: Mattresses & Frames
+            - heading "Puffy MILAN Bed Frame" [level=3] [ref=e634]
+            - paragraph [ref=e635]: The Puffy Milan Bed Frame combines luxury and sophistication with its dramatic channel-tufted design in premium high-pile textured velvet. The frame features authentic deep-channel tufting and extended wings that elevate your bedroom with timeless elegance.
+          - generic [ref=e636]: $1699.00
+        - link "Puffy MILAN Bed Frame Mattresses & Frames Puffy MILAN Bed Frame The Puffy Milan Bed Frame combines luxury and sophistication with its dramatic channel-tufted design in premium high-pile textured velvet. The frame features authentic deep-channel tufting and extended wings that elevate your bedroom with timeless elegance. $1699.00" [ref=e638] [cursor=pointer]:
+          - /url: /product/puffy-milan-bed-frame
+          - img "Puffy MILAN Bed Frame" [ref=e640]
+          - generic [ref=e641]:
+            - paragraph [ref=e642]: Mattresses & Frames
+            - heading "Puffy MILAN Bed Frame" [level=3] [ref=e643]
+            - paragraph [ref=e644]: The Puffy Milan Bed Frame combines luxury and sophistication with its dramatic channel-tufted design in premium high-pile textured velvet. The frame features authentic deep-channel tufting and extended wings that elevate your bedroom with timeless elegance.
+          - generic [ref=e645]: $1699.00
+        - link "Puffy CAPRI Bed Frame Mattresses & Frames Puffy CAPRI Bed Frame Experience luxury with the Puffy Capri Bed Frame. 100% solid oak, tool-free Japanese joinery, and a plush boucle headboard. Free shipping 101-night trial. $2099.00" [ref=e647] [cursor=pointer]:
+          - /url: /product/puffy-capri-bed-frame-4
+          - img "Puffy CAPRI Bed Frame" [ref=e649]
+          - generic [ref=e650]:
+            - paragraph [ref=e651]: Mattresses & Frames
+            - heading "Puffy CAPRI Bed Frame" [level=3] [ref=e652]
+            - paragraph [ref=e653]: Experience luxury with the Puffy Capri Bed Frame. 100% solid oak, tool-free Japanese joinery, and a plush boucle headboard. Free shipping 101-night trial.
+          - generic [ref=e654]: $2099.00
+        - link "Puffy CAPRI Bed Frame Mattresses & Frames Puffy CAPRI Bed Frame Experience luxury with the Puffy Capri Bed Frame. 100% solid oak, tool-free Japanese joinery, and a plush boucle headboard. Free shipping 101-night trial. $2099.00" [ref=e656] [cursor=pointer]:
+          - /url: /product/puffy-capri-bed-frame
+          - img "Puffy CAPRI Bed Frame" [ref=e658]
+          - generic [ref=e659]:
+            - paragraph [ref=e660]: Mattresses & Frames
+            - heading "Puffy CAPRI Bed Frame" [level=3] [ref=e661]
+            - paragraph [ref=e662]: Experience luxury with the Puffy Capri Bed Frame. 100% solid oak, tool-free Japanese joinery, and a plush boucle headboard. Free shipping 101-night trial.
+          - generic [ref=e663]: $2099.00
+        - link "Puffy Dusk Bed Frame Mattresses & Frames Puffy Dusk Bed Frame Strong 100% steel construction encased in a plush velvet cover. Long-lasting mattress support with 13” under-bed storage. $387.00" [ref=e665] [cursor=pointer]:
+          - /url: /product/puffy-dusk-bed-frame
+          - img "Puffy Dusk Bed Frame" [ref=e667]
+          - generic [ref=e668]:
+            - paragraph [ref=e669]: Mattresses & Frames
+            - heading "Puffy Dusk Bed Frame" [level=3] [ref=e670]
+            - paragraph [ref=e671]: Strong 100% steel construction encased in a plush velvet cover. Long-lasting mattress support with 13” under-bed storage.
+          - generic [ref=e672]: $387.00
+        - link "Puffy Zen Bed Frame Mattresses & Frames Puffy Zen Bed Frame 100% solid pinewood bed frame. Engineered to last with traditional interlocking Japanese joinery and a rich walnut finish. $1095.00" [ref=e674] [cursor=pointer]:
+          - /url: /product/puffy-zen-bed-frame
+          - img "Puffy Zen Bed Frame" [ref=e676]
+          - generic [ref=e677]:
+            - paragraph [ref=e678]: Mattresses & Frames
+            - heading "Puffy Zen Bed Frame" [level=3] [ref=e679]
+            - paragraph [ref=e680]: 100% solid pinewood bed frame. Engineered to last with traditional interlocking Japanese joinery and a rich walnut finish.
+          - generic [ref=e681]: $1095.00
+        - 'link "Puffy Signature Sleep Mask Throws & Accessories Puffy Signature Sleep Mask Create the perfect sleep environment anytime, anywhere. 3D contoured light-blocking: Experience a deep, calm sleep even in broad daylight. Breathable fabric blend: Designed to allow air circulation, help prevent heat and dust buildup, and reduce irritation for sensitive sleepers. Lightweight pressure-free design: Creates a cushioned space around your eyes, allowing natural blinking and eye movement. Fully adjustable strap: Enjoy a secure, personalized fit in any sleep position. Luxuriously soft: Enjoy our iconic cloudlike comfort with plush foam and smooth fabric against your skin . $75.00" [ref=e683] [cursor=pointer]':
+          - /url: /product/puffy-sleep-mask
+          - img "Puffy Signature Sleep Mask" [ref=e685]
+          - generic [ref=e686]:
+            - paragraph [ref=e687]: Throws & Accessories
+            - heading "Puffy Signature Sleep Mask" [level=3] [ref=e688]
+            - paragraph [ref=e689]: "Create the perfect sleep environment anytime, anywhere. 3D contoured light-blocking: Experience a deep, calm sleep even in broad daylight. Breathable fabric blend: Designed to allow air circulation, help prevent heat and dust buildup, and reduce irritation for sensitive sleepers. Lightweight pressure-free design: Creates a cushioned space around your eyes, allowing natural blinking and eye movement. Fully adjustable strap: Enjoy a secure, personalized fit in any sleep position. Luxuriously soft: Enjoy our iconic cloudlike comfort with plush foam and smooth fabric against your skin ."
+          - generic [ref=e690]: $75.00
+        - link "Puffy SERENITY Adjustable Base Mattresses & Frames Puffy SERENITY Adjustable Base Puffy SERENITY Adjustable Base. Quality sleep and bedding accessory with materials and specifications listed. $2498.00" [ref=e692] [cursor=pointer]:
+          - /url: /product/puffy-serenity-adjustable-base
+          - img "Puffy SERENITY Adjustable Base" [ref=e694]
+          - generic [ref=e695]:
+            - paragraph [ref=e696]: Mattresses & Frames
+            - heading "Puffy SERENITY Adjustable Base" [level=3] [ref=e697]
+            - paragraph [ref=e698]: Puffy SERENITY Adjustable Base. Quality sleep and bedding accessory with materials and specifications listed.
+          - generic [ref=e699]: $2498.00
+        - link "Puffy Monarch Mattress Mattresses & Frames Puffy Monarch Mattress Experience unparalleled comfort with the Puffy Diamond, the newest evolution in sleep luxury. Enjoy $1,350 savings on this top-rated 2024 Hybrid Mattress! $3399.00" [ref=e701] [cursor=pointer]:
+          - /url: /product/puffy-monarch-mattress
+          - img "Puffy Monarch Mattress" [ref=e703]
+          - generic [ref=e704]:
+            - paragraph [ref=e705]: Mattresses & Frames
+            - heading "Puffy Monarch Mattress" [level=3] [ref=e706]
+            - paragraph [ref=e707]: Experience unparalleled comfort with the Puffy Diamond, the newest evolution in sleep luxury. Enjoy $1,350 savings on this top-rated 2024 Hybrid Mattress!
+          - generic [ref=e708]: $3399.00
+        - link "Puffy Deluxe Mattress Pad Throws & Accessories Puffy Deluxe Mattress Pad A dreamy cloud-like mattress pad that makes every mattress it touches comfier! Constructed with highly breathable fabric, you’ll sleep cool and comfy all year. $169.00" [ref=e710] [cursor=pointer]:
+          - /url: /product/puffy-mattress-pad
+          - img "Puffy Deluxe Mattress Pad" [ref=e712]
+          - generic [ref=e713]:
+            - paragraph [ref=e714]: Throws & Accessories
+            - heading "Puffy Deluxe Mattress Pad" [level=3] [ref=e715]
+            - paragraph [ref=e716]: A dreamy cloud-like mattress pad that makes every mattress it touches comfier! Constructed with highly breathable fabric, you’ll sleep cool and comfy all year.
+          - generic [ref=e717]: $169.00
+        - link "Puffy Deluxe Rug Bedding & Sheets Puffy Deluxe Rug Premium modern shag rug that’s super-soft underfoot. Add modern style to high-traffic areas such as the bedroom or living area with ease! $299.00" [ref=e719] [cursor=pointer]:
+          - /url: /product/puffy-area-rug
+          - img "Puffy Deluxe Rug" [ref=e721]
+          - generic [ref=e722]:
+            - paragraph [ref=e723]: Bedding & Sheets
+            - heading "Puffy Deluxe Rug" [level=3] [ref=e724]
+            - paragraph [ref=e725]: Premium modern shag rug that’s super-soft underfoot. Add modern style to high-traffic areas such as the bedroom or living area with ease!
+          - generic [ref=e726]: $299.00
+        - link "Puffy Deluxe Blanket Bedding & Sheets Puffy Deluxe Blanket Our faux fur blanket is the softest blanket ever . With a luxurious and modern dual-feel design, you’ll feel comfortable from all angles, in every room of the house. $69.00" [ref=e728] [cursor=pointer]:
+          - /url: /product/puffy-blanket
+          - img "Puffy Deluxe Blanket" [ref=e730]
+          - generic [ref=e731]:
+            - paragraph [ref=e732]: Bedding & Sheets
+            - heading "Puffy Deluxe Blanket" [level=3] [ref=e733]
+            - paragraph [ref=e734]: Our faux fur blanket is the softest blanket ever . With a luxurious and modern dual-feel design, you’ll feel comfortable from all angles, in every room of the house.
+          - generic [ref=e735]: $69.00
+        - link "Puffy Signature Sheets Set Bedding & Sheets Puffy Signature Sheets Set Ultra-soft bamboo bed sheets that get softer the more you use them. Our hypoallergenic sheets are airy and highly breathable so you’ll stay cool and comfy all night long. $210.00" [ref=e737] [cursor=pointer]:
+          - /url: /product/puffy-sheets
+          - img "Puffy Signature Sheets Set" [ref=e739]
+          - generic [ref=e740]:
+            - paragraph [ref=e741]: Bedding & Sheets
+            - heading "Puffy Signature Sheets Set" [level=3] [ref=e742]
+            - paragraph [ref=e743]: Ultra-soft bamboo bed sheets that get softer the more you use them. Our hypoallergenic sheets are airy and highly breathable so you’ll stay cool and comfy all night long.
+          - generic [ref=e744]: $210.00
+        - link "Puffy Deluxe Weighted Blanket Weighted Blankets Puffy Deluxe Weighted Blanket Dual-feel weighted blanket designed to help relax the body and create calm just before bedtime. Available in 3 weight options for big and small sleepers. $149.00" [ref=e746] [cursor=pointer]:
+          - /url: /product/puffy-weighted-blanket
+          - img "Puffy Deluxe Weighted Blanket" [ref=e748]
+          - generic [ref=e749]:
+            - paragraph [ref=e750]: Weighted Blankets
+            - heading "Puffy Deluxe Weighted Blanket" [level=3] [ref=e751]
+            - paragraph [ref=e752]: Dual-feel weighted blanket designed to help relax the body and create calm just before bedtime. Available in 3 weight options for big and small sleepers.
+          - generic [ref=e753]: $149.00
+        - link "Puffy Deluxe Mattress Topper Throws & Accessories Puffy Deluxe Mattress Topper Our mattress topper is the perfect solution for those looking to firm up a soft mattress, or soften a firm mattress! It has an anti-slip grip to ensure it becomes one with your mattress. $238.00" [ref=e755] [cursor=pointer]:
+          - /url: /product/puffy-topper
+          - img "Puffy Deluxe Mattress Topper" [ref=e757]
+          - generic [ref=e758]:
+            - paragraph [ref=e759]: Throws & Accessories
+            - heading "Puffy Deluxe Mattress Topper" [level=3] [ref=e760]
+            - paragraph [ref=e761]: Our mattress topper is the perfect solution for those looking to firm up a soft mattress, or soften a firm mattress! It has an anti-slip grip to ensure it becomes one with your mattress.
+          - generic [ref=e762]: $238.00
+        - link "Puffy Deluxe Comforter Bedding & Sheets Puffy Deluxe Comforter Wrap yourself in the coziness of the most comfortable comforter ever . Soft as a cloud and perfect for all seasons. $179.00" [ref=e764] [cursor=pointer]:
+          - /url: /product/puffy-comforter
+          - img "Puffy Deluxe Comforter" [ref=e766]
+          - generic [ref=e767]:
+            - paragraph [ref=e768]: Bedding & Sheets
+            - heading "Puffy Deluxe Comforter" [level=3] [ref=e769]
+            - paragraph [ref=e770]: Wrap yourself in the coziness of the most comfortable comforter ever . Soft as a cloud and perfect for all seasons.
+          - generic [ref=e771]: $179.00
+        - link "Puffy Signature Mattress Protector Throws & Accessories Puffy Signature Mattress Protector Help your mattress stay fresh and clean! Meet the best waterproof mattress protector that protects and suits any mattress size and type, not just ours. $150.00" [ref=e773] [cursor=pointer]:
+          - /url: /product/puffy-mattress-protector
+          - img "Puffy Signature Mattress Protector" [ref=e775]
+          - generic [ref=e776]:
+            - paragraph [ref=e777]: Throws & Accessories
+            - heading "Puffy Signature Mattress Protector" [level=3] [ref=e778]
+            - paragraph [ref=e779]: Help your mattress stay fresh and clean! Meet the best waterproof mattress protector that protects and suits any mattress size and type, not just ours.
+          - generic [ref=e780]: $150.00
+        - link "Puffy Signature Pillow Throws & Accessories Puffy Signature Pillow You’ve just found the best pillow . Adjustable, cooling, and a perfect balance of soft yet firm comfort that provides exceptional support to the head, neck, and shoulders. $120.00" [ref=e782] [cursor=pointer]:
+          - /url: /product/puffy-pillow
+          - img "Puffy Signature Pillow" [ref=e784]
+          - generic [ref=e785]:
+            - paragraph [ref=e786]: Throws & Accessories
+            - heading "Puffy Signature Pillow" [level=3] [ref=e787]
+            - paragraph [ref=e788]: You’ve just found the best pillow . Adjustable, cooling, and a perfect balance of soft yet firm comfort that provides exceptional support to the head, neck, and shoulders.
+          - generic [ref=e789]: $120.00
+        - link "Puffy Lux Mattress Mattresses & Frames Puffy Lux Mattress The best luxury hybrid memory foam mattress with contour-adapt coils for enhanced stability, temperature regulation, and unparalleled comfort. $2149.00" [ref=e791] [cursor=pointer]:
+          - /url: /product/puffy-lux-mattress
+          - img "Puffy Lux Mattress" [ref=e793]
+          - generic [ref=e794]:
+            - paragraph [ref=e795]: Mattresses & Frames
+            - heading "Puffy Lux Mattress" [level=3] [ref=e796]
+            - paragraph [ref=e797]: The best luxury hybrid memory foam mattress with contour-adapt coils for enhanced stability, temperature regulation, and unparalleled comfort.
+          - generic [ref=e798]: $2149.00
+        - link "Puffy Serenity Adjustable Base Mattresses & Frames Puffy Serenity Adjustable Base Experience ultimate comfort control. Our adjustable base has wireless remotes, with the added luxury of one-click Zero-G elevation for perfect pressure relief after a long day. *Split king frame is designed to fit 2 twin XL mattresses or 1 king mattress $1499.00" [ref=e800] [cursor=pointer]:
+          - /url: /product/puffy-adjustable-base
+          - img "Puffy Serenity Adjustable Base" [ref=e802]
+          - generic [ref=e803]:
+            - paragraph [ref=e804]: Mattresses & Frames
+            - heading "Puffy Serenity Adjustable Base" [level=3] [ref=e805]
+            - paragraph [ref=e806]: Experience ultimate comfort control. Our adjustable base has wireless remotes, with the added luxury of one-click Zero-G elevation for perfect pressure relief after a long day. *Split king frame is designed to fit 2 twin XL mattresses or 1 king mattress
+          - generic [ref=e807]: $1499.00
+        - link "Puffy Cloud Mattress Mattresses & Frames Puffy Cloud Mattress Our original memory foam mattress that’s best for all sleepers who need the benefit of proper body support on a cool and comfy bed. $1849.00" [ref=e809] [cursor=pointer]:
+          - /url: /product/puffy-mattress
+          - img "Puffy Cloud Mattress" [ref=e811]
+          - generic [ref=e812]:
+            - paragraph [ref=e813]: Mattresses & Frames
+            - heading "Puffy Cloud Mattress" [level=3] [ref=e814]
+            - paragraph [ref=e815]: Our original memory foam mattress that’s best for all sleepers who need the benefit of proper body support on a cool and comfy bed.
+          - generic [ref=e816]: $1849.00
+        - link "YNM Weighted Blanket 50lb Weighted Blankets YNM Weighted Blanket 50lb Details For advanced weight distribution, YNM Exclusive Weighted Blanket 3.0 offers even finer distribution with extra small 2”x2” glass bead pockets. Exclusive 3.0 Includes 16 loops to secure duve $249.00" [ref=e818] [cursor=pointer]:
+          - /url: /product/ynm-weighted-blanket-50lb
+          - img "YNM Weighted Blanket 50lb" [ref=e820]
+          - generic [ref=e821]:
+            - paragraph [ref=e822]: Weighted Blankets
+            - heading "YNM Weighted Blanket 50lb" [level=3] [ref=e823]
+            - paragraph [ref=e824]: Details For advanced weight distribution, YNM Exclusive Weighted Blanket 3.0 offers even finer distribution with extra small 2”x2” glass bead pockets. Exclusive 3.0 Includes 16 loops to secure duve
+          - generic [ref=e825]: $249.00
+        - link "YNM Weighted Blanket 15lb Weighted Blankets YNM Weighted Blanket 15lb Details For advanced weight distribution, YNM Original Weighted Blanket 2.0 features 4.7”x4.7” glass bead pockets, while the Exclusive Weighted Blanket 3.0 offers even finer distribution with extra s $99.90" [ref=e827] [cursor=pointer]:
+          - /url: /product/ynm-weighted-blanket-15lb
+          - img "YNM Weighted Blanket 15lb" [ref=e829]
+          - generic [ref=e830]:
+            - paragraph [ref=e831]: Weighted Blankets
+            - heading "YNM Weighted Blanket 15lb" [level=3] [ref=e832]
+            - paragraph [ref=e833]: Details For advanced weight distribution, YNM Original Weighted Blanket 2.0 features 4.7”x4.7” glass bead pockets, while the Exclusive Weighted Blanket 3.0 offers even finer distribution with extra s
+          - generic [ref=e834]: $99.90
+        - link "Faux Rabbit Fur Throw Throws & Accessories Faux Rabbit Fur Throw Details Made from faux rabbit fur string and cotton yarn. Soft and luxurious double-sided blanket. Each side offers the same plush comfort and stylish appearance. Handcrafted perfection meets moder $65.99" [ref=e836] [cursor=pointer]:
+          - /url: /product/faux-rabbit-fur-throw
+          - img "Faux Rabbit Fur Throw" [ref=e838]
+          - generic [ref=e839]:
+            - paragraph [ref=e840]: Throws & Accessories
+            - heading "Faux Rabbit Fur Throw" [level=3] [ref=e841]
+            - paragraph [ref=e842]: Details Made from faux rabbit fur string and cotton yarn. Soft and luxurious double-sided blanket. Each side offers the same plush comfort and stylish appearance. Handcrafted perfection meets moder
+          - generic [ref=e843]: $65.99
+        - link "Weighted Comforter Bedding & Sheets Weighted Comforter Details Elegant oversized weighted comforter with the box-stitched 3D-INNER-WEIGHTED CONSTRUCTION Unique 9-layer design weighted comforter lowers the beads leaking and weight shifting risk Provides $129.00" [ref=e845] [cursor=pointer]:
+          - /url: /product/weighted-comforter
+          - img "Weighted Comforter" [ref=e847]
+          - generic [ref=e848]:
+            - paragraph [ref=e849]: Bedding & Sheets
+            - heading "Weighted Comforter" [level=3] [ref=e850]
+            - paragraph [ref=e851]: Details Elegant oversized weighted comforter with the box-stitched 3D-INNER-WEIGHTED CONSTRUCTION Unique 9-layer design weighted comforter lowers the beads leaking and weight shifting risk Provides
+          - generic [ref=e852]: $129.00
+        - link "Kids Weighted Blanket Set Weighted Blankets Kids Weighted Blanket Set Details Include 1 Weighted Toy, 1 Minky Duvet Cover, and 1 Cotton weighted blanket Unique seven-layer system Extra small 4.7” x 4.7” glass bead pockets Natural breathability and circulation More gla $109.00" [ref=e854] [cursor=pointer]:
+          - /url: /product/kids-weighted-blanket-set
+          - img "Kids Weighted Blanket Set" [ref=e856]
+          - generic [ref=e857]:
+            - paragraph [ref=e858]: Weighted Blankets
+            - heading "Kids Weighted Blanket Set" [level=3] [ref=e859]
+            - paragraph [ref=e860]: Details Include 1 Weighted Toy, 1 Minky Duvet Cover, and 1 Cotton weighted blanket Unique seven-layer system Extra small 4.7” x 4.7” glass bead pockets Natural breathability and circulation More gla
+          - generic [ref=e861]: $109.00
+        - link "Weighted Blanket Duvet Covers For Kids Throws & Accessories Weighted Blanket Duvet Covers For Kids Details Superior comfort gets softer with each wash Concealed zipper closure for easy removal Eight-Sixteen interior ties for a tight fit Superior breathability and ventilation Protects your weighted $39.00" [ref=e863] [cursor=pointer]:
+          - /url: /product/weighted-blanket-duvet-cover-for-kids
+          - img "Weighted Blanket Duvet Covers For Kids" [ref=e865]
+          - generic [ref=e866]:
+            - paragraph [ref=e867]: Throws & Accessories
+            - heading "Weighted Blanket Duvet Covers For Kids" [level=3] [ref=e868]
+            - paragraph [ref=e869]: Details Superior comfort gets softer with each wash Concealed zipper closure for easy removal Eight-Sixteen interior ties for a tight fit Superior breathability and ventilation Protects your weighted
+          - generic [ref=e870]: $39.00
+        - link "Weighted Blanket Duvet Cover Full/Queen Throws & Accessories Weighted Blanket Duvet Cover Full/Queen Details Superior comfort gets softer with each wash Concealed zipper closure for easy removal Eight-Sixteen interior ties for a tight fit Superior breathability and ventilation Protects your weighted $49.00" [ref=e872] [cursor=pointer]:
+          - /url: /product/weighted-blanket-duvet-cover-full-queen-size
+          - img "Weighted Blanket Duvet Cover Full/Queen" [ref=e874]
+          - generic [ref=e875]:
+            - paragraph [ref=e876]: Throws & Accessories
+            - heading "Weighted Blanket Duvet Cover Full/Queen" [level=3] [ref=e877]
+            - paragraph [ref=e878]: Details Superior comfort gets softer with each wash Concealed zipper closure for easy removal Eight-Sixteen interior ties for a tight fit Superior breathability and ventilation Protects your weighted
+          - generic [ref=e879]: $49.00
+        - link "Weighted Blanket Duvet Cover King/California King Size Throws & Accessories Weighted Blanket Duvet Cover King/California King Size Details Superior cotton comfort gets softer with each wash Concealed zipper closure for easy removal Eight-Sixteen interior ties for a tight fit Superior breathability and ventilation Protects your w $89.99" [ref=e881] [cursor=pointer]:
+          - /url: /product/weighted-blanket-duvet-cover-king-california-king-size
+          - img "Weighted Blanket Duvet Cover King/California King Size" [ref=e883]
+          - generic [ref=e884]:
+            - paragraph [ref=e885]: Throws & Accessories
+            - heading "Weighted Blanket Duvet Cover King/California King Size" [level=3] [ref=e886]
+            - paragraph [ref=e887]: Details Superior cotton comfort gets softer with each wash Concealed zipper closure for easy removal Eight-Sixteen interior ties for a tight fit Superior breathability and ventilation Protects your w
+          - generic [ref=e888]: $89.99
+        - link "Weighted Blanket Duvet Covers Twin Size Throws & Accessories Weighted Blanket Duvet Covers Twin Size Details Superior cotton comfort gets softer with each wash Concealed zipper closure for easy removal Eight-Sixteen interior ties for a tight fit Superior breathability and ventilation Protects your w $39.00" [ref=e890] [cursor=pointer]:
+          - /url: /product/weighted-blanket-duvet-cover-twin-size
+          - img "Weighted Blanket Duvet Covers Twin Size" [ref=e892]
+          - generic [ref=e893]:
+            - paragraph [ref=e894]: Throws & Accessories
+            - heading "Weighted Blanket Duvet Covers Twin Size" [level=3] [ref=e895]
+            - paragraph [ref=e896]: Details Superior cotton comfort gets softer with each wash Concealed zipper closure for easy removal Eight-Sixteen interior ties for a tight fit Superior breathability and ventilation Protects your w
+          - generic [ref=e897]: $39.00
+        - link "YNM Weighted Blanket 7lb Weighted Blankets YNM Weighted Blanket 7lb Details For advanced weight distribution, YNM Original Weighted Blanket 2.0 and Weighted Stuffed Animal Set feature 4.7”x4.7” glass bead pockets, while the Exclusive Weighted Blanket 3.0 offers even $69.90" [ref=e899] [cursor=pointer]:
+          - /url: /product/ynm-weighted-blanket-7lb
+          - img "YNM Weighted Blanket 7lb" [ref=e901]
+          - generic [ref=e902]:
+            - paragraph [ref=e903]: Weighted Blankets
+            - heading "YNM Weighted Blanket 7lb" [level=3] [ref=e904]
+            - paragraph [ref=e905]: Details For advanced weight distribution, YNM Original Weighted Blanket 2.0 and Weighted Stuffed Animal Set feature 4.7”x4.7” glass bead pockets, while the Exclusive Weighted Blanket 3.0 offers even
+          - generic [ref=e906]: $69.90
+        - link "YNM Weighted Blanket 5lb Weighted Blankets YNM Weighted Blanket 5lb Details For advanced weight distribution, YNM Original Weighted Blanket 2.0 and Weighted Stuffed Animal Set feature 4.7”x4.7” glass bead pockets, while the Exclusive Weighted Blanket 3.0 offers even $99.00" [ref=e908] [cursor=pointer]:
+          - /url: /product/ynm-weighted-blanket-5lb
+          - img "YNM Weighted Blanket 5lb" [ref=e910]
+          - generic [ref=e911]:
+            - paragraph [ref=e912]: Weighted Blankets
+            - heading "YNM Weighted Blanket 5lb" [level=3] [ref=e913]
+            - paragraph [ref=e914]: Details For advanced weight distribution, YNM Original Weighted Blanket 2.0 and Weighted Stuffed Animal Set feature 4.7”x4.7” glass bead pockets, while the Exclusive Weighted Blanket 3.0 offers even
+          - generic [ref=e915]: $99.00
+        - link "YNM Weighted Blanket 30lb Weighted Blankets YNM Weighted Blanket 30lb Details For advanced weight distribution, YNM Original Weighted Blanket 2.0 features 4.7”x4.7” glass bead pockets, while the Exclusive Weighted Blanket 3.0 offers even finer distribution with extra s $169.00" [ref=e917] [cursor=pointer]:
+          - /url: /product/ynm-weighted-blanket-30lb
+          - img "YNM Weighted Blanket 30lb" [ref=e919]
+          - generic [ref=e920]:
+            - paragraph [ref=e921]: Weighted Blankets
+            - heading "YNM Weighted Blanket 30lb" [level=3] [ref=e922]
+            - paragraph [ref=e923]: Details For advanced weight distribution, YNM Original Weighted Blanket 2.0 features 4.7”x4.7” glass bead pockets, while the Exclusive Weighted Blanket 3.0 offers even finer distribution with extra s
+          - generic [ref=e924]: $169.00
+        - link "YNM Weighted Blanket 25lb Weighted Blankets YNM Weighted Blanket 25lb Details For advanced weight distribution, YNM Original Weighted Blanket 2.0 features 4.7”x4.7” glass bead pockets, while the Exclusive Weighted Blanket 3.0 offers even finer distribution with extra s $129.90" [ref=e926] [cursor=pointer]:
+          - /url: /product/ynm-weighted-blanket-25lb
+          - img "YNM Weighted Blanket 25lb" [ref=e928]
+          - generic [ref=e929]:
+            - paragraph [ref=e930]: Weighted Blankets
+            - heading "YNM Weighted Blanket 25lb" [level=3] [ref=e931]
+            - paragraph [ref=e932]: Details For advanced weight distribution, YNM Original Weighted Blanket 2.0 features 4.7”x4.7” glass bead pockets, while the Exclusive Weighted Blanket 3.0 offers even finer distribution with extra s
+          - generic [ref=e933]: $129.90
+        - link "YNM Weighted Blanket 20lb Weighted Blankets YNM Weighted Blanket 20lb Details For advanced weight distribution, YNM Original Weighted Blanket 2.0 features 4.7”x4.7” glass bead pockets, while the Exclusive Weighted Blanket 3.0 offers even finer distribution with extra s $109.00" [ref=e935] [cursor=pointer]:
+          - /url: /product/ynm-weighted-blanket-20lb
+          - img "YNM Weighted Blanket 20lb" [ref=e937]
+          - generic [ref=e938]:
+            - paragraph [ref=e939]: Weighted Blankets
+            - heading "YNM Weighted Blanket 20lb" [level=3] [ref=e940]
+            - paragraph [ref=e941]: Details For advanced weight distribution, YNM Original Weighted Blanket 2.0 features 4.7”x4.7” glass bead pockets, while the Exclusive Weighted Blanket 3.0 offers even finer distribution with extra s
+          - generic [ref=e942]: $109.00
+        - link "YNM Weighted Blanket 17lb Weighted Blankets YNM Weighted Blanket 17lb Details For advanced weight distribution, YNM Original Weighted Blanket 2.0 features 4.7”x4.7” glass bead pockets, while the Exclusive Weighted Blanket 3.0 offers even finer distribution with extra s $119.99" [ref=e944] [cursor=pointer]:
+          - /url: /product/ynm-weighted-blanket-17lb
+          - img "YNM Weighted Blanket 17lb" [ref=e946]
+          - generic [ref=e947]:
+            - paragraph [ref=e948]: Weighted Blankets
+            - heading "YNM Weighted Blanket 17lb" [level=3] [ref=e949]
+            - paragraph [ref=e950]: Details For advanced weight distribution, YNM Original Weighted Blanket 2.0 features 4.7”x4.7” glass bead pockets, while the Exclusive Weighted Blanket 3.0 offers even finer distribution with extra s
+          - generic [ref=e951]: $119.99
+        - link "YNM Weighted Blanket 12lb Weighted Blankets YNM Weighted Blanket 12lb Details For advanced weight distribution, YNM Original Weighted Blanket 2.0 features 4.7”x4.7” glass bead pockets, while the Exclusive Weighted Blanket 3.0 offers even finer distribution with extra s $79.00" [ref=e953] [cursor=pointer]:
+          - /url: /product/ynm-weighted-blanket-12lb
+          - img "YNM Weighted Blanket 12lb" [ref=e955]
+          - generic [ref=e956]:
+            - paragraph [ref=e957]: Weighted Blankets
+            - heading "YNM Weighted Blanket 12lb" [level=3] [ref=e958]
+            - paragraph [ref=e959]: Details For advanced weight distribution, YNM Original Weighted Blanket 2.0 features 4.7”x4.7” glass bead pockets, while the Exclusive Weighted Blanket 3.0 offers even finer distribution with extra s
+          - generic [ref=e960]: $79.00
+        - link "YNM Weighted Blanket 10lb Weighted Blankets YNM Weighted Blanket 10lb Details For advanced weight distribution, YNM Original Weighted Blanket 2.0 features 4.7”x4.7” glass bead pockets, while the Exclusive Weighted Blanket 3.0 offers even finer distribution with extra s $75.00" [ref=e962] [cursor=pointer]:
+          - /url: /product/ynm-weighted-blanket-10lb
+          - img "YNM Weighted Blanket 10lb" [ref=e964]
+          - generic [ref=e965]:
+            - paragraph [ref=e966]: Weighted Blankets
+            - heading "YNM Weighted Blanket 10lb" [level=3] [ref=e967]
+            - paragraph [ref=e968]: Details For advanced weight distribution, YNM Original Weighted Blanket 2.0 features 4.7”x4.7” glass bead pockets, while the Exclusive Weighted Blanket 3.0 offers even finer distribution with extra s
+          - generic [ref=e969]: $75.00
+        - link "Knitted Weighted Blanket 25lb Weighted Blankets Knitted Weighted Blanket 25lb Details Bead-less, durable, hollow fiber design Hand-knit chunky yarn Even weight distribution Natural breathability and ventilation Fashionable and functional Easy Care Machine washable in a gentl $298.00" [ref=e971] [cursor=pointer]:
+          - /url: /product/knitted-weighted-blanket-25lb
+          - img "Knitted Weighted Blanket 25lb" [ref=e973]
+          - generic [ref=e974]:
+            - paragraph [ref=e975]: Weighted Blankets
+            - heading "Knitted Weighted Blanket 25lb" [level=3] [ref=e976]
+            - paragraph [ref=e977]: Details Bead-less, durable, hollow fiber design Hand-knit chunky yarn Even weight distribution Natural breathability and ventilation Fashionable and functional Easy Care Machine washable in a gentl
+          - generic [ref=e978]: $298.00
+        - link "Knitted Weighted Blanket 20lb Weighted Blankets Knitted Weighted Blanket 20lb Details Bead-less, durable, hollow fiber design Hand-knit chunky yarn Even weight distribution Natural breathability and ventilation Fashionable and functional Easy Care Machine washable in a gentl $255.00" [ref=e980] [cursor=pointer]:
+          - /url: /product/knitted-weighted-blanket-20lb
+          - img "Knitted Weighted Blanket 20lb" [ref=e982]
+          - generic [ref=e983]:
+            - paragraph [ref=e984]: Weighted Blankets
+            - heading "Knitted Weighted Blanket 20lb" [level=3] [ref=e985]
+            - paragraph [ref=e986]: Details Bead-less, durable, hollow fiber design Hand-knit chunky yarn Even weight distribution Natural breathability and ventilation Fashionable and functional Easy Care Machine washable in a gentl
+          - generic [ref=e987]: $255.00
+        - link "Knitted Weighted Blanket 15lb Weighted Blankets Knitted Weighted Blanket 15lb Details Bead-less, durable, hollow fiber design Hand-knit chunky yarn Even weight distribution Natural breathability and ventilation Fashionable and functional Easy Care Machine washable in a gentl $195.00" [ref=e989] [cursor=pointer]:
+          - /url: /product/knitted-weighted-blanket-15lb
+          - img "Knitted Weighted Blanket 15lb" [ref=e991]
+          - generic [ref=e992]:
+            - paragraph [ref=e993]: Weighted Blankets
+            - heading "Knitted Weighted Blanket 15lb" [level=3] [ref=e994]
+            - paragraph [ref=e995]: Details Bead-less, durable, hollow fiber design Hand-knit chunky yarn Even weight distribution Natural breathability and ventilation Fashionable and functional Easy Care Machine washable in a gentl
+          - generic [ref=e996]: $195.00
+        - link "Knitted Weighted Blanket 10lb Weighted Blankets Knitted Weighted Blanket 10lb Details Bead-less, durable, hollow fiber design Hand-knit chunky yarn Even weight distribution Natural breathability and ventilation Fashionable and functional Easy Care Machine washable in a gentl $155.00" [ref=e998] [cursor=pointer]:
+          - /url: /product/knitted-weighted-blanket-10lb
+          - img "Knitted Weighted Blanket 10lb" [ref=e1000]
+          - generic [ref=e1001]:
+            - paragraph [ref=e1002]: Weighted Blankets
+            - heading "Knitted Weighted Blanket 10lb" [level=3] [ref=e1003]
+            - paragraph [ref=e1004]: Details Bead-less, durable, hollow fiber design Hand-knit chunky yarn Even weight distribution Natural breathability and ventilation Fashionable and functional Easy Care Machine washable in a gentl
+          - generic [ref=e1005]: $155.00
+        - link "Chunky Cable Knit Throw Throws & Accessories Chunky Cable Knit Throw Details Classic cable knit pattern adds texture and visual interest. Exceptional softness and durability. Wrap around you on the sofa, layer the chunky knit blanket under your duvet or quilt to add $49.99" [ref=e1007] [cursor=pointer]:
+          - /url: /product/chunky-cable-knit-throw
+          - img "Chunky Cable Knit Throw" [ref=e1009]
+          - generic [ref=e1010]:
+            - paragraph [ref=e1011]: Throws & Accessories
+            - heading "Chunky Cable Knit Throw" [level=3] [ref=e1012]
+            - paragraph [ref=e1013]: Details Classic cable knit pattern adds texture and visual interest. Exceptional softness and durability. Wrap around you on the sofa, layer the chunky knit blanket under your duvet or quilt to add
+          - generic [ref=e1014]: $49.99
+        - 'link "Exclusive Polyester Weighted Blanket Weighted Blankets Exclusive Polyester Weighted Blanket Details Industry-leading extra small 2”x2” glass bead pockets for advanced weight distribution Two materials: Microfiber or Cooling Nylon/PE Unique seven-layer system Natural breathability and ventil $119.90" [ref=e1016] [cursor=pointer]':
+          - /url: /product/exclusive-polyester-weighted-blanket
+          - img "Exclusive Polyester Weighted Blanket" [ref=e1018]
+          - generic [ref=e1019]:
+            - paragraph [ref=e1020]: Weighted Blankets
+            - heading "Exclusive Polyester Weighted Blanket" [level=3] [ref=e1021]
+            - paragraph [ref=e1022]: "Details Industry-leading extra small 2”x2” glass bead pockets for advanced weight distribution Two materials: Microfiber or Cooling Nylon/PE Unique seven-layer system Natural breathability and ventil"
+          - generic [ref=e1023]: $119.90
+        - 'link "Chenille Throw Blanket Throws & Accessories Chenille Throw Blanket Details Trendy knitted pattern for aesthetic pleasure Heavyweight Fluffy Chenille Yarn Feel free to snuggle with a spouse, kid, or pet Colorful and Textured Size: 30*40 40*50 50*60 60*80 Easy Care $49.99" [ref=e1025] [cursor=pointer]':
+          - /url: /product/chenille-throw-blanket
+          - img "Chenille Throw Blanket" [ref=e1027]
+          - generic [ref=e1028]:
+            - paragraph [ref=e1029]: Throws & Accessories
+            - heading "Chenille Throw Blanket" [level=3] [ref=e1030]
+            - paragraph [ref=e1031]: "Details Trendy knitted pattern for aesthetic pleasure Heavyweight Fluffy Chenille Yarn Feel free to snuggle with a spouse, kid, or pet Colorful and Textured Size: 30*40 40*50 50*60 60*80 Easy Care"
+          - generic [ref=e1032]: $49.99
+        - link "Tie Dye Knitted Weighted Blanket Weighted Blankets Tie Dye Knitted Weighted Blanket Details Eco-friendly modal is ultra soft & and good for the environment Bead-less, durable, hollow fiber design Hand-knit chunky modal yarn Even weight distribution Natural breathability and ventilat $229.90" [ref=e1034] [cursor=pointer]:
+          - /url: /product/knitted-tie-dye-weighted-blanket
+          - img "Tie Dye Knitted Weighted Blanket" [ref=e1036]
+          - generic [ref=e1037]:
+            - paragraph [ref=e1038]: Weighted Blankets
+            - heading "Tie Dye Knitted Weighted Blanket" [level=3] [ref=e1039]
+            - paragraph [ref=e1040]: Details Eco-friendly modal is ultra soft & and good for the environment Bead-less, durable, hollow fiber design Hand-knit chunky modal yarn Even weight distribution Natural breathability and ventilat
+          - generic [ref=e1041]: $229.90
+        - link "Original Cotton Weighted Blanket Weighted Blankets Original Cotton Weighted Blanket Details Superior cotton comfort gets softer with each wash Unique seven-layer system Extra small 4.7” x 4.7” glass bead pockets Natural breathability and circulation More glass beads - less fiberfill $79.00" [ref=e1043] [cursor=pointer]:
+          - /url: /product/original-cotton-weighted-blanket
+          - img "Original Cotton Weighted Blanket" [ref=e1045]
+          - generic [ref=e1046]:
+            - paragraph [ref=e1047]: Weighted Blankets
+            - heading "Original Cotton Weighted Blanket" [level=3] [ref=e1048]
+            - paragraph [ref=e1049]: Details Superior cotton comfort gets softer with each wash Unique seven-layer system Extra small 4.7” x 4.7” glass bead pockets Natural breathability and circulation More glass beads - less fiberfill
+          - generic [ref=e1050]: $79.00
+        - link "Original Knitted Weighted Blanket Weighted Blankets Original Knitted Weighted Blanket Details Bead-less, durable, hollow fiber design Hand-knit chunky yarn Even weight distribution Natural breathability and ventilation Fashionable and functional Easy Care Machine washable in a gentl $155.00" [ref=e1052] [cursor=pointer]:
+          - /url: /product/knitted-weighted-blanket
+          - img "Original Knitted Weighted Blanket" [ref=e1054]
+          - generic [ref=e1055]:
+            - paragraph [ref=e1056]: Weighted Blankets
+            - heading "Original Knitted Weighted Blanket" [level=3] [ref=e1057]
+            - paragraph [ref=e1058]: Details Bead-less, durable, hollow fiber design Hand-knit chunky yarn Even weight distribution Natural breathability and ventilation Fashionable and functional Easy Care Machine washable in a gentl
+          - generic [ref=e1059]: $155.00
+        - link "Velvet Knitted Weighted Blanket Weighted Blankets Velvet Knitted Weighted Blanket Details This velvet knitted weighted blanket is soft and has a luxurious feel. As such, you get all the benefits of a chunky knit cream weighted blanket and still feel like you are wrapped in a soft $129.00" [ref=e1061] [cursor=pointer]:
+          - /url: /product/6-knitted-velvet-weighted-blanket
+          - img "Velvet Knitted Weighted Blanket" [ref=e1063]
+          - generic [ref=e1064]:
+            - paragraph [ref=e1065]: Weighted Blankets
+            - heading "Velvet Knitted Weighted Blanket" [level=3] [ref=e1066]
+            - paragraph [ref=e1067]: Details This velvet knitted weighted blanket is soft and has a luxurious feel. As such, you get all the benefits of a chunky knit cream weighted blanket and still feel like you are wrapped in a soft
+          - generic [ref=e1068]: $129.00
+        - link "Cotton Knitted Weighted Blanket Weighted Blankets Cotton Knitted Weighted Blanket Details Bead-less, durable, hollow fiber design Mini blanket 3lb, Junior 5lb, Petite 7lb, Compact and Extra Small 10lb, Small 15lb, Twin blanket 20lb, Full/Queen 25lb. Colorful options are only avai $59.99" [ref=e1070] [cursor=pointer]:
+          - /url: /product/7-knitted-cotton-weighted-blanket
+          - img "Cotton Knitted Weighted Blanket" [ref=e1072]
+          - generic [ref=e1073]:
+            - paragraph [ref=e1074]: Weighted Blankets
+            - heading "Cotton Knitted Weighted Blanket" [level=3] [ref=e1075]
+            - paragraph [ref=e1076]: Details Bead-less, durable, hollow fiber design Mini blanket 3lb, Junior 5lb, Petite 7lb, Compact and Extra Small 10lb, Small 15lb, Twin blanket 20lb, Full/Queen 25lb. Colorful options are only avai
+          - generic [ref=e1077]: $59.99
+        - 'link "Chunky Knit Throw Throws & Accessories Chunky Knit Throw Details Bead-less, durable, hollow fiber design Hand-knit chunky yarn Even weight distribution Natural breathability and ventilation Fashionable and functional Weight: 40*50 - 4.4 lbs 50*70 - 7.48 $56.99" [ref=e1079] [cursor=pointer]':
+          - /url: /product/8-knitted-chunky-knit-throw
+          - img "Chunky Knit Throw" [ref=e1081]
+          - generic [ref=e1082]:
+            - paragraph [ref=e1083]: Throws & Accessories
+            - heading "Chunky Knit Throw" [level=3] [ref=e1084]
+            - paragraph [ref=e1085]: "Details Bead-less, durable, hollow fiber design Hand-knit chunky yarn Even weight distribution Natural breathability and ventilation Fashionable and functional Weight: 40*50 - 4.4 lbs 50*70 - 7.48"
+          - generic [ref=e1086]: $56.99
+        - link "Cooling Bamboo Twill Sheet Set Bedding & Sheets Cooling Bamboo Twill Sheet Set Details Soft, Durable 400tc twill weave Cooling bamboo fabric for hot sleepers Easy Care Machine washable in a cold, gentle setting. Tumble dry on a low setting or line dry. Use a mild detergent an $74.99" [ref=e1088] [cursor=pointer]:
+          - /url: /product/h-cooling-bamboo-twill-sheet-set-1
+          - img "Cooling Bamboo Twill Sheet Set" [ref=e1090]
+          - generic [ref=e1091]:
+            - paragraph [ref=e1092]: Bedding & Sheets
+            - heading "Cooling Bamboo Twill Sheet Set" [level=3] [ref=e1093]
+            - paragraph [ref=e1094]: Details Soft, Durable 400tc twill weave Cooling bamboo fabric for hot sleepers Easy Care Machine washable in a cold, gentle setting. Tumble dry on a low setting or line dry. Use a mild detergent an
+          - generic [ref=e1095]: $74.99
+        - link "Cooling Bamboo Sateen Sheet Set Bedding & Sheets Cooling Bamboo Sateen Sheet Set Details Soft, Buttery 500tc sateen weave Cooling bamboo fabric for hot sleepers Superior breathability and ventilation Eco-friendly and sustainably made Naturally hypoallergenic, antibacterial Deep-p $69.99" [ref=e1097] [cursor=pointer]:
+          - /url: /product/h-cooling-bamboo-sateen-sheet-set
+          - img "Cooling Bamboo Sateen Sheet Set" [ref=e1099]
+          - generic [ref=e1100]:
+            - paragraph [ref=e1101]: Bedding & Sheets
+            - heading "Cooling Bamboo Sateen Sheet Set" [level=3] [ref=e1102]
+            - paragraph [ref=e1103]: Details Soft, Buttery 500tc sateen weave Cooling bamboo fabric for hot sleepers Superior breathability and ventilation Eco-friendly and sustainably made Naturally hypoallergenic, antibacterial Deep-p
+          - generic [ref=e1104]: $69.99
+        - link "French Linen Sheet Set Bedding & Sheets French Linen Sheet Set Details Cozy comfort for all sleepers Superior breathability and ventilation Eco-friendly and sustainably made Naturally hypoallergenic, antibacterial Buttery soft feeling Deep-pocket, non-slip fitte $104.50" [ref=e1106] [cursor=pointer]:
+          - /url: /product/h-french-linen-sheet-set
+          - img "French Linen Sheet Set" [ref=e1108]
+          - generic [ref=e1109]:
+            - paragraph [ref=e1110]: Bedding & Sheets
+            - heading "French Linen Sheet Set" [level=3] [ref=e1111]
+            - paragraph [ref=e1112]: Details Cozy comfort for all sleepers Superior breathability and ventilation Eco-friendly and sustainably made Naturally hypoallergenic, antibacterial Buttery soft feeling Deep-pocket, non-slip fitte
+          - generic [ref=e1113]: $104.50
+        - link "Pillowcase Set Bedding & Sheets Pillowcase Set Details Cooling comfort for all sleepers Superior breathability and ventilation Eco-friendly and sustainably made Naturally hypoallergenic, antibacterial Buttery soft feeling Easy Care Machine wash $32.99" [ref=e1115] [cursor=pointer]:
+          - /url: /product/h-pillowcase-set
+          - img "Pillowcase Set" [ref=e1117]
+          - generic [ref=e1118]:
+            - paragraph [ref=e1119]: Bedding & Sheets
+            - heading "Pillowcase Set" [level=3] [ref=e1120]
+            - paragraph [ref=e1121]: Details Cooling comfort for all sleepers Superior breathability and ventilation Eco-friendly and sustainably made Naturally hypoallergenic, antibacterial Buttery soft feeling Easy Care Machine wash
+          - generic [ref=e1122]: $32.99
+        - link "YNM Weighted Blanket 50lb — California King (88“ x 104”) / Bamboo Blue Grey 3.0 Weighted Blankets YNM Weighted Blanket 50lb — California King (88“ x 104”) / Bamboo Blue Grey 3.0 Details For advanced weight distribution, YNM Exclusive Weighted Blanket 3.0 offers even finer distribution with extra small 2”x2” glass bead pockets. Exclusive 3.0 Includes 16 loops to secure duve $249.00" [ref=e1124] [cursor=pointer]:
+          - /url: /product/ynm-weighted-blanket-50lb-cal-king-bamboo
+          - img "YNM Weighted Blanket 50lb — California King (88“ x 104”) / Bamboo Blue Grey 3.0" [ref=e1126]
+          - generic [ref=e1127]:
+            - paragraph [ref=e1128]: Weighted Blankets
+            - heading "YNM Weighted Blanket 50lb — California King (88“ x 104”) / Bamboo Blue Grey 3.0" [level=3] [ref=e1129]
+            - paragraph [ref=e1130]: Details For advanced weight distribution, YNM Exclusive Weighted Blanket 3.0 offers even finer distribution with extra small 2”x2” glass bead pockets. Exclusive 3.0 Includes 16 loops to secure duve
+          - generic [ref=e1131]: $249.00
+        - link "YNM Weighted Blanket 50lb — California King (88“ x 104”) / Cooling PE Ice Grey 3.0 Weighted Blankets YNM Weighted Blanket 50lb — California King (88“ x 104”) / Cooling PE Ice Grey 3.0 Details For advanced weight distribution, YNM Exclusive Weighted Blanket 3.0 offers even finer distribution with extra small 2”x2” glass bead pockets. Exclusive 3.0 Includes 16 loops to secure duve $229.00" [ref=e1133] [cursor=pointer]:
+          - /url: /product/ynm-weighted-blanket-50lb-cal-king-standard
+          - img "YNM Weighted Blanket 50lb — California King (88“ x 104”) / Cooling PE Ice Grey 3.0" [ref=e1135]
+          - generic [ref=e1136]:
+            - paragraph [ref=e1137]: Weighted Blankets
+            - heading "YNM Weighted Blanket 50lb — California King (88“ x 104”) / Cooling PE Ice Grey 3.0" [level=3] [ref=e1138]
+            - paragraph [ref=e1139]: Details For advanced weight distribution, YNM Exclusive Weighted Blanket 3.0 offers even finer distribution with extra small 2”x2” glass bead pockets. Exclusive 3.0 Includes 16 loops to secure duve
+          - generic [ref=e1140]: $229.00
+        - link "YNM Weighted Blanket 50lb — California King (88“ x 104”) / Cotton Navy 3.0 Weighted Blankets YNM Weighted Blanket 50lb — California King (88“ x 104”) / Cotton Navy 3.0 Details For advanced weight distribution, YNM Exclusive Weighted Blanket 3.0 offers even finer distribution with extra small 2”x2” glass bead pockets. Exclusive 3.0 Includes 16 loops to secure duve $239.00" [ref=e1142] [cursor=pointer]:
+          - /url: /product/ynm-weighted-blanket-50lb-cal-king-cotton
+          - img "YNM Weighted Blanket 50lb — California King (88“ x 104”) / Cotton Navy 3.0" [ref=e1144]
+          - generic [ref=e1145]:
+            - paragraph [ref=e1146]: Weighted Blankets
+            - heading "YNM Weighted Blanket 50lb — California King (88“ x 104”) / Cotton Navy 3.0" [level=3] [ref=e1147]
+            - paragraph [ref=e1148]: Details For advanced weight distribution, YNM Exclusive Weighted Blanket 3.0 offers even finer distribution with extra small 2”x2” glass bead pockets. Exclusive 3.0 Includes 16 loops to secure duve
+          - generic [ref=e1149]: $239.00
+        - link "YNM Weighted Blanket 50lb — King/CA King (90'' x 104'') / Velvet Green 3.0 Weighted Blankets YNM Weighted Blanket 50lb — King/CA King (90'' x 104'') / Velvet Green 3.0 Details For advanced weight distribution, YNM Exclusive Weighted Blanket 3.0 offers even finer distribution with extra small 2”x2” glass bead pockets. Exclusive 3.0 Includes 16 loops to secure duve $169.90" [ref=e1151] [cursor=pointer]:
+          - /url: /product/ynm-weighted-blanket-50lb-king-velvet
+          - img "YNM Weighted Blanket 50lb — King/CA King (90'' x 104'') / Velvet Green 3.0" [ref=e1153]
+          - generic [ref=e1154]:
+            - paragraph [ref=e1155]: Weighted Blankets
+            - heading "YNM Weighted Blanket 50lb — King/CA King (90'' x 104'') / Velvet Green 3.0" [level=3] [ref=e1156]
+            - paragraph [ref=e1157]: Details For advanced weight distribution, YNM Exclusive Weighted Blanket 3.0 offers even finer distribution with extra small 2”x2” glass bead pockets. Exclusive 3.0 Includes 16 loops to secure duve
+          - generic [ref=e1158]: $169.90
+        - link "Faux Rabbit Fur Throw — Small (50'' x 60'') / Cream Throws & Accessories Faux Rabbit Fur Throw — Small (50'' x 60'') / Cream Details Made from faux rabbit fur string and cotton yarn. Soft and luxurious double-sided blanket. Each side offers the same plush comfort and stylish appearance. Handcrafted perfection meets moder $65.99" [ref=e1160] [cursor=pointer]:
+          - /url: /product/faux-rabbit-fur-throw-small-standard
+          - img "Faux Rabbit Fur Throw — Small (50'' x 60'') / Cream" [ref=e1162]
+          - generic [ref=e1163]:
+            - paragraph [ref=e1164]: Throws & Accessories
+            - heading "Faux Rabbit Fur Throw — Small (50'' x 60'') / Cream" [level=3] [ref=e1165]
+            - paragraph [ref=e1166]: Details Made from faux rabbit fur string and cotton yarn. Soft and luxurious double-sided blanket. Each side offers the same plush comfort and stylish appearance. Handcrafted perfection meets moder
+          - generic [ref=e1167]: $65.99
+        - link "Faux Rabbit Fur Throw — Medium (60'' x 80'') / Mocha Throws & Accessories Faux Rabbit Fur Throw — Medium (60'' x 80'') / Mocha Details Made from faux rabbit fur string and cotton yarn. Soft and luxurious double-sided blanket. Each side offers the same plush comfort and stylish appearance. Handcrafted perfection meets moder $95.99" [ref=e1169] [cursor=pointer]:
+          - /url: /product/faux-rabbit-fur-throw-medium-standard
+          - img "Faux Rabbit Fur Throw — Medium (60'' x 80'') / Mocha" [ref=e1171]
+          - generic [ref=e1172]:
+            - paragraph [ref=e1173]: Throws & Accessories
+            - heading "Faux Rabbit Fur Throw — Medium (60'' x 80'') / Mocha" [level=3] [ref=e1174]
+            - paragraph [ref=e1175]: Details Made from faux rabbit fur string and cotton yarn. Soft and luxurious double-sided blanket. Each side offers the same plush comfort and stylish appearance. Handcrafted perfection meets moder
+          - generic [ref=e1176]: $95.99
+        - link "Chunky Cable Knit Throw — Small (50'' x 60'') / Pine Green Throws & Accessories Chunky Cable Knit Throw — Small (50'' x 60'') / Pine Green Details Classic cable knit pattern adds texture and visual interest. Exceptional softness and durability. Wrap around you on the sofa, layer the chunky knit blanket under your duvet or quilt to add $49.99" [ref=e1178] [cursor=pointer]:
+          - /url: /product/chunky-cable-knit-throw-small-standard
+          - img "Chunky Cable Knit Throw — Small (50'' x 60'') / Pine Green" [ref=e1180]
+          - generic [ref=e1181]:
+            - paragraph [ref=e1182]: Throws & Accessories
+            - heading "Chunky Cable Knit Throw — Small (50'' x 60'') / Pine Green" [level=3] [ref=e1183]
+            - paragraph [ref=e1184]: Details Classic cable knit pattern adds texture and visual interest. Exceptional softness and durability. Wrap around you on the sofa, layer the chunky knit blanket under your duvet or quilt to add
+          - generic [ref=e1185]: $49.99
+        - link "Chunky Cable Knit Throw — Medium (60'' x 80'') / Cream White Throws & Accessories Chunky Cable Knit Throw — Medium (60'' x 80'') / Cream White Details Classic cable knit pattern adds texture and visual interest. Exceptional softness and durability. Wrap around you on the sofa, layer the chunky knit blanket under your duvet or quilt to add $75.00" [ref=e1187] [cursor=pointer]:
+          - /url: /product/chunky-cable-knit-throw-medium-standard
+          - img "Chunky Cable Knit Throw — Medium (60'' x 80'') / Cream White" [ref=e1189]
+          - generic [ref=e1190]:
+            - paragraph [ref=e1191]: Throws & Accessories
+            - heading "Chunky Cable Knit Throw — Medium (60'' x 80'') / Cream White" [level=3] [ref=e1192]
+            - paragraph [ref=e1193]: Details Classic cable knit pattern adds texture and visual interest. Exceptional softness and durability. Wrap around you on the sofa, layer the chunky knit blanket under your duvet or quilt to add
+          - generic [ref=e1194]: $75.00
+        - link "Chunky Cable Knit Throw — Large (80'' x 87'') / Moon Grey Throws & Accessories Chunky Cable Knit Throw — Large (80'' x 87'') / Moon Grey Details Classic cable knit pattern adds texture and visual interest. Exceptional softness and durability. Wrap around you on the sofa, layer the chunky knit blanket under your duvet or quilt to add $89.99" [ref=e1196] [cursor=pointer]:
+          - /url: /product/chunky-cable-knit-throw-large-standard
+          - img "Chunky Cable Knit Throw — Large (80'' x 87'') / Moon Grey" [ref=e1198]
+          - generic [ref=e1199]:
+            - paragraph [ref=e1200]: Throws & Accessories
+            - heading "Chunky Cable Knit Throw — Large (80'' x 87'') / Moon Grey" [level=3] [ref=e1201]
+            - paragraph [ref=e1202]: Details Classic cable knit pattern adds texture and visual interest. Exceptional softness and durability. Wrap around you on the sofa, layer the chunky knit blanket under your duvet or quilt to add
+          - generic [ref=e1203]: $89.99
+        - 'link "Chenille Throw Blanket — Extra Small (30'''' x 40'''') / Chenille White Throws & Accessories Chenille Throw Blanket — Extra Small (30'''' x 40'''') / Chenille White Details Trendy knitted pattern for aesthetic pleasure Heavyweight Fluffy Chenille Yarn Feel free to snuggle with a spouse, kid, or pet Colorful and Textured Size: 30*40 40*50 50*60 60*80 Easy Care $49.99" [ref=e1205] [cursor=pointer]':
+          - /url: /product/chenille-throw-blanket-small-chenille
+          - img "Chenille Throw Blanket — Extra Small (30'' x 40'') / Chenille White" [ref=e1207]
+          - generic [ref=e1208]:
+            - paragraph [ref=e1209]: Throws & Accessories
+            - heading "Chenille Throw Blanket — Extra Small (30'' x 40'') / Chenille White" [level=3] [ref=e1210]
+            - paragraph [ref=e1211]: "Details Trendy knitted pattern for aesthetic pleasure Heavyweight Fluffy Chenille Yarn Feel free to snuggle with a spouse, kid, or pet Colorful and Textured Size: 30*40 40*50 50*60 60*80 Easy Care"
+          - generic [ref=e1212]: $49.99
+        - 'link "Chenille Throw Blanket — Medium (50'''' x 60'''') / Chenille Buttercream Throws & Accessories Chenille Throw Blanket — Medium (50'''' x 60'''') / Chenille Buttercream Details Trendy knitted pattern for aesthetic pleasure Heavyweight Fluffy Chenille Yarn Feel free to snuggle with a spouse, kid, or pet Colorful and Textured Size: 30*40 40*50 50*60 60*80 Easy Care $79.99" [ref=e1214] [cursor=pointer]':
+          - /url: /product/chenille-throw-blanket-medium-chenille
+          - img "Chenille Throw Blanket — Medium (50'' x 60'') / Chenille Buttercream" [ref=e1216]
+          - generic [ref=e1217]:
+            - paragraph [ref=e1218]: Throws & Accessories
+            - heading "Chenille Throw Blanket — Medium (50'' x 60'') / Chenille Buttercream" [level=3] [ref=e1219]
+            - paragraph [ref=e1220]: "Details Trendy knitted pattern for aesthetic pleasure Heavyweight Fluffy Chenille Yarn Feel free to snuggle with a spouse, kid, or pet Colorful and Textured Size: 30*40 40*50 50*60 60*80 Easy Care"
+          - generic [ref=e1221]: $79.99
+        - 'link "Chenille Throw Blanket — Extra Large (80'''' x 87'''') / Chenille Sage Green Throws & Accessories Chenille Throw Blanket — Extra Large (80'''' x 87'''') / Chenille Sage Green Details Trendy knitted pattern for aesthetic pleasure Heavyweight Fluffy Chenille Yarn Feel free to snuggle with a spouse, kid, or pet Colorful and Textured Size: 30*40 40*50 50*60 60*80 Easy Care $149.99" [ref=e1223] [cursor=pointer]':
+          - /url: /product/chenille-throw-blanket-large-chenille
+          - img "Chenille Throw Blanket — Extra Large (80'' x 87'') / Chenille Sage Green" [ref=e1225]
+          - generic [ref=e1226]:
+            - paragraph [ref=e1227]: Throws & Accessories
+            - heading "Chenille Throw Blanket — Extra Large (80'' x 87'') / Chenille Sage Green" [level=3] [ref=e1228]
+            - paragraph [ref=e1229]: "Details Trendy knitted pattern for aesthetic pleasure Heavyweight Fluffy Chenille Yarn Feel free to snuggle with a spouse, kid, or pet Colorful and Textured Size: 30*40 40*50 50*60 60*80 Easy Care"
+          - generic [ref=e1230]: $149.99
+        - 'link "Chunky Knit Throw — Small (40’’ x 50’'') / Charcoal Grey Throws & Accessories Chunky Knit Throw — Small (40’’ x 50’'') / Charcoal Grey Details Bead-less, durable, hollow fiber design Hand-knit chunky yarn Even weight distribution Natural breathability and ventilation Fashionable and functional Weight: 40*50 - 4.4 lbs 50*70 - 7.48 $56.99" [ref=e1232] [cursor=pointer]':
+          - /url: /product/8-knitted-chunky-knit-throw-small-standard
+          - img "Chunky Knit Throw — Small (40’’ x 50’') / Charcoal Grey" [ref=e1234]
+          - generic [ref=e1235]:
+            - paragraph [ref=e1236]: Throws & Accessories
+            - heading "Chunky Knit Throw — Small (40’’ x 50’') / Charcoal Grey" [level=3] [ref=e1237]
+            - paragraph [ref=e1238]: "Details Bead-less, durable, hollow fiber design Hand-knit chunky yarn Even weight distribution Natural breathability and ventilation Fashionable and functional Weight: 40*50 - 4.4 lbs 50*70 - 7.48"
+          - generic [ref=e1239]: $56.99
+        - 'link "Chunky Knit Throw — Medium (50’'' x 70’'') / Beige Throws & Accessories Chunky Knit Throw — Medium (50’'' x 70’'') / Beige Details Bead-less, durable, hollow fiber design Hand-knit chunky yarn Even weight distribution Natural breathability and ventilation Fashionable and functional Weight: 40*50 - 4.4 lbs 50*70 - 7.48 $89.99" [ref=e1241] [cursor=pointer]':
+          - /url: /product/8-knitted-chunky-knit-throw-medium-standard
+          - img "Chunky Knit Throw — Medium (50’' x 70’') / Beige" [ref=e1243]
+          - generic [ref=e1244]:
+            - paragraph [ref=e1245]: Throws & Accessories
+            - heading "Chunky Knit Throw — Medium (50’' x 70’') / Beige" [level=3] [ref=e1246]
+            - paragraph [ref=e1247]: "Details Bead-less, durable, hollow fiber design Hand-knit chunky yarn Even weight distribution Natural breathability and ventilation Fashionable and functional Weight: 40*50 - 4.4 lbs 50*70 - 7.48"
+          - generic [ref=e1248]: $89.99
+        - 'link "Chunky Knit Throw — Large (60’'' x 80’'') / Indigo Blue Throws & Accessories Chunky Knit Throw — Large (60’'' x 80’'') / Indigo Blue Details Bead-less, durable, hollow fiber design Hand-knit chunky yarn Even weight distribution Natural breathability and ventilation Fashionable and functional Weight: 40*50 - 4.4 lbs 50*70 - 7.48 $119.99" [ref=e1250] [cursor=pointer]':
+          - /url: /product/8-knitted-chunky-knit-throw-large-standard
+          - img "Chunky Knit Throw — Large (60’' x 80’') / Indigo Blue" [ref=e1252]
+          - generic [ref=e1253]:
+            - paragraph [ref=e1254]: Throws & Accessories
+            - heading "Chunky Knit Throw — Large (60’' x 80’') / Indigo Blue" [level=3] [ref=e1255]
+            - paragraph [ref=e1256]: "Details Bead-less, durable, hollow fiber design Hand-knit chunky yarn Even weight distribution Natural breathability and ventilation Fashionable and functional Weight: 40*50 - 4.4 lbs 50*70 - 7.48"
+          - generic [ref=e1257]: $119.99
+        - link "Cooling Bamboo Twill Sheet Set — Full / White Bedding & Sheets Cooling Bamboo Twill Sheet Set — Full / White Details Soft, Durable 400tc twill weave Cooling bamboo fabric for hot sleepers Easy Care Machine washable in a cold, gentle setting. Tumble dry on a low setting or line dry. Use a mild detergent an $74.99" [ref=e1259] [cursor=pointer]:
+          - /url: /product/h-cooling-bamboo-twill-sheet-set-1-full-bamboo
+          - img "Cooling Bamboo Twill Sheet Set — Full / White" [ref=e1261]
+          - generic [ref=e1262]:
+            - paragraph [ref=e1263]: Bedding & Sheets
+            - heading "Cooling Bamboo Twill Sheet Set — Full / White" [level=3] [ref=e1264]
+            - paragraph [ref=e1265]: Details Soft, Durable 400tc twill weave Cooling bamboo fabric for hot sleepers Easy Care Machine washable in a cold, gentle setting. Tumble dry on a low setting or line dry. Use a mild detergent an
+          - generic [ref=e1266]: $74.99
+        - link "Cooling Bamboo Twill Sheet Set — Queen / Light Grey Bedding & Sheets Cooling Bamboo Twill Sheet Set — Queen / Light Grey Details Soft, Durable 400tc twill weave Cooling bamboo fabric for hot sleepers Easy Care Machine washable in a cold, gentle setting. Tumble dry on a low setting or line dry. Use a mild detergent an $84.99" [ref=e1268] [cursor=pointer]:
+          - /url: /product/h-cooling-bamboo-twill-sheet-set-1-queen-bamboo
+          - img "Cooling Bamboo Twill Sheet Set — Queen / Light Grey" [ref=e1270]
+          - generic [ref=e1271]:
+            - paragraph [ref=e1272]: Bedding & Sheets
+            - heading "Cooling Bamboo Twill Sheet Set — Queen / Light Grey" [level=3] [ref=e1273]
+            - paragraph [ref=e1274]: Details Soft, Durable 400tc twill weave Cooling bamboo fabric for hot sleepers Easy Care Machine washable in a cold, gentle setting. Tumble dry on a low setting or line dry. Use a mild detergent an
+          - generic [ref=e1275]: $84.99
+        - link "Cooling Bamboo Twill Sheet Set — King / Light Grey Bedding & Sheets Cooling Bamboo Twill Sheet Set — King / Light Grey Details Soft, Durable 400tc twill weave Cooling bamboo fabric for hot sleepers Easy Care Machine washable in a cold, gentle setting. Tumble dry on a low setting or line dry. Use a mild detergent an $89.99" [ref=e1277] [cursor=pointer]:
+          - /url: /product/h-cooling-bamboo-twill-sheet-set-1-king-bamboo
+          - img "Cooling Bamboo Twill Sheet Set — King / Light Grey" [ref=e1279]
+          - generic [ref=e1280]:
+            - paragraph [ref=e1281]: Bedding & Sheets
+            - heading "Cooling Bamboo Twill Sheet Set — King / Light Grey" [level=3] [ref=e1282]
+            - paragraph [ref=e1283]: Details Soft, Durable 400tc twill weave Cooling bamboo fabric for hot sleepers Easy Care Machine washable in a cold, gentle setting. Tumble dry on a low setting or line dry. Use a mild detergent an
+          - generic [ref=e1284]: $89.99
+        - link "Cooling Bamboo Twill Sheet Set — California King / Light Grey Bedding & Sheets Cooling Bamboo Twill Sheet Set — California King / Light Grey Details Soft, Durable 400tc twill weave Cooling bamboo fabric for hot sleepers Easy Care Machine washable in a cold, gentle setting. Tumble dry on a low setting or line dry. Use a mild detergent an $94.99" [ref=e1286] [cursor=pointer]:
+          - /url: /product/h-cooling-bamboo-twill-sheet-set-1-cal-king-bamboo
+          - img "Cooling Bamboo Twill Sheet Set — California King / Light Grey" [ref=e1288]
+          - generic [ref=e1289]:
+            - paragraph [ref=e1290]: Bedding & Sheets
+            - heading "Cooling Bamboo Twill Sheet Set — California King / Light Grey" [level=3] [ref=e1291]
+            - paragraph [ref=e1292]: Details Soft, Durable 400tc twill weave Cooling bamboo fabric for hot sleepers Easy Care Machine washable in a cold, gentle setting. Tumble dry on a low setting or line dry. Use a mild detergent an
+          - generic [ref=e1293]: $94.99
+        - link "Cooling Bamboo Sateen Sheet Set — Twin / Rose Purple Bedding & Sheets Cooling Bamboo Sateen Sheet Set — Twin / Rose Purple Details Soft, Buttery 500tc sateen weave Cooling bamboo fabric for hot sleepers Superior breathability and ventilation Eco-friendly and sustainably made Naturally hypoallergenic, antibacterial Deep-p $69.99" [ref=e1295] [cursor=pointer]:
+          - /url: /product/h-cooling-bamboo-sateen-sheet-set-twin-bamboo
+          - img "Cooling Bamboo Sateen Sheet Set — Twin / Rose Purple" [ref=e1297]
+          - generic [ref=e1298]:
+            - paragraph [ref=e1299]: Bedding & Sheets
+            - heading "Cooling Bamboo Sateen Sheet Set — Twin / Rose Purple" [level=3] [ref=e1300]
+            - paragraph [ref=e1301]: Details Soft, Buttery 500tc sateen weave Cooling bamboo fabric for hot sleepers Superior breathability and ventilation Eco-friendly and sustainably made Naturally hypoallergenic, antibacterial Deep-p
+          - generic [ref=e1302]: $69.99
+        - link "Cooling Bamboo Sateen Sheet Set — Twin XL / Brown Bedding & Sheets Cooling Bamboo Sateen Sheet Set — Twin XL / Brown Details Soft, Buttery 500tc sateen weave Cooling bamboo fabric for hot sleepers Superior breathability and ventilation Eco-friendly and sustainably made Naturally hypoallergenic, antibacterial Deep-p $66.99" [ref=e1304] [cursor=pointer]:
+          - /url: /product/h-cooling-bamboo-sateen-sheet-set-twin-xl-bamboo
+          - img "Cooling Bamboo Sateen Sheet Set — Twin XL / Brown" [ref=e1306]
+          - generic [ref=e1307]:
+            - paragraph [ref=e1308]: Bedding & Sheets
+            - heading "Cooling Bamboo Sateen Sheet Set — Twin XL / Brown" [level=3] [ref=e1309]
+            - paragraph [ref=e1310]: Details Soft, Buttery 500tc sateen weave Cooling bamboo fabric for hot sleepers Superior breathability and ventilation Eco-friendly and sustainably made Naturally hypoallergenic, antibacterial Deep-p
+          - generic [ref=e1311]: $66.99
+        - link "Cooling Bamboo Sateen Sheet Set — Full / Light Blue Bedding & Sheets Cooling Bamboo Sateen Sheet Set — Full / Light Blue Details Soft, Buttery 500tc sateen weave Cooling bamboo fabric for hot sleepers Superior breathability and ventilation Eco-friendly and sustainably made Naturally hypoallergenic, antibacterial Deep-p $74.99" [ref=e1313] [cursor=pointer]:
+          - /url: /product/h-cooling-bamboo-sateen-sheet-set-full-bamboo
+          - img "Cooling Bamboo Sateen Sheet Set — Full / Light Blue" [ref=e1315]
+          - generic [ref=e1316]:
+            - paragraph [ref=e1317]: Bedding & Sheets
+            - heading "Cooling Bamboo Sateen Sheet Set — Full / Light Blue" [level=3] [ref=e1318]
+            - paragraph [ref=e1319]: Details Soft, Buttery 500tc sateen weave Cooling bamboo fabric for hot sleepers Superior breathability and ventilation Eco-friendly and sustainably made Naturally hypoallergenic, antibacterial Deep-p
+          - generic [ref=e1320]: $74.99
+        - link "Cooling Bamboo Sateen Sheet Set — California King / Dark Blue Bedding & Sheets Cooling Bamboo Sateen Sheet Set — California King / Dark Blue Details Soft, Buttery 500tc sateen weave Cooling bamboo fabric for hot sleepers Superior breathability and ventilation Eco-friendly and sustainably made Naturally hypoallergenic, antibacterial Deep-p $94.99" [ref=e1322] [cursor=pointer]:
+          - /url: /product/h-cooling-bamboo-sateen-sheet-set-cal-king-bamboo
+          - img "Cooling Bamboo Sateen Sheet Set — California King / Dark Blue" [ref=e1324]
+          - generic [ref=e1325]:
+            - paragraph [ref=e1326]: Bedding & Sheets
+            - heading "Cooling Bamboo Sateen Sheet Set — California King / Dark Blue" [level=3] [ref=e1327]
+            - paragraph [ref=e1328]: Details Soft, Buttery 500tc sateen weave Cooling bamboo fabric for hot sleepers Superior breathability and ventilation Eco-friendly and sustainably made Naturally hypoallergenic, antibacterial Deep-p
+          - generic [ref=e1329]: $94.99
+        - link "French Linen Sheet Set — Full / Pure White Bedding & Sheets French Linen Sheet Set — Full / Pure White Details Cozy comfort for all sleepers Superior breathability and ventilation Eco-friendly and sustainably made Naturally hypoallergenic, antibacterial Buttery soft feeling Deep-pocket, non-slip fitte $104.50" [ref=e1331] [cursor=pointer]:
+          - /url: /product/h-french-linen-sheet-set-full-linen
+          - img "French Linen Sheet Set — Full / Pure White" [ref=e1333]
+          - generic [ref=e1334]:
+            - paragraph [ref=e1335]: Bedding & Sheets
+            - heading "French Linen Sheet Set — Full / Pure White" [level=3] [ref=e1336]
+            - paragraph [ref=e1337]: Details Cozy comfort for all sleepers Superior breathability and ventilation Eco-friendly and sustainably made Naturally hypoallergenic, antibacterial Buttery soft feeling Deep-pocket, non-slip fitte
+          - generic [ref=e1338]: $104.50
+        - link "French Linen Sheet Set — Queen / Pure White Bedding & Sheets French Linen Sheet Set — Queen / Pure White Details Cozy comfort for all sleepers Superior breathability and ventilation Eco-friendly and sustainably made Naturally hypoallergenic, antibacterial Buttery soft feeling Deep-pocket, non-slip fitte $125.50" [ref=e1340] [cursor=pointer]:
+          - /url: /product/h-french-linen-sheet-set-queen-linen
+          - img "French Linen Sheet Set — Queen / Pure White" [ref=e1342]
+          - generic [ref=e1343]:
+            - paragraph [ref=e1344]: Bedding & Sheets
+            - heading "French Linen Sheet Set — Queen / Pure White" [level=3] [ref=e1345]
+            - paragraph [ref=e1346]: Details Cozy comfort for all sleepers Superior breathability and ventilation Eco-friendly and sustainably made Naturally hypoallergenic, antibacterial Buttery soft feeling Deep-pocket, non-slip fitte
+          - generic [ref=e1347]: $125.50
+        - link "French Linen Sheet Set — California King / Army Green Bedding & Sheets French Linen Sheet Set — California King / Army Green Details Cozy comfort for all sleepers Superior breathability and ventilation Eco-friendly and sustainably made Naturally hypoallergenic, antibacterial Buttery soft feeling Deep-pocket, non-slip fitte $149.90" [ref=e1349] [cursor=pointer]:
+          - /url: /product/h-french-linen-sheet-set-cal-king-linen
+          - img "French Linen Sheet Set — California King / Army Green" [ref=e1351]
+          - generic [ref=e1352]:
+            - paragraph [ref=e1353]: Bedding & Sheets
+            - heading "French Linen Sheet Set — California King / Army Green" [level=3] [ref=e1354]
+            - paragraph [ref=e1355]: Details Cozy comfort for all sleepers Superior breathability and ventilation Eco-friendly and sustainably made Naturally hypoallergenic, antibacterial Buttery soft feeling Deep-pocket, non-slip fitte
+          - generic [ref=e1356]: $149.90
+        - link "Pillowcase Set — King (21’'x 40’') / Bamboo Light Blue Bedding & Sheets Pillowcase Set — King (21’'x 40’') / Bamboo Light Blue Details Cooling comfort for all sleepers Superior breathability and ventilation Eco-friendly and sustainably made Naturally hypoallergenic, antibacterial Buttery soft feeling Easy Care Machine wash $32.99" [ref=e1358] [cursor=pointer]:
+          - /url: /product/h-pillowcase-set-king-bamboo
+          - img "Pillowcase Set — King (21’'x 40’') / Bamboo Light Blue" [ref=e1360]
+          - generic [ref=e1361]:
+            - paragraph [ref=e1362]: Bedding & Sheets
+            - heading "Pillowcase Set — King (21’'x 40’') / Bamboo Light Blue" [level=3] [ref=e1363]
+            - paragraph [ref=e1364]: Details Cooling comfort for all sleepers Superior breathability and ventilation Eco-friendly and sustainably made Naturally hypoallergenic, antibacterial Buttery soft feeling Easy Care Machine wash
+          - generic [ref=e1365]: $32.99
+        - link "Pillowcase Set — Standard/Queen (21’'x 30’') / Linen Khaki Bedding & Sheets Pillowcase Set — Standard/Queen (21’'x 30’') / Linen Khaki Details Cooling comfort for all sleepers Superior breathability and ventilation Eco-friendly and sustainably made Naturally hypoallergenic, antibacterial Buttery soft feeling Easy Care Machine wash $39.90" [ref=e1367] [cursor=pointer]:
+          - /url: /product/h-pillowcase-set-queen-linen
+          - img "Pillowcase Set — Standard/Queen (21’'x 30’') / Linen Khaki" [ref=e1369]
+          - generic [ref=e1370]:
+            - paragraph [ref=e1371]: Bedding & Sheets
+            - heading "Pillowcase Set — Standard/Queen (21’'x 30’') / Linen Khaki" [level=3] [ref=e1372]
+            - paragraph [ref=e1373]: Details Cooling comfort for all sleepers Superior breathability and ventilation Eco-friendly and sustainably made Naturally hypoallergenic, antibacterial Buttery soft feeling Easy Care Machine wash
+          - generic [ref=e1374]: $39.90
+        - link "Pillowcase Set — King (21’'x 40’') / Linen Khaki Bedding & Sheets Pillowcase Set — King (21’'x 40’') / Linen Khaki Details Cooling comfort for all sleepers Superior breathability and ventilation Eco-friendly and sustainably made Naturally hypoallergenic, antibacterial Buttery soft feeling Easy Care Machine wash $49.90" [ref=e1376] [cursor=pointer]:
+          - /url: /product/h-pillowcase-set-king-linen
+          - img "Pillowcase Set — King (21’'x 40’') / Linen Khaki" [ref=e1378]
+          - generic [ref=e1379]:
+            - paragraph [ref=e1380]: Bedding & Sheets
+            - heading "Pillowcase Set — King (21’'x 40’') / Linen Khaki" [level=3] [ref=e1381]
+            - paragraph [ref=e1382]: Details Cooling comfort for all sleepers Superior breathability and ventilation Eco-friendly and sustainably made Naturally hypoallergenic, antibacterial Buttery soft feeling Easy Care Machine wash
+          - generic [ref=e1383]: $49.90
+        - link "Pillowcase Set — Standard/Queen (21’'x 30’') / Bamboo Sea Grass Bedding & Sheets Pillowcase Set — Standard/Queen (21’'x 30’') / Bamboo Sea Grass Details Cooling comfort for all sleepers Superior breathability and ventilation Eco-friendly and sustainably made Naturally hypoallergenic, antibacterial Buttery soft feeling Easy Care Machine wash $30.99" [ref=e1385] [cursor=pointer]:
+          - /url: /product/h-pillowcase-set-queen-bamboo
+          - img "Pillowcase Set — Standard/Queen (21’'x 30’') / Bamboo Sea Grass" [ref=e1387]
+          - generic [ref=e1388]:
+            - paragraph [ref=e1389]: Bedding & Sheets
+            - heading "Pillowcase Set — Standard/Queen (21’'x 30’') / Bamboo Sea Grass" [level=3] [ref=e1390]
+            - paragraph [ref=e1391]: Details Cooling comfort for all sleepers Superior breathability and ventilation Eco-friendly and sustainably made Naturally hypoallergenic, antibacterial Buttery soft feeling Easy Care Machine wash
+          - generic [ref=e1392]: $30.99
+        - link "Silk Sleep Mask Strap Replacement Throws & Accessories Silk Sleep Mask Strap Replacement Silk Sleep Mask Strap Replacement — adjustable elastic strap compatible with most sleep masks. Soft mulberry silk construction, hair-friendly, machine washable. A practical accessory to extend the life of your favorite sleep mask. $4.99" [ref=e1394] [cursor=pointer]:
+          - /url: /product/nocturne-silk-sleep-mask-strap
+          - img "Silk Sleep Mask Strap Replacement" [ref=e1396]
+          - generic [ref=e1397]:
+            - paragraph [ref=e1398]: Throws & Accessories
+            - heading "Silk Sleep Mask Strap Replacement" [level=3] [ref=e1399]
+            - paragraph [ref=e1400]: Silk Sleep Mask Strap Replacement — adjustable elastic strap compatible with most sleep masks. Soft mulberry silk construction, hair-friendly, machine washable. A practical accessory to extend the life of your favorite sleep mask.
+          - generic [ref=e1401]: $4.99
+  - contentinfo [ref=e361]:
+    - generic [ref=e362]:
+      - generic [ref=e363]:
+        - generic [ref=e364]:
+          - generic [ref=e365]: Nocturne
+          - paragraph [ref=e370]: Pillows, weighted blankets, sleep masks, bedding sets, mattress toppers, and sleep accessories. Materials and specs listed on every product page.
+          - generic [ref=e371]:
+            - paragraph [ref=e372]: 500 Madison Ave, Suite 19, New York, NY 10022
+            - paragraph [ref=e376]: +1-800-555-0311
+            - paragraph [ref=e379]: support@nocturne.shop
+        - generic [ref=e383]:
+          - heading "Shop" [level=3] [ref=e384]
+          - list [ref=e385]:
+            - listitem [ref=e386]:
+              - link "Weighted Blankets" [ref=e387] [cursor=pointer]:
+                - /url: /shop?cat=weighted-blankets
+            - listitem [ref=e388]:
+              - link "Bedding & Sheets" [ref=e389] [cursor=pointer]:
+                - /url: /shop?cat=bedding-sheets
+            - listitem [ref=e390]:
+              - link "Mattresses & Frames" [ref=e391] [cursor=pointer]:
+                - /url: /shop?cat=mattresses-frames
+            - listitem [ref=e392]:
+              - link "Throws & Accessories" [ref=e393] [cursor=pointer]:
+                - /url: /shop?cat=throws-accessories
+            - listitem [ref=e394]:
+              - link "All Products" [ref=e395] [cursor=pointer]:
+                - /url: /shop
+        - generic [ref=e396]:
+          - heading "Support" [level=3] [ref=e397]
+          - list [ref=e398]:
+            - listitem [ref=e399]:
+              - link "Contact Us" [ref=e400] [cursor=pointer]:
+                - /url: /contact
+            - listitem [ref=e401]:
+              - link "FAQ" [ref=e402] [cursor=pointer]:
+                - /url: /faq
+            - listitem [ref=e403]:
+              - link "Sleep Guide" [ref=e404] [cursor=pointer]:
+                - /url: /sleep-guide
+            - listitem [ref=e405]:
+              - link "Shipping" [ref=e406] [cursor=pointer]:
+                - /url: /shipping
+            - listitem [ref=e407]:
+              - link "Returns" [ref=e408] [cursor=pointer]:
+                - /url: /returns
+            - listitem [ref=e409]:
+              - link "Warranty" [ref=e410] [cursor=pointer]:
+                - /url: /warranty
+        - generic [ref=e411]:
+          - heading "Newsletter" [level=3] [ref=e412]
+          - paragraph [ref=e413]: Sleep tips and new arrivals. Get 15% off your first order.
+          - generic [ref=e414]:
+            - generic [ref=e415]: Email address
+            - textbox "Email address" [ref=e416]
+            - button "Subscribe" [ref=e417]
+          - generic [ref=e418]:
+            - img "Visa" [ref=e420]:
+              - generic [ref=e422]: VISA
+            - img "Mastercard" [ref=e424]
+            - img "American Express" [ref=e430]:
+              - generic [ref=e432]: AMEX
+            - img "Discover" [ref=e434]:
+              - generic [ref=e437]: DISCOVER
+            - img "PayPal" [ref=e439]:
+              - generic [ref=e441]: Pay
+              - generic [ref=e442]: Pal
+            - img "Apple Pay" [ref=e444]:
+              - generic [ref=e446]: 
+              - generic [ref=e447]: Pay
+      - generic [ref=e449]:
+        - paragraph [ref=e450]: © 2026 Nocturne. All rights reserved.
+        - generic [ref=e451]:
+          - link "Privacy" [ref=e452] [cursor=pointer]:
+            - /url: /privacy
+          - link "Terms" [ref=e453] [cursor=pointer]:
+            - /url: /terms
+          - link "Cookie Policy" [ref=e454] [cursor=pointer]:
+            - /url: /cookie-policy
+          - link "Accessibility" [ref=e455] [cursor=pointer]:
+            - /url: /accessibility
+          - link "Prop 65 Warning" [ref=e456] [cursor=pointer]:
+            - /url: /prop65
+          - link "Do Not Sell My Info" [ref=e457] [cursor=pointer]:
+            - /url: /privacy#ccpa
+  - generic [ref=e460]:
+    - paragraph [ref=e461]: We use necessary cookies to keep your cart and browsing session working. No tracking or analytics cookies are used at this time.
+    - button "Got it" [ref=e462]
+    - button "Dismiss" [ref=e463]
+  - button "Open Next.js Dev Tools" [ref=e472] [cursor=pointer]
+  - alert [ref=e476]

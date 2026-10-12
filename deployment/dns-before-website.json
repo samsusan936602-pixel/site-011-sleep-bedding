@@ -1,0 +1,104 @@
+{
+  "result": [
+    {
+      "id": "4a09ee9747c528cec42c37e0fd1d5f98",
+      "name": "janizorvex.com",
+      "type": "MX",
+      "content": "route3.mx.cloudflare.net",
+      "priority": 41,
+      "proxiable": false,
+      "proxied": false,
+      "ttl": 1,
+      "settings": {},
+      "meta": {
+        "email_routing": true,
+        "read_only": true
+      },
+      "comment": null,
+      "tags": [],
+      "created_on": "2026-09-23T13:22:45.855268Z",
+      "modified_on": "2026-09-23T13:22:45.855268Z"
+    },
+    {
+      "id": "9e332abd075d7e4758330908c2007ca5",
+      "name": "janizorvex.com",
+      "type": "MX",
+      "content": "route2.mx.cloudflare.net",
+      "priority": 11,
+      "proxiable": false,
+      "proxied": false,
+      "ttl": 1,
+      "settings": {},
+      "meta": {
+        "email_routing": true,
+        "read_only": true
+      },
+      "comment": null,
+      "tags": [],
+      "created_on": "2026-09-23T13:22:45.847541Z",
+      "modified_on": "2026-09-23T13:22:45.847541Z"
+    },
+    {
+      "id": "ef53d201e13dfcb678e3d6a65ec3391f",
+      "name": "janizorvex.com",
+      "type": "MX",
+      "content": "route1.mx.cloudflare.net",
+      "priority": 64,
+      "proxiable": false,
+      "proxied": false,
+      "ttl": 1,
+      "settings": {},
+      "meta": {
+        "email_routing": true,
+        "read_only": true
+      },
+      "comment": null,
+      "tags": [],
+      "created_on": "2026-09-23T13:22:45.838642Z",
+      "modified_on": "2026-09-23T13:22:45.838642Z"
+    },
+    {
+      "id": "cbaa287bec55f3684e6644a07e3cb758",
+      "name": "cf2024-1._domainkey.janizorvex.com",
+      "type": "TXT",
+      "content": "\"v=DKIM1; h=sha256; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAiweykoi+o48IOGuP7GR3X0MOExCUDY/BCRHoWBnh3rChl7WhdyCxW3jgq1daEjPPqoi7sJvdg5hEQVsgVRQP4DcnQDVjGMbASQtrY4WmB1VebF+RPJB2ECPsEDTpeiI5ZyUAwJaVX7r6bznU67g7LvFq35yIo4sdlmtZGV+i0H4cpYH9+3JJ78k\" \"m4KXwaf9xUJCWF6nxeD+qG6Fyruw1Qlbds2r85U9dkNDVAS3gioCvELryh1TxKGiVTkg4wqHTyHfWsp7KD3WQHYJn0RyfJJu6YEmL77zonn7p2SRMvTMP3ZEXibnC9gz3nnhR6wcYL8Q7zXypKTMD58bTixDSJwIDAQAB\"",
+      "proxiable": false,
+      "proxied": false,
+      "ttl": 1,
+      "settings": {},
+      "meta": {
+        "email_routing": true,
+        "read_only": true
+      },
+      "comment": null,
+      "tags": [],
+      "created_on": "2026-09-23T13:22:45.869315Z",
+      "modified_on": "2026-09-23T13:22:45.869315Z"
+    },
+    {
+      "id": "fbdd3b73d2dc2c18f1cb4b849c811a81",
+      "name": "janizorvex.com",
+      "type": "TXT",
+      "content": "\"v=spf1 include:_spf.mx.cloudflare.net ~all\"",
+      "proxiable": false,
+      "proxied": false,
+      "ttl": 1,
+      "settings": {},
+      "meta": {},
+      "comment": null,
+      "tags": [],
+      "created_on": "2026-09-23T13:22:45.862295Z",
+      "modified_on": "2026-09-23T13:22:45.862295Z"
+    }
+  ],
+  "success": true,
+  "errors": [],
+  "messages": [],
+  "result_info": {
+    "page": 1,
+    "per_page": 100,
+    "count": 5,
+    "total_count": 5,
+    "total_pages": 1
+  }
+}

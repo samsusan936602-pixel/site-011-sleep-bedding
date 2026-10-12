@@ -17,24 +17,8 @@ const homeImages = {
   threadCount: "/images/home/guide-thread-count.png",
 } as const;
 
-function NewsletterForm() {
-  const [email, setEmail] = useState("");
-  const [subscribed, setSubscribed] = useState(false);
-  if (subscribed) {
-    return (
-      <div className="flex items-center gap-2 text-sm font-semibold text-[var(--success)]">
-        <Check size={18} aria-hidden="true" />
-        You are on the list. Check your inbox for 15% off.
-      </div>
-    );
-  }
-  return (
-    <form className="flex w-full max-w-md flex-col gap-3 sm:flex-row" onSubmit={(e) => { e.preventDefault(); if (email) setSubscribed(true); }}>
-      <label className="sr-only" htmlFor="newsletter-email">Email address</label>
-      <input id="newsletter-email" type="email" required value={email} onChange={(e) => setEmail(e.target.value)} placeholder="Email address" className="min-w-0 flex-1 rounded-full border border-[var(--border)] bg-white px-5 py-3 text-sm outline-none transition focus:border-[var(--accent)] focus:ring-2 focus:ring-[var(--accent-glow)]" />
-      <button type="submit" className="btn-primary whitespace-nowrap rounded-full px-6 py-3 text-sm">Join the list</button>
-    </form>
-  );
+function ContactLink() {
+  return <a href={`mailto:${siteConfig.email}`} className="btn-primary inline-flex rounded-full px-6 py-3 text-sm">Contact our team <ArrowRight size={16} className="ml-2" /></a>;
 }
 
 export default function Home() {
@@ -245,7 +229,7 @@ export default function Home() {
               Products are sourced from established sleep brands and categorized by function. Pillows are pillows. Weighted blankets are weighted blankets. The materials list does the rest.
             </p>
             <Link href="/about" className="mt-8 inline-flex items-center gap-2 text-sm font-semibold text-[var(--accent)] hover:text-white">
-              About Nocturne <ArrowRight size={16} aria-hidden="true" />
+              About JANI ZORVEX <ArrowRight size={16} aria-hidden="true" />
             </Link>
           </RevealOnScroll>
           <RevealOnScroll delay={0.15}>
@@ -298,10 +282,10 @@ export default function Home() {
       <section className="bg-[var(--accent)] py-16">
         <div className="mx-auto flex max-w-7xl flex-col justify-between gap-8 px-4 sm:px-6 lg:flex-row lg:items-center lg:px-8">
           <div>
-            <h2 className="font-[var(--font-display)] text-4xl font-semibold leading-none tracking-[-0.03em] text-[var(--navy)]">Sleep tips, now and then.</h2>
-            <p className="mt-3 max-w-lg text-sm leading-6 text-[var(--navy)]/80">Product guides and new arrivals, sent with a first-order offer.</p>
+            <h2 className="font-[var(--font-display)] text-4xl font-semibold leading-none tracking-[-0.03em] text-[var(--navy)]">Find your comfort.</h2>
+            <p className="mt-3 max-w-lg text-sm leading-6 text-[var(--navy)]/80">Explore our bedding collection or contact our team for product questions.</p>
           </div>
-          <NewsletterForm />
+          <ContactLink />
         </div>
       </section>
     </>

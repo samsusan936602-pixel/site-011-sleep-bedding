@@ -30,7 +30,7 @@ export function CookieBanner() {
           <div className="glass-panel rounded-2xl border border-[var(--border)] p-5 shadow-xl">
             <div className="flex items-start gap-4">
               <p className="flex-1 text-sm leading-6 text-[var(--text-secondary)]">
-                We use necessary cookies to keep your cart and browsing session working. No tracking or analytics cookies are used at this time.
+                We store your cart and local profile in this browser. Clearing site data removes them. No analytics or advertising scripts are installed.
               </p>
               <button onClick={dismiss} className="shrink-0 rounded-lg bg-[var(--navy)] px-4 py-2 text-sm font-semibold text-white transition hover:bg-[var(--navy-light)]">Got it</button>
               <button onClick={dismiss} className="shrink-0 p-1 text-[var(--text-muted)] hover:text-[var(--text)]" aria-label="Dismiss"><X size={18} /></button>

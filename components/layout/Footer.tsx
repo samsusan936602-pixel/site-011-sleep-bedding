@@ -1,15 +1,11 @@
 "use client";
 
-import { useState } from "react";
 import Link from "next/link";
-import { MapPin, Phone, Mail, Moon, Check } from "lucide-react";
+import { MapPin, Mail, Moon } from "lucide-react";
 import { siteConfig, categories } from "@/config/site";
 import { VisaIcon, MastercardIcon, AmexIcon, DiscoverIcon, PaypalIcon, ApplePayIcon } from "@/components/ui/PaymentIcons";
 
 export function Footer() {
-  const [email, setEmail] = useState("");
-  const [subscribed, setSubscribed] = useState(false);
-
   return (
     <footer className="night-section mt-auto">
       <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
@@ -19,12 +15,12 @@ export function Footer() {
               <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-[var(--accent)]">
                 <Moon size={18} className="text-[var(--navy)]" />
               </span>
-              <span className="font-[var(--font-display)] text-xl font-semibold text-[var(--bg)]">Nocturne</span>
+              <span className="font-[var(--font-display)] text-xl font-semibold text-[var(--bg)]">JANI ZORVEX</span>
             </div>
             <p className="mt-4 text-sm leading-6 text-white/60 max-w-xs">{siteConfig.description}</p>
             <div className="mt-6 space-y-2 text-sm text-white/70">
+              <p>{siteConfig.legal.companyName}</p>
               <p className="flex items-center gap-2"><MapPin size={16} className="text-[var(--accent)]" /> {siteConfig.address.street}, {siteConfig.address.city}, {siteConfig.address.state} {siteConfig.address.zip}</p>
-              <p className="flex items-center gap-2"><Phone size={16} className="text-[var(--accent)]" /> {siteConfig.phone}</p>
               <p className="flex items-center gap-2"><Mail size={16} className="text-[var(--accent)]" /> {siteConfig.email}</p>
             </div>
           </div>
@@ -52,20 +48,11 @@ export function Footer() {
           </div>
 
           <div>
-            <h3 className="text-sm font-semibold uppercase tracking-wider text-[var(--accent)]">Newsletter</h3>
-            <p className="mt-4 text-sm text-white/60">Sleep tips and new arrivals. Get 15% off your first order.</p>
-            {subscribed ? (
-              <div className="mt-4 flex items-center gap-2 text-sm font-semibold text-[var(--accent)]">
-                <Check size={18} /> You are on the list.
-              </div>
-            ) : (
-              <form className="mt-4 flex flex-col gap-2 sm:flex-row" onSubmit={(e) => { e.preventDefault(); if (email) setSubscribed(true); }}>
-                <label className="sr-only" htmlFor="footer-email">Email address</label>
-                <input id="footer-email" type="email" required value={email} onChange={(e) => setEmail(e.target.value)} placeholder="Email address" className="min-w-0 flex-1 rounded-lg border border-white/15 bg-white/5 px-4 py-2.5 text-sm text-white outline-none placeholder:text-white/40 focus:border-[var(--accent)]" />
-                <button type="submit" className="rounded-lg bg-[var(--accent)] px-5 py-2.5 text-sm font-semibold text-[var(--navy)] transition hover:bg-[var(--accent-bright)]">Subscribe</button>
-              </form>
-            )}
-            <div className="mt-6 flex flex-wrap gap-2">
+            <h3 className="text-sm font-semibold uppercase tracking-wider text-[var(--accent)]">Stay in touch</h3>
+            <p className="mt-4 text-sm text-white/60">Questions about our bedding collection? Contact our support team.</p>
+            <a href={`mailto:${siteConfig.email}`} className="mt-4 inline-block text-sm text-white underline">{siteConfig.email}</a>
+            <p className="mt-6 text-xs text-white/60">Payment brands displayed for reference. Online payments are not yet enabled.</p>
+            <div aria-label="Payment brand display" className="mt-3 flex flex-wrap gap-2">
               <div className="flex h-[34px] w-[52px] items-center justify-center rounded-md bg-white"><VisaIcon /></div>
               <div className="flex h-[34px] w-[52px] items-center justify-center rounded-md bg-white"><MastercardIcon /></div>
               <div className="flex h-[34px] w-[52px] items-center justify-center rounded-md bg-white"><AmexIcon /></div>

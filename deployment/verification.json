@@ -1,0 +1,33 @@
+{
+  "productionBuild": "Linux Next.js 15.5.26: passed, 131 static pages",
+  "applicationLint": "0 errors; existing image and unused import warnings",
+  "typecheck": "passed",
+  "dependencyAudit": "0 known vulnerabilities",
+  "catalog": {
+    "products": 101,
+    "variants": 1887,
+    "allAvailable": true
+  },
+  "productPrimaryImages": {
+    "checked": 101,
+    "failures": 0
+  },
+  "sitemap": {
+    "checked": 116,
+    "non200": 0
+  },
+  "localAuthUnitTests": "passed",
+  "browserAuth": "registration, persistence, wrong-password rejection and correct login passed",
+  "sslRenewalDryRun": "passed",
+  "otherSite": "HTTP 200; nginx and systemd configuration checksums unchanged",
+  "email": "Cloudflare routing ready; Gmail destination verified; Brevo domain authenticated; support sender active",
+  "actualEmailDelivery": "not tested; Gmail SMTP setup remains user-owned",
+  "browserCheckout": {
+    "contactShippingReview": "passed",
+    "paymentDisabled": true,
+    "noCardFields": true,
+    "cartRetained": true,
+    "mobileWidth": 390,
+    "documentWidth": 390
+  }
+}

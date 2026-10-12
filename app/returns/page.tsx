@@ -4,7 +4,7 @@ export default function ReturnsPage() {
   return (
     <div className="mx-auto max-w-3xl px-4 py-16 sm:px-6 lg:px-8">
       <h1 className="font-[var(--font-display)] text-4xl font-semibold tracking-[-0.03em] text-[var(--navy)]">Returns Policy</h1>
-      <p className="mt-2 text-sm text-[var(--text-muted)]">Last updated: August 2026</p>
+      <p className="mt-2 text-sm text-[var(--text-muted)]">Last updated: September 23, 2026</p>
       <div className="prose-legal mt-8">
         <h2>1. Return Window</h2>
         <p>You may request a return within {siteConfig.returnsWindowDays} days of the delivery date. The {siteConfig.returnsWindowDays}-day window begins on the date the carrier marks the package as delivered. Returns requested after the {siteConfig.returnsWindowDays}-day window will not be accepted. See our <a href="/refund" className="text-[var(--accent)] hover:underline">Refund Policy</a> for refund processing timelines.</p>
@@ -41,13 +41,13 @@ export default function ReturnsPage() {
 
         <h2>12. Contact Us</h2>
         <p>If you have questions about returns, please contact us:</p>
-        <p>Email: {siteConfig.email}<br />Phone: {siteConfig.phone}</p>
+        <p>Email: {siteConfig.email}</p>
       </div>
       <div className="mt-12 border-t border-[var(--border)] pt-6 text-sm text-[var(--text-muted)]">
         <p>{siteConfig.legal.companyName}<br />
         {siteConfig.address.street}<br />
         {siteConfig.address.city}, {siteConfig.address.state} {siteConfig.address.zip}<br />
-        {siteConfig.email} | {siteConfig.phone}</p>
+        {siteConfig.email}</p>
       </div>
     </div>
   );

@@ -1,0 +1,353 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e4]:
+      - link "Nocturne" [ref=e6] [cursor=pointer]:
+        - /url: /
+      - navigation [ref=e11]:
+        - link "Blankets" [ref=e12] [cursor=pointer]:
+          - /url: /shop?cat=weighted-blankets
+        - link "Bedding" [ref=e13] [cursor=pointer]:
+          - /url: /shop?cat=bedding-sheets
+        - link "Mattresses" [ref=e14] [cursor=pointer]:
+          - /url: /shop?cat=mattresses-frames
+        - link "Throws" [ref=e15] [cursor=pointer]:
+          - /url: /shop?cat=throws-accessories
+        - link "Shop All" [ref=e16] [cursor=pointer]:
+          - /url: /shop
+        - link "About" [ref=e17] [cursor=pointer]:
+          - /url: /about
+      - generic [ref=e18]:
+        - link "Search products" [ref=e19] [cursor=pointer]:
+          - /url: /search
+        - link "Sign in" [ref=e23] [cursor=pointer]:
+          - /url: /login
+        - button "Open cart (0 items)" [ref=e27]
+  - main [ref=e31]:
+    - generic [ref=e36]:
+      - paragraph [ref=e37]: Sleep & Bedding Accessories
+      - heading "Better sleep starts with the right materials." [level=1] [ref=e38]
+      - paragraph [ref=e39]: Pillows, weighted blankets, sleep masks, and bedding — with fill weights, fabric specs, and certifications listed on every product page. No vague claims.
+      - generic [ref=e40]:
+        - link "Shop all" [ref=e42] [cursor=pointer]:
+          - /url: /shop
+        - link "Sleep guide" [ref=e45] [cursor=pointer]:
+          - /url: /sleep-guide
+      - generic [ref=e46]:
+        - generic [ref=e47]:
+          - strong [ref=e48]: US only
+          - text: Ships within the United States
+        - generic [ref=e49]:
+          - strong [ref=e50]: 7 days
+          - text: Returns window
+        - generic [ref=e51]:
+          - strong [ref=e52]: Guest ready
+          - text: No account required
+    - generic [ref=e54]:
+      - generic [ref=e62]:
+        - paragraph [ref=e63]: Free US shipping
+        - paragraph [ref=e64]: On orders over $75
+      - generic [ref=e70]:
+        - paragraph [ref=e71]: 7-day returns
+        - paragraph [ref=e72]: Hassle-free return window
+      - generic [ref=e77]:
+        - paragraph [ref=e78]: Sleep focused
+        - paragraph [ref=e79]: Specs on every product page
+      - generic [ref=e85]:
+        - paragraph [ref=e86]: Guest checkout
+        - paragraph [ref=e87]: No account required
+    - generic [ref=e89]:
+      - generic [ref=e91]:
+        - heading "Browse by category." [level=2] [ref=e92]
+        - paragraph [ref=e93]: Six categories covering everything from pillows to weighted blankets. Filter the list below.
+      - generic [ref=e95]:
+        - button "All Products" [ref=e96] [cursor=pointer]
+        - button "Weighted Blankets" [ref=e97] [cursor=pointer]
+        - button "Bedding & Sheets" [ref=e98] [cursor=pointer]
+        - button "Mattresses & Frames" [ref=e99] [cursor=pointer]
+        - button "Throws & Accessories" [ref=e100] [cursor=pointer]
+      - generic [ref=e102]:
+        - link "Puffy MONARCH Smart Bed Set (Free Upgrade) Mattresses & Frames Puffy MONARCH Smart Bed Set (Free Upgrade) Puffy MONARCH Smart Bed Set (Free Upgrade). Quality sleep and bedding accessory with materials and specifications listed. $4898.00" [ref=e103] [cursor=pointer]:
+          - /url: /product/puffy-monarch-smart-bed-set-upgrade-5
+          - img "Puffy MONARCH Smart Bed Set (Free Upgrade)" [ref=e105]
+          - generic [ref=e106]:
+            - paragraph [ref=e107]: Mattresses & Frames
+            - heading "Puffy MONARCH Smart Bed Set (Free Upgrade)" [level=3] [ref=e108]
+            - paragraph [ref=e109]: Puffy MONARCH Smart Bed Set (Free Upgrade). Quality sleep and bedding accessory with materials and specifications listed.
+          - generic [ref=e110]: $4898.00
+        - link "Puffy ROYAL Smart Bed Set (Free Upgrade) Mattresses & Frames Puffy ROYAL Smart Bed Set (Free Upgrade) Puffy ROYAL Smart Bed Set (Free Upgrade). Quality sleep and bedding accessory with materials and specifications listed. $4348.00" [ref=e113] [cursor=pointer]:
+          - /url: /product/puffy-royal-smart-bed-set-upgrade-5
+          - img "Puffy ROYAL Smart Bed Set (Free Upgrade)" [ref=e115]
+          - generic [ref=e116]:
+            - paragraph [ref=e117]: Mattresses & Frames
+            - heading "Puffy ROYAL Smart Bed Set (Free Upgrade)" [level=3] [ref=e118]
+            - paragraph [ref=e119]: Puffy ROYAL Smart Bed Set (Free Upgrade). Quality sleep and bedding accessory with materials and specifications listed.
+          - generic [ref=e120]: $4348.00
+        - link "Puffy LEGACY Smart Bed Set Mattresses & Frames Puffy LEGACY Smart Bed Set Puffy LEGACY Smart Bed Set. Quality sleep and bedding accessory with materials and specifications listed. $6398.00" [ref=e123] [cursor=pointer]:
+          - /url: /product/puffy-legacy-smart-bed-set
+          - img "Puffy LEGACY Smart Bed Set" [ref=e125]
+          - generic [ref=e126]:
+            - paragraph [ref=e127]: Mattresses & Frames
+            - heading "Puffy LEGACY Smart Bed Set" [level=3] [ref=e128]
+            - paragraph [ref=e129]: Puffy LEGACY Smart Bed Set. Quality sleep and bedding accessory with materials and specifications listed.
+          - generic [ref=e130]: $6398.00
+        - link "Puffy LUX Smart Bed Set Mattresses & Frames Puffy LUX Smart Bed Set Puffy LUX Smart Bed Set. Quality sleep and bedding accessory with materials and specifications listed. $3948.00" [ref=e133] [cursor=pointer]:
+          - /url: /product/puffy-lux-smart-bed-set
+          - img "Puffy LUX Smart Bed Set" [ref=e135]
+          - generic [ref=e136]:
+            - paragraph [ref=e137]: Mattresses & Frames
+            - heading "Puffy LUX Smart Bed Set" [level=3] [ref=e138]
+            - paragraph [ref=e139]: Puffy LUX Smart Bed Set. Quality sleep and bedding accessory with materials and specifications listed.
+          - generic [ref=e140]: $3948.00
+        - link "Puffy CLOUD Smart Bed Set Mattresses & Frames Puffy CLOUD Smart Bed Set Enjoy adjustable comfort at the click of a button with our medium-firm Puffy Cloud Smart Bed Set, which includes our classic memory foam Puffy Cloud Mattress and the Puffy Serenity Adjustable Base. This bestselling adjustable base features independent head and leg elevation, as well as a built-in Zero Gravity function for ultimate support. Luxurious add-ons include under-bed lighting, 3-speed massage zones, and USB charging. Choose your favorite settings with the backlit wireless remote. Every Puffy smart bed set comes with a 101-night sleep trial, lifetime warranty, free shipping, and luxury pillows and sleep masks worth $390. $3598.00" [ref=e143] [cursor=pointer]:
+          - /url: /product/puffy-cloud-smart-bed-set
+          - img "Puffy CLOUD Smart Bed Set" [ref=e145]
+          - generic [ref=e146]:
+            - paragraph [ref=e147]: Mattresses & Frames
+            - heading "Puffy CLOUD Smart Bed Set" [level=3] [ref=e148]
+            - paragraph [ref=e149]: Enjoy adjustable comfort at the click of a button with our medium-firm Puffy Cloud Smart Bed Set, which includes our classic memory foam Puffy Cloud Mattress and the Puffy Serenity Adjustable Base. This bestselling adjustable base features independent head and leg elevation, as well as a built-in Zero Gravity function for ultimate support. Luxurious add-ons include under-bed lighting, 3-speed massage zones, and USB charging. Choose your favorite settings with the backlit wireless remote. Every Puffy smart bed set comes with a 101-night sleep trial, lifetime warranty, free shipping, and luxury pillows and sleep masks worth $390.
+          - generic [ref=e150]: $3598.00
+        - 'link "Puffy LEGACY Mattress Mattresses & Frames Puffy LEGACY Mattress Official Puffy Legacy Mattress: Experience premium comfort with cloudlike support and luxury materials. Enjoy the best sleep of your life with savings today. $4899.00" [ref=e153] [cursor=pointer]':
+          - /url: /product/puffy-legacy-mattress-4
+          - img "Puffy LEGACY Mattress" [ref=e155]
+          - generic [ref=e156]:
+            - paragraph [ref=e157]: Mattresses & Frames
+            - heading "Puffy LEGACY Mattress" [level=3] [ref=e158]
+            - paragraph [ref=e159]: "Official Puffy Legacy Mattress: Experience premium comfort with cloudlike support and luxury materials. Enjoy the best sleep of your life with savings today."
+          - generic [ref=e160]: $4899.00
+        - link "Puffy ROYAL Mattress (Free Upgrade) Mattresses & Frames Puffy ROYAL Mattress (Free Upgrade) Ranked the Best Luxury Mattress , indulge in unparalleled comfort and superior cooling, crafted with specialized memory foam and coils for an exceptional sleep experience. $2499.00" [ref=e163] [cursor=pointer]:
+          - /url: /product/puffy-royal-mattress-upgrade-5
+          - img "Puffy ROYAL Mattress (Free Upgrade)" [ref=e165]
+          - generic [ref=e166]:
+            - paragraph [ref=e167]: Mattresses & Frames
+            - heading "Puffy ROYAL Mattress (Free Upgrade)" [level=3] [ref=e168]
+            - paragraph [ref=e169]: Ranked the Best Luxury Mattress , indulge in unparalleled comfort and superior cooling, crafted with specialized memory foam and coils for an exceptional sleep experience.
+          - generic [ref=e170]: $2499.00
+        - link "Puffy LUX Mattress Mattresses & Frames Puffy LUX Mattress The best luxury hybrid memory foam mattress with contour-adapt coils for enhanced stability, temperature regulation, and unparalleled comfort. $2149.00" [ref=e173] [cursor=pointer]:
+          - /url: /product/puffy-lux-mattress-6
+          - img "Puffy LUX Mattress" [ref=e175]
+          - generic [ref=e176]:
+            - paragraph [ref=e177]: Mattresses & Frames
+            - heading "Puffy LUX Mattress" [level=3] [ref=e178]
+            - paragraph [ref=e179]: The best luxury hybrid memory foam mattress with contour-adapt coils for enhanced stability, temperature regulation, and unparalleled comfort.
+          - generic [ref=e180]: $2149.00
+    - generic [ref=e184]:
+      - generic [ref=e186]:
+        - generic [ref=e187]:
+          - paragraph [ref=e188]: A considered edit
+          - heading "Start with these." [level=2] [ref=e189]
+        - link "View all products" [ref=e190] [cursor=pointer]:
+          - /url: /shop
+      - generic [ref=e194]:
+        - link "Puffy MONARCH Smart Bed Set (Free Upgrade) Mattresses & Frames Puffy MONARCH Smart Bed Set (Free Upgrade) Puffy MONARCH Smart Bed Set (Free Upgrade). Quality sleep and bedding accessory with materials and specifications listed. Memory Foam / Hybrid Construction / Warranty Included $4898.00" [ref=e195] [cursor=pointer]:
+          - /url: /product/puffy-monarch-smart-bed-set-upgrade-5
+          - img "Puffy MONARCH Smart Bed Set (Free Upgrade)" [ref=e197]
+          - generic [ref=e198]:
+            - paragraph [ref=e199]: Mattresses & Frames
+            - heading "Puffy MONARCH Smart Bed Set (Free Upgrade)" [level=3] [ref=e200]
+            - paragraph [ref=e201]: Puffy MONARCH Smart Bed Set (Free Upgrade). Quality sleep and bedding accessory with materials and specifications listed.
+            - paragraph [ref=e202]: Memory Foam / Hybrid Construction / Warranty Included
+          - generic [ref=e203]: $4898.00
+        - link "Puffy ROYAL Smart Bed Set (Free Upgrade) Mattresses & Frames Puffy ROYAL Smart Bed Set (Free Upgrade) Puffy ROYAL Smart Bed Set (Free Upgrade). Quality sleep and bedding accessory with materials and specifications listed. Memory Foam / Hybrid Construction / Warranty Included $4348.00" [ref=e207] [cursor=pointer]:
+          - /url: /product/puffy-royal-smart-bed-set-upgrade-5
+          - img "Puffy ROYAL Smart Bed Set (Free Upgrade)" [ref=e209]
+          - generic [ref=e210]:
+            - paragraph [ref=e211]: Mattresses & Frames
+            - heading "Puffy ROYAL Smart Bed Set (Free Upgrade)" [level=3] [ref=e212]
+            - paragraph [ref=e213]: Puffy ROYAL Smart Bed Set (Free Upgrade). Quality sleep and bedding accessory with materials and specifications listed.
+            - paragraph [ref=e214]: Memory Foam / Hybrid Construction / Warranty Included
+          - generic [ref=e215]: $4348.00
+        - link "Puffy LEGACY Smart Bed Set Mattresses & Frames Puffy LEGACY Smart Bed Set Puffy LEGACY Smart Bed Set. Quality sleep and bedding accessory with materials and specifications listed. Memory Foam / Hybrid Construction / Warranty Included $6398.00" [ref=e219] [cursor=pointer]:
+          - /url: /product/puffy-legacy-smart-bed-set
+          - img "Puffy LEGACY Smart Bed Set" [ref=e221]
+          - generic [ref=e222]:
+            - paragraph [ref=e223]: Mattresses & Frames
+            - heading "Puffy LEGACY Smart Bed Set" [level=3] [ref=e224]
+            - paragraph [ref=e225]: Puffy LEGACY Smart Bed Set. Quality sleep and bedding accessory with materials and specifications listed.
+            - paragraph [ref=e226]: Memory Foam / Hybrid Construction / Warranty Included
+          - generic [ref=e227]: $6398.00
+        - link "Puffy LUX Smart Bed Set Mattresses & Frames Puffy LUX Smart Bed Set Puffy LUX Smart Bed Set. Quality sleep and bedding accessory with materials and specifications listed. Memory Foam / Hybrid Construction / Warranty Included $3948.00" [ref=e231] [cursor=pointer]:
+          - /url: /product/puffy-lux-smart-bed-set
+          - img "Puffy LUX Smart Bed Set" [ref=e233]
+          - generic [ref=e234]:
+            - paragraph [ref=e235]: Mattresses & Frames
+            - heading "Puffy LUX Smart Bed Set" [level=3] [ref=e236]
+            - paragraph [ref=e237]: Puffy LUX Smart Bed Set. Quality sleep and bedding accessory with materials and specifications listed.
+            - paragraph [ref=e238]: Memory Foam / Hybrid Construction / Warranty Included
+          - generic [ref=e239]: $3948.00
+        - link "Puffy CLOUD Smart Bed Set Mattresses & Frames Puffy CLOUD Smart Bed Set Enjoy adjustable comfort at the click of a button with our medium-firm Puffy Cloud Smart Bed Set, which includes our classic memory foam Puffy Cloud Mattress and the Puffy Serenity Adjustable Base. This bestselling adjustable base features independent head and leg elevation, as well as a built-in Zero Gravity function for ultimate support. Luxurious add-ons include under-bed lighting, 3-speed massage zones, and USB charging. Choose your favorite settings with the backlit wireless remote. Every Puffy smart bed set comes with a 101-night sleep trial, lifetime warranty, free shipping, and luxury pillows and sleep masks worth $390. Memory Foam / Hybrid Construction / Warranty Included $3598.00" [ref=e243] [cursor=pointer]:
+          - /url: /product/puffy-cloud-smart-bed-set
+          - img "Puffy CLOUD Smart Bed Set" [ref=e245]
+          - generic [ref=e246]:
+            - paragraph [ref=e247]: Mattresses & Frames
+            - heading "Puffy CLOUD Smart Bed Set" [level=3] [ref=e248]
+            - paragraph [ref=e249]: Enjoy adjustable comfort at the click of a button with our medium-firm Puffy Cloud Smart Bed Set, which includes our classic memory foam Puffy Cloud Mattress and the Puffy Serenity Adjustable Base. This bestselling adjustable base features independent head and leg elevation, as well as a built-in Zero Gravity function for ultimate support. Luxurious add-ons include under-bed lighting, 3-speed massage zones, and USB charging. Choose your favorite settings with the backlit wireless remote. Every Puffy smart bed set comes with a 101-night sleep trial, lifetime warranty, free shipping, and luxury pillows and sleep masks worth $390.
+            - paragraph [ref=e250]: Memory Foam / Hybrid Construction / Warranty Included
+          - generic [ref=e251]: $3598.00
+        - 'link "Puffy LEGACY Mattress Mattresses & Frames Puffy LEGACY Mattress Official Puffy Legacy Mattress: Experience premium comfort with cloudlike support and luxury materials. Enjoy the best sleep of your life with savings today. Memory Foam / Hybrid Construction / Warranty Included $4899.00" [ref=e255] [cursor=pointer]':
+          - /url: /product/puffy-legacy-mattress-4
+          - img "Puffy LEGACY Mattress" [ref=e257]
+          - generic [ref=e258]:
+            - paragraph [ref=e259]: Mattresses & Frames
+            - heading "Puffy LEGACY Mattress" [level=3] [ref=e260]
+            - paragraph [ref=e261]: "Official Puffy Legacy Mattress: Experience premium comfort with cloudlike support and luxury materials. Enjoy the best sleep of your life with savings today."
+            - paragraph [ref=e262]: Memory Foam / Hybrid Construction / Warranty Included
+          - generic [ref=e263]: $4899.00
+    - generic [ref=e268]:
+      - generic [ref=e269]:
+        - heading "Sleep guides." [level=2] [ref=e270]
+        - paragraph [ref=e271]: Practical advice for better sleep — no fluff, just what works.
+      - generic [ref=e272]:
+        - link [ref=e274] [cursor=pointer]:
+          - /url: /sleep-guide
+          - img "Choosing the Right Pillow Loft" [ref=e276]
+          - generic [ref=e277]:
+            - paragraph [ref=e278]: 5 min read
+            - heading "Choosing the Right Pillow Loft" [level=3] [ref=e279]
+            - paragraph [ref=e280]: Side, back, or stomach sleeper? Match pillow height to your sleep position for proper spinal alignment.
+        - link [ref=e282] [cursor=pointer]:
+          - /url: /sleep-guide
+          - img "Weighted Blanket Buying Guide" [ref=e284]
+          - generic [ref=e285]:
+            - paragraph [ref=e286]: 7 min read
+            - heading "Weighted Blanket Buying Guide" [level=3] [ref=e287]
+            - paragraph [ref=e288]: How to choose the right weight, size, and fill material. The 10% body weight rule explained.
+        - link [ref=e290] [cursor=pointer]:
+          - /url: /sleep-guide
+          - img "Thread Count Demystified" [ref=e292]
+          - generic [ref=e293]:
+            - paragraph [ref=e294]: 6 min read
+            - heading "Thread Count Demystified" [level=3] [ref=e295]
+            - paragraph [ref=e296]: Why higher thread count doesn't always mean better sheets. Sateen vs percale, long-staple cotton explained.
+    - generic [ref=e298]:
+      - generic [ref=e299]:
+        - paragraph [ref=e300]: Our approach
+        - heading "Materials matter. Specs prove it." [level=2] [ref=e301]
+        - paragraph [ref=e302]: We list fill weights, fabric compositions, thread counts, and certifications on every product page. No vague claims about "premium" or "luxury" — the spec sheet tells the story.
+        - paragraph [ref=e303]: Products are sourced from established sleep brands and categorized by function. Pillows are pillows. Weighted blankets are weighted blankets. The materials list does the rest.
+        - link "About Nocturne" [ref=e304] [cursor=pointer]:
+          - /url: /about
+      - generic [ref=e308]:
+        - generic [ref=e309]:
+          - generic [ref=e310]: Product detail
+          - generic [ref=e311]: Open data
+        - generic [ref=e312]:
+          - generic [ref=e313]:
+            - term [ref=e314]: SKU
+            - definition [ref=e315]: NCN-MFR-0001
+          - generic [ref=e316]:
+            - term [ref=e317]: Materials
+            - definition [ref=e318]: Memory Foam, Hybrid Construction, Warranty Included
+          - generic [ref=e319]:
+            - term [ref=e320]: Returns
+            - definition [ref=e321]: 7-day window for eligible orders
+    - generic [ref=e323]:
+      - generic [ref=e325]:
+        - heading "From the collection." [level=2] [ref=e326]
+        - link "Browse all products" [ref=e327] [cursor=pointer]:
+          - /url: /shop
+      - generic [ref=e330]:
+        - link "Puffy MONARCH Mattress (Free Upgrade) Puffy MONARCH Mattress (Free Upgrade)" [ref=e332] [cursor=pointer]:
+          - /url: /product/puffy-monarch-mattress-upgrade-4
+          - img "Puffy MONARCH Mattress (Free Upgrade)" [ref=e334]
+          - generic [ref=e335]: Puffy MONARCH Mattress (Free Upgrade)
+        - link "Puffy CAPRI Bed Frame Puffy CAPRI Bed Frame" [ref=e339] [cursor=pointer]:
+          - /url: /product/puffy-capri-bed-frame-6
+          - img "Puffy CAPRI Bed Frame" [ref=e341]
+          - generic [ref=e342]: Puffy CAPRI Bed Frame
+        - link "Puffy CAPRI Bed Frame Puffy CAPRI Bed Frame" [ref=e346] [cursor=pointer]:
+          - /url: /product/puffy-capri-bed-frame-5
+          - img "Puffy CAPRI Bed Frame" [ref=e348]
+          - generic [ref=e349]: Puffy CAPRI Bed Frame
+    - generic [ref=e353]:
+      - generic [ref=e354]:
+        - heading "Sleep tips, now and then." [level=2] [ref=e355]
+        - paragraph [ref=e356]: Product guides and new arrivals, sent with a first-order offer.
+      - generic [ref=e357]:
+        - generic [ref=e358]: Email address
+        - textbox "Email address" [ref=e359]
+        - button "Join the list" [ref=e360]
+  - contentinfo [ref=e361]:
+    - generic [ref=e362]:
+      - generic [ref=e363]:
+        - generic [ref=e364]:
+          - generic [ref=e365]: Nocturne
+          - paragraph [ref=e370]: Pillows, weighted blankets, sleep masks, bedding sets, mattress toppers, and sleep accessories. Materials and specs listed on every product page.
+          - generic [ref=e371]:
+            - paragraph [ref=e372]: 500 Madison Ave, Suite 19, New York, NY 10022
+            - paragraph [ref=e376]: +1-800-555-0311
+            - paragraph [ref=e379]: support@nocturne.shop
+        - generic [ref=e383]:
+          - heading "Shop" [level=3] [ref=e384]
+          - list [ref=e385]:
+            - listitem [ref=e386]:
+              - link "Weighted Blankets" [ref=e387] [cursor=pointer]:
+                - /url: /shop?cat=weighted-blankets
+            - listitem [ref=e388]:
+              - link "Bedding & Sheets" [ref=e389] [cursor=pointer]:
+                - /url: /shop?cat=bedding-sheets
+            - listitem [ref=e390]:
+              - link "Mattresses & Frames" [ref=e391] [cursor=pointer]:
+                - /url: /shop?cat=mattresses-frames
+            - listitem [ref=e392]:
+              - link "Throws & Accessories" [ref=e393] [cursor=pointer]:
+                - /url: /shop?cat=throws-accessories
+            - listitem [ref=e394]:
+              - link "All Products" [ref=e395] [cursor=pointer]:
+                - /url: /shop
+        - generic [ref=e396]:
+          - heading "Support" [level=3] [ref=e397]
+          - list [ref=e398]:
+            - listitem [ref=e399]:
+              - link "Contact Us" [ref=e400] [cursor=pointer]:
+                - /url: /contact
+            - listitem [ref=e401]:
+              - link "FAQ" [ref=e402] [cursor=pointer]:
+                - /url: /faq
+            - listitem [ref=e403]:
+              - link "Sleep Guide" [ref=e404] [cursor=pointer]:
+                - /url: /sleep-guide
+            - listitem [ref=e405]:
+              - link "Shipping" [ref=e406] [cursor=pointer]:
+                - /url: /shipping
+            - listitem [ref=e407]:
+              - link "Returns" [ref=e408] [cursor=pointer]:
+                - /url: /returns
+            - listitem [ref=e409]:
+              - link "Warranty" [ref=e410] [cursor=pointer]:
+                - /url: /warranty
+        - generic [ref=e411]:
+          - heading "Newsletter" [level=3] [ref=e412]
+          - paragraph [ref=e413]: Sleep tips and new arrivals. Get 15% off your first order.
+          - generic [ref=e414]:
+            - generic [ref=e415]: Email address
+            - textbox "Email address" [ref=e416]
+            - button "Subscribe" [ref=e417]
+          - generic [ref=e418]:
+            - img "Visa" [ref=e420]:
+              - generic [ref=e422]: VISA
+            - img "Mastercard" [ref=e424]
+            - img "American Express" [ref=e430]:
+              - generic [ref=e432]: AMEX
+            - img "Discover" [ref=e434]:
+              - generic [ref=e437]: DISCOVER
+            - img "PayPal" [ref=e439]:
+              - generic [ref=e441]: Pay
+              - generic [ref=e442]: Pal
+            - img "Apple Pay" [ref=e444]:
+              - generic [ref=e446]: 
+              - generic [ref=e447]: Pay
+      - generic [ref=e449]:
+        - paragraph [ref=e450]: © 2026 Nocturne. All rights reserved.
+        - generic [ref=e451]:
+          - link "Privacy" [ref=e452] [cursor=pointer]:
+            - /url: /privacy
+          - link "Terms" [ref=e453] [cursor=pointer]:
+            - /url: /terms
+          - link "Cookie Policy" [ref=e454] [cursor=pointer]:
+            - /url: /cookie-policy
+          - link "Accessibility" [ref=e455] [cursor=pointer]:
+            - /url: /accessibility
+          - link "Prop 65 Warning" [ref=e456] [cursor=pointer]:
+            - /url: /prop65
+          - link "Do Not Sell My Info" [ref=e457] [cursor=pointer]:
+            - /url: /privacy#ccpa

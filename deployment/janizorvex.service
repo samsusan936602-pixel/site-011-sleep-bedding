@@ -1,0 +1,27 @@
+[Unit]
+Description=JANI ZORVEX storefront
+After=network.target
+
+[Service]
+Type=simple
+User=janizorvex
+Group=janizorvex
+WorkingDirectory=/srv/janizorvex/current/.next/standalone
+Environment=NODE_ENV=production
+Environment=HOSTNAME=127.0.0.1
+Environment=PORT=3211
+Environment=NODE_OPTIONS=--max-old-space-size=384
+ExecStart=/opt/janizorvex/runtime/current/bin/node server.js
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/srv/janizorvex
+MemoryMax=512M
+TasksMax=128
+UMask=0027
+
+[Install]
+WantedBy=multi-user.target

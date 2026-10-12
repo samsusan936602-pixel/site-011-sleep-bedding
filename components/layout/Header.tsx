@@ -38,7 +38,7 @@ export function Header() {
                 <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-[var(--navy)]">
                   <Moon size={18} className="text-[var(--accent)]" />
                 </span>
-                <span className="font-[var(--font-display)] text-xl font-semibold text-[var(--navy)]">Nocturne</span>
+                <span className="font-[var(--font-display)] text-xl font-semibold text-[var(--navy)]">JANI ZORVEX</span>
               </Link>
             </div>
 

@@ -11,7 +11,7 @@ export function generateMetadata({ params }: { params: Promise<{ id: string }> }
     const product = products.find((p) => p.id === id || p.slug === id);
     if (!product) return { title: "Product Not Found" };
     return {
-      title: `${product.title} — Nocturne`,
+      title: `${product.title} — JANI ZORVEX`,
       description: product.description.slice(0, 160),
       openGraph: { title: product.title, description: product.description.slice(0, 160), images: product.images.slice(0, 1) },
     };
@@ -28,9 +28,11 @@ export default function ProductPage({ params }: { params: Promise<{ id: string }
       name: product.title,
       description: product.description,
       sku: product.sku,
-      brand: { "@type": "Brand", name: "Nocturne" },
+      image: product.images,
       offers: {
         "@type": "Offer",
+        url: `https://janizorvex.com/product/${product.id}`,
+        seller: { "@type": "Organization", name: "JANI ZORVEX INC" },
         price: product.price,
         priceCurrency: "USD",
         availability: product.variants.some((v) => v.available) ? "https://schema.org/InStock" : "https://schema.org/OutOfStock",

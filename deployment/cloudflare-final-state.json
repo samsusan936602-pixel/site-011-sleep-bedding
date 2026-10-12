@@ -1,0 +1,93 @@
+{
+  "/email/routing": {
+    "id": "62fc8a661b9d1a0f05b4f93a4c5d4057",
+    "tag": "62fc8a661b9d1a0f05b4f93a4c5d4057",
+    "name": "janizorvex.com",
+    "enabled": true,
+    "created": "2026-09-23T13:22:15.000217Z",
+    "modified": "2026-09-23T13:24:24.879532Z",
+    "skip_wizard": false,
+    "support_subaddress": false,
+    "synced": true,
+    "admin_locked": false,
+    "status": "ready"
+  },
+  "/settings/browser_check": {
+    "id": "browser_check",
+    "value": "off",
+    "modified_on": "2026-09-23T13:37:51.963186Z",
+    "editable": true
+  },
+  "/settings/security_level": {
+    "id": "security_level",
+    "value": "essentially_off",
+    "modified_on": "2026-09-23T13:37:52.968004Z",
+    "editable": true
+  },
+  "/settings/ssl": {
+    "id": "ssl",
+    "value": "strict",
+    "modified_on": "2026-09-23T13:37:50.781497Z",
+    "certificate_status": "active",
+    "validation_errors": [],
+    "editable": true
+  },
+  "/email/routing/rules": [
+    {
+      "id": "dd54223bed9746b09b03e54d45f59959",
+      "tag": "dd54223bed9746b09b03e54d45f59959",
+      "name": "Support to Gmail",
+      "matchers": [
+        {
+          "type": "literal",
+          "field": "to",
+          "value": "support@janizorvex.com"
+        }
+      ],
+      "actions": [
+        {
+          "type": "forward",
+          "value": [
+            "kerron040@gmail.com"
+          ]
+        }
+      ],
+      "enabled": true,
+      "priority": 0,
+      "source": "api"
+    },
+    {
+      "id": "048e3934f8994effaa97b339de7ff6d8",
+      "tag": "048e3934f8994effaa97b339de7ff6d8",
+      "name": "",
+      "matchers": [
+        {
+          "type": "all"
+        }
+      ],
+      "actions": [
+        {
+          "type": "drop"
+        }
+      ],
+      "enabled": false,
+      "priority": 2147483647,
+      "source": "api"
+    }
+  ],
+  "/bot_management": {
+    "enable_js": false,
+    "fight_mode": false,
+    "ai_bots_protection": "disabled",
+    "content_bots_protection": "disabled",
+    "crawler_protection": "disabled",
+    "ai_training": "disabled",
+    "ai_search": "disabled",
+    "ai_user": "disabled",
+    "is_robots_txt_managed": false,
+    "bot_preference_sync_enabled": true,
+    "cf_robots_variant": "policy_only",
+    "ai_bots_migration_opt_out": false,
+    "using_latest_model": true
+  }
+}

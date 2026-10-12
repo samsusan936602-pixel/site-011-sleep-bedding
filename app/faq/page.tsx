@@ -6,7 +6,7 @@ import { AnimatePresence, motion } from "framer-motion";
 import { siteConfig } from "@/config/site";
 
 const faqs = [
-  { category: "Orders", q: "Do I need an account to place an order?", a: "No. Guest checkout is available. You can complete your purchase without creating an account." },
+  { category: "Orders", q: "Do I need an account to place an order?", a: "No account is needed to browse, build your cart, or review checkout. Online payment is not yet available." },
   { category: "Orders", q: "How long is the return window?", a: `Returns are accepted within ${siteConfig.returnsWindowDays} days of delivery. Items must be unused and in original packaging.` },
   { category: "Shipping", q: "Do you ship outside the United States?", a: "No. We currently ship only within the United States, including APO/FPO addresses." },
   { category: "Shipping", q: "How long does shipping take?", a: "Standard shipping takes 3-5 business days. Expedited (2-3 days) and overnight options are available at checkout." },
@@ -18,10 +18,10 @@ const faqs = [
   { category: "Returns", q: "What items are non-returnable?", a: "Opened pillows, used mattress toppers, and items marked final sale are non-returnable for hygiene reasons." },
   { category: "Returns", q: "Who pays for return shipping?", a: "Customers are responsible for return shipping costs unless the item arrived damaged or defective." },
   { category: "Returns", q: "What if my item arrived damaged?", a: "Contact support within 48 hours of delivery with photos. We will arrange a replacement or refund." },
-  { category: "Payment", q: "What payment methods do you accept?", a: "Visa, Mastercard, American Express, Discover, PayPal, and Apple Pay." },
+  { category: "Payment", q: "What payment methods do you accept?", a: "Payment logos are displayed for reference. Online payments are not yet enabled; no cards are collected or charged." },
   { category: "Payment", q: "Is checkout secure?", a: "Yes. Checkout uses SSL encryption. We do not store credit card information." },
-  { category: "Account", q: "What are the benefits of creating an account?", a: "Faster checkout, order tracking, and saved addresses. Account is optional — guest checkout is always available." },
-  { category: "Account", q: "How do I reset my password?", a: 'Contact support and we will assist with password reset.' },
+  { category: "Account", q: "What are the benefits of creating an account?", a: "A local profile is saved in this browser only. It does not sync to other devices and does not provide online order tracking." },
+  { category: "Account", q: "How do I reset my password?", a: 'Local passwords cannot be recovered by support. Clear this site’s browser data to remove local accounts, then register again. This also removes your saved cart.' },
   { category: "Policies", q: "Do you have a warranty?", a: "Yes. Warranty terms vary by product category. See our Warranty page for details." },
   { category: "Policies", q: "What is Prop 65?", a: "California Proposition 65 requires warnings for products containing certain chemicals. See our Prop 65 page for more information." },
 ];
